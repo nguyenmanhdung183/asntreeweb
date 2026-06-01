@@ -1,0 +1,11 @@
+
+OTDOAInformationResponse : (OTDOAInformationResponse) 				---- (SEQUENCE) ---- [UNK] ----PATH: OTDOAInformationResponse
+    protocolIEs : (OTDOAInformationResponse-IEs) 				---- (IE-LIST) ---- [M] ----PATH: OTDOAInformationResponse->protocolIEs
+        OTDOACells : (OTDOACells) 				---- (EXTERNAL) ---- [M] ----PATH: OTDOAInformationResponse->protocolIEs->OTDOACells
+        CriticalityDiagnostics : (CriticalityDiagnostics) 				---- (SEQUENCE) ---- [O] ----PATH: OTDOAInformationResponse->protocolIEs->CriticalityDiagnostics
+            procedureCode : (ProcedureCode) 				---- (PRIMITIVE) ---- [O] ----PATH: OTDOAInformationResponse->protocolIEs->CriticalityDiagnostics->procedureCode
+            triggeringMessage : (TriggeringMessage) 				---- (PRIMITIVE) ---- [O] ----PATH: OTDOAInformationResponse->protocolIEs->CriticalityDiagnostics->triggeringMessage
+            procedureCriticality : (Criticality) 				---- (PRIMITIVE) ---- [O] ----PATH: OTDOAInformationResponse->protocolIEs->CriticalityDiagnostics->procedureCriticality
+            nrppatransactionID : (NRPPATransactionID) 				---- (PRIMITIVE) ---- [O] ----PATH: OTDOAInformationResponse->protocolIEs->CriticalityDiagnostics->nrppatransactionID
+            iEsCriticalityDiagnostics : (CriticalityDiagnostics-IE-List) 				---- (EXTERNAL) ---- [O] ----PATH: OTDOAInformationResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics
+            iE-Extensions : (CriticalityDiagnostics-ExtIEs) 				---- (ε) ---- [O] ----PATH: OTDOAInformationResponse->protocolIEs->CriticalityDiagnostics->iE-Extensions

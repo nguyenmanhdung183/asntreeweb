@@ -1,0 +1,5 @@
+
+SIB15-r17 : (SIB15-r17) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB15-r17
+    commonPLMNsWithDisasterCondition-r17 : (SEQUENCE) 				---- (EXTERNAL) ---- [O] ----PATH: SIB15-r17->commonPLMNsWithDisasterCondition-r17
+    applicableDisasterInfoList-r17 : (SEQUENCE) 				---- (EXTERNAL) ---- [O] ----PATH: SIB15-r17->applicableDisasterInfoList-r17
+    lateNonCriticalExtension : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB15-r17->lateNonCriticalExtension

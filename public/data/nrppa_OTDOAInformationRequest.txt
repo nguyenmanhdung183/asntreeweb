@@ -1,0 +1,4 @@
+
+OTDOAInformationRequest : (OTDOAInformationRequest) 				---- (SEQUENCE) ---- [UNK] ----PATH: OTDOAInformationRequest
+    protocolIEs : (OTDOAInformationRequest-IEs) 				---- (IE-LIST) ---- [M] ----PATH: OTDOAInformationRequest->protocolIEs
+        OTDOA-Information-Type-Group : (OTDOA-Information-Type) 				---- (EXTERNAL) ---- [M] ----PATH: OTDOAInformationRequest->protocolIEs->OTDOA-Information-Type-Group

@@ -1,0 +1,10 @@
+
+SIB7 : (SIB7) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB7
+    messageIdentifier : (BIT STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB7->messageIdentifier
+    serialNumber : (BIT STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB7->serialNumber
+    warningMessageSegmentType : (SIB7-warningMessageSegmentType) 				---- (ENUMERATED) ---- [M] ----PATH: SIB7->warningMessageSegmentType
+        notLastSegment : (notLastSegment) 				---- (ENUM) ---- [UNK] ----PATH: SIB7->warningMessageSegmentType->notLastSegment
+        lastSegment : (lastSegment) 				---- (ENUM) ---- [UNK] ----PATH: SIB7->warningMessageSegmentType->lastSegment
+    warningMessageSegment : (OCTET STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB7->warningMessageSegment
+    dataCodingScheme : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB7->dataCodingScheme
+    lateNonCriticalExtension : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB7->lateNonCriticalExtension

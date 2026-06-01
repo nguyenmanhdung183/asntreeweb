@@ -1,0 +1,27 @@
+
+SIB11-r16 : (SIB11-r16) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB11-r16
+    measIdleConfigSIB-r16 : (MeasIdleConfigSIB-r16) 				---- (SEQUENCE) ---- [O] ----PATH: SIB11-r16->measIdleConfigSIB-r16
+        measIdleCarrierListNR-r16 : (SEQUENCE) 				---- (EXTERNAL) ---- [O] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measIdleCarrierListNR-r16
+        measIdleCarrierListEUTRA-r16 : (SEQUENCE) 				---- (EXTERNAL) ---- [O] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measIdleCarrierListEUTRA-r16
+        measIdleCarrierListNR-LessThan5MHz-r18 : (SEQUENCE) 				---- (EXTERNAL) ---- [O] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measIdleCarrierListNR-LessThan5MHz-r18
+        measReselectionCarrierListNR-r18 : (SEQUENCE) 				---- (EXTERNAL) ---- [O] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measReselectionCarrierListNR-r18
+        measReselectionCarrierListNR-LessThan5MHz-r18 : (SEQUENCE) 				---- (EXTERNAL) ---- [O] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measReselectionCarrierListNR-LessThan5MHz-r18
+        measIdleValidityDuration-r18 : (MeasurementValidityDuration-r18) 				---- (ENUMERATED) ---- [O] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measIdleValidityDuration-r18
+            s5 : (s5) 				---- (ENUM) ---- [UNK] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measIdleValidityDuration-r18->s5
+            s10 : (s10) 				---- (ENUM) ---- [UNK] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measIdleValidityDuration-r18->s10
+            s20 : (s20) 				---- (ENUM) ---- [UNK] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measIdleValidityDuration-r18->s20
+            s50 : (s50) 				---- (ENUM) ---- [UNK] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measIdleValidityDuration-r18->s50
+            s100 : (s100) 				---- (ENUM) ---- [UNK] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measIdleValidityDuration-r18->s100
+            spare3 : (spare3) 				---- (ENUM) ---- [UNK] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measIdleValidityDuration-r18->spare3
+            spare2 : (spare2) 				---- (ENUM) ---- [UNK] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measIdleValidityDuration-r18->spare2
+            spare1 : (spare1) 				---- (ENUM) ---- [UNK] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measIdleValidityDuration-r18->spare1
+        measReselectionValidityDuration-r18 : (MeasurementValidityDuration-r18) 				---- (ENUMERATED) ---- [O] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measReselectionValidityDuration-r18
+            s5 : (s5) 				---- (ENUM) ---- [UNK] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measReselectionValidityDuration-r18->s5
+            s10 : (s10) 				---- (ENUM) ---- [UNK] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measReselectionValidityDuration-r18->s10
+            s20 : (s20) 				---- (ENUM) ---- [UNK] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measReselectionValidityDuration-r18->s20
+            s50 : (s50) 				---- (ENUM) ---- [UNK] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measReselectionValidityDuration-r18->s50
+            s100 : (s100) 				---- (ENUM) ---- [UNK] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measReselectionValidityDuration-r18->s100
+            spare3 : (spare3) 				---- (ENUM) ---- [UNK] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measReselectionValidityDuration-r18->spare3
+            spare2 : (spare2) 				---- (ENUM) ---- [UNK] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measReselectionValidityDuration-r18->spare2
+            spare1 : (spare1) 				---- (ENUM) ---- [UNK] ----PATH: SIB11-r16->measIdleConfigSIB-r16->measReselectionValidityDuration-r18->spare1
+    lateNonCriticalExtension : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB11-r16->lateNonCriticalExtension

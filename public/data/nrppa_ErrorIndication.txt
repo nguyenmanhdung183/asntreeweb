@@ -1,0 +1,14 @@
+
+ErrorIndication : (ErrorIndication) 				---- (SEQUENCE) ---- [UNK] ----PATH: ErrorIndication
+    protocolIEs : (ErrorIndication-IEs) 				---- (IE-LIST) ---- [M] ----PATH: ErrorIndication->protocolIEs
+        Cause : (Cause) 				---- (CHOICE) ---- [O] ----PATH: ErrorIndication->protocolIEs->Cause
+            radioNetwork : (CauseRadioNetwork) 				---- (PRIMITIVE) ---- [M] ----PATH: ErrorIndication->protocolIEs->Cause->radioNetwork
+            protocol : (CauseProtocol) 				---- (PRIMITIVE) ---- [M] ----PATH: ErrorIndication->protocolIEs->Cause->protocol
+            misc : (CauseMisc) 				---- (PRIMITIVE) ---- [M] ----PATH: ErrorIndication->protocolIEs->Cause->misc
+        CriticalityDiagnostics : (CriticalityDiagnostics) 				---- (SEQUENCE) ---- [O] ----PATH: ErrorIndication->protocolIEs->CriticalityDiagnostics
+            procedureCode : (ProcedureCode) 				---- (PRIMITIVE) ---- [O] ----PATH: ErrorIndication->protocolIEs->CriticalityDiagnostics->procedureCode
+            triggeringMessage : (TriggeringMessage) 				---- (PRIMITIVE) ---- [O] ----PATH: ErrorIndication->protocolIEs->CriticalityDiagnostics->triggeringMessage
+            procedureCriticality : (Criticality) 				---- (PRIMITIVE) ---- [O] ----PATH: ErrorIndication->protocolIEs->CriticalityDiagnostics->procedureCriticality
+            nrppatransactionID : (NRPPATransactionID) 				---- (PRIMITIVE) ---- [O] ----PATH: ErrorIndication->protocolIEs->CriticalityDiagnostics->nrppatransactionID
+            iEsCriticalityDiagnostics : (CriticalityDiagnostics-IE-List) 				---- (EXTERNAL) ---- [O] ----PATH: ErrorIndication->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics
+            iE-Extensions : (CriticalityDiagnostics-ExtIEs) 				---- (ε) ---- [O] ----PATH: ErrorIndication->protocolIEs->CriticalityDiagnostics->iE-Extensions

@@ -1,0 +1,8 @@
+
+SIB25-r18 : (SIB25-r18) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB25-r18
+    coverageAreaInfoList-r18 : (CoverageAreaInfoList-r18) 				---- (SEQUENCE-OF) ---- [O] ----PATH: SIB25-r18->coverageAreaInfoList-r18
+        [item] : (CoverageAreaInfo-r18) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB25-r18->coverageAreaInfoList-r18->[item]
+            tn-AreaId-r18 : (TN-AreaId-r18) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB25-r18->coverageAreaInfoList-r18->[item]->tn-AreaId-r18
+            tn-ReferenceLocation-r18 : (ReferenceLocation-r17) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB25-r18->coverageAreaInfoList-r18->[item]->tn-ReferenceLocation-r18
+            tn-DistanceRadius-r18 : (INTEGER) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB25-r18->coverageAreaInfoList-r18->[item]->tn-DistanceRadius-r18
+    lateNonCriticalExtension : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB25-r18->lateNonCriticalExtension

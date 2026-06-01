@@ -1,0 +1,4 @@
+
+BCCH-BCH-Message : (BCCH-BCH-Message) 				---- (SEQUENCE) ---- [UNK] ----PATH: BCCH-BCH-Message
+    message : (BCCH-BCH-MessageType) 				---- (CHOICE) ---- [M] ----PATH: BCCH-BCH-Message->message
+        messageClassExtension : (BCCH-BCH-MessageType-messageClassExtension) 				---- (SEQUENCE) ---- [M] ----PATH: BCCH-BCH-Message->message->messageClassExtension

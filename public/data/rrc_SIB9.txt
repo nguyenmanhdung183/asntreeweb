@@ -1,0 +1,18 @@
+
+SIB9 : (SIB9) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB9
+    timeInfo : (SIB9-timeInfo) 				---- (SEQUENCE) ---- [O] ----PATH: SIB9->timeInfo
+        timeInfoUTC : (INTEGER) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB9->timeInfo->timeInfoUTC
+        dayLightSavingTime : (BIT STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB9->timeInfo->dayLightSavingTime
+        leapSeconds : (INTEGER) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB9->timeInfo->leapSeconds
+        localTimeOffset : (INTEGER) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB9->timeInfo->localTimeOffset
+    lateNonCriticalExtension : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB9->lateNonCriticalExtension
+    referenceTimeInfo-r16 : (ReferenceTimeInfo-r16) 				---- (SEQUENCE) ---- [O] ----PATH: SIB9->referenceTimeInfo-r16
+        time-r16 : (ReferenceTime-r16) 				---- (SEQUENCE) ---- [M] ----PATH: SIB9->referenceTimeInfo-r16->time-r16
+            refDays-r16 : (INTEGER) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB9->referenceTimeInfo-r16->time-r16->refDays-r16
+            refSeconds-r16 : (INTEGER) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB9->referenceTimeInfo-r16->time-r16->refSeconds-r16
+            refMilliSeconds-r16 : (INTEGER) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB9->referenceTimeInfo-r16->time-r16->refMilliSeconds-r16
+            refTenNanoSeconds-r16 : (INTEGER) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB9->referenceTimeInfo-r16->time-r16->refTenNanoSeconds-r16
+        uncertainty-r16 : (INTEGER) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB9->referenceTimeInfo-r16->uncertainty-r16
+        timeInfoType-r16 : (ReferenceTimeInfo-r16-timeInfoType-r16) 				---- (ENUMERATED) ---- [O] ----PATH: SIB9->referenceTimeInfo-r16->timeInfoType-r16
+            localClock : (localClock) 				---- (ENUM) ---- [UNK] ----PATH: SIB9->referenceTimeInfo-r16->timeInfoType-r16->localClock
+    eventID-TSS-r18 : (INTEGER) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB9->eventID-TSS-r18

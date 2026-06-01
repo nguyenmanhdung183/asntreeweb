@@ -1,0 +1,12 @@
+
+SBCCH-SL-BCH-Message : (SBCCH-SL-BCH-Message) 				---- (SEQUENCE) ---- [UNK] ----PATH: SBCCH-SL-BCH-Message
+    message : (SBCCH-SL-BCH-MessageType) 				---- (CHOICE) ---- [M] ----PATH: SBCCH-SL-BCH-Message->message
+        c1 : (SBCCH-SL-BCH-MessageType-c1) 				---- (CHOICE) ---- [M] ----PATH: SBCCH-SL-BCH-Message->message->c1
+            masterInformationBlockSidelink : (MasterInformationBlockSidelink) 				---- (SEQUENCE) ---- [M] ----PATH: SBCCH-SL-BCH-Message->message->c1->masterInformationBlockSidelink
+                sl-TDD-Config-r16 : (BIT STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: SBCCH-SL-BCH-Message->message->c1->masterInformationBlockSidelink->sl-TDD-Config-r16
+                inCoverage-r16 : (BOOLEAN) 				---- (PRIMITIVE) ---- [M] ----PATH: SBCCH-SL-BCH-Message->message->c1->masterInformationBlockSidelink->inCoverage-r16
+                directFrameNumber-r16 : (BIT STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: SBCCH-SL-BCH-Message->message->c1->masterInformationBlockSidelink->directFrameNumber-r16
+                slotIndex-r16 : (BIT STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: SBCCH-SL-BCH-Message->message->c1->masterInformationBlockSidelink->slotIndex-r16
+                reservedBits-r16 : (BIT STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: SBCCH-SL-BCH-Message->message->c1->masterInformationBlockSidelink->reservedBits-r16
+            spare1 : (NULL) 				---- (PRIMITIVE) ---- [M] ----PATH: SBCCH-SL-BCH-Message->message->c1->spare1
+        messageClassExtension : (SBCCH-SL-BCH-MessageType-messageClassExtension) 				---- (SEQUENCE) ---- [M] ----PATH: SBCCH-SL-BCH-Message->message->messageClassExtension

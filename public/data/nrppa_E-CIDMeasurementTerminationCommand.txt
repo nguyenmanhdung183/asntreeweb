@@ -1,0 +1,5 @@
+
+E-CIDMeasurementTerminationCommand : (E-CIDMeasurementTerminationCommand) 				---- (SEQUENCE) ---- [UNK] ----PATH: E-CIDMeasurementTerminationCommand
+    protocolIEs : (E-CIDMeasurementTerminationCommand-IEs) 				---- (IE-LIST) ---- [M] ----PATH: E-CIDMeasurementTerminationCommand->protocolIEs
+        LMF-UE-Measurement-ID : (Measurement-ID) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementTerminationCommand->protocolIEs->LMF-UE-Measurement-ID
+        RAN-UE-Measurement-ID : (Measurement-ID) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementTerminationCommand->protocolIEs->RAN-UE-Measurement-ID

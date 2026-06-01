@@ -1,0 +1,9 @@
+
+E-CIDMeasurementInitiationRequest : (E-CIDMeasurementInitiationRequest) 				---- (SEQUENCE) ---- [UNK] ----PATH: E-CIDMeasurementInitiationRequest
+    protocolIEs : (E-CIDMeasurementInitiationRequest-IEs) 				---- (IE-LIST) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs
+        LMF-UE-Measurement-ID : (Measurement-ID) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->LMF-UE-Measurement-ID
+        ReportCharacteristics : (ReportCharacteristics) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->ReportCharacteristics
+        MeasurementPeriodicity : (MeasurementPeriodicity) 				---- (PRIMITIVE) ---- [C] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->MeasurementPeriodicity
+        MeasurementQuantities : (MeasurementQuantities) 				---- (EXTERNAL) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->MeasurementQuantities
+        OtherRATMeasurementQuantities : (OtherRATMeasurementQuantities) 				---- (EXTERNAL) ---- [O] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->OtherRATMeasurementQuantities
+        WLANMeasurementQuantities : (WLANMeasurementQuantities) 				---- (EXTERNAL) ---- [O] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->WLANMeasurementQuantities

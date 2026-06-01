@@ -1,0 +1,30 @@
+
+E-CIDMeasurementReport : (E-CIDMeasurementReport) 				---- (SEQUENCE) ---- [UNK] ----PATH: E-CIDMeasurementReport
+    protocolIEs : (E-CIDMeasurementReport-IEs) 				---- (IE-LIST) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs
+        LMF-UE-Measurement-ID : (Measurement-ID) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->LMF-UE-Measurement-ID
+        RAN-UE-Measurement-ID : (Measurement-ID) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->RAN-UE-Measurement-ID
+        E-CID-MeasurementResult : (E-CID-MeasurementResult) 				---- (SEQUENCE) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult
+            servingCell-ID : (NG-RAN-CGI) 				---- (SEQUENCE) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->servingCell-ID
+                pLMN-Identity : (PLMN-Identity) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->servingCell-ID->pLMN-Identity
+                nG-RANcell : (NG-RANCell) 				---- (CHOICE) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->servingCell-ID->nG-RANcell
+                    eUTRA-CellID : (EUTRACellIdentifier) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->servingCell-ID->nG-RANcell->eUTRA-CellID
+                    nR-CellID : (NRCellIdentifier) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->servingCell-ID->nG-RANcell->nR-CellID
+                iE-Extensions : (NG-RAN-CGI-ExtIEs) 				---- (ε) ---- [O] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->servingCell-ID->iE-Extensions
+            servingCellTAC : (TAC) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->servingCellTAC
+            nG-RANAccessPointPosition : (NG-RANAccessPointPosition) 				---- (SEQUENCE) ---- [O] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->nG-RANAccessPointPosition
+                latitudeSign : (NG-RANAccessPointPosition-latitudeSign) 				---- (ENUMERATED) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->nG-RANAccessPointPosition->latitudeSign
+                    north : (north) 				---- (ENUM-VALUE) ---- [UNK] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->nG-RANAccessPointPosition->latitudeSign->north
+                    south : (south) 				---- (ENUM-VALUE) ---- [UNK] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->nG-RANAccessPointPosition->latitudeSign->south
+                longitude : (INTEGER) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->nG-RANAccessPointPosition->longitude
+                directionOfAltitude : (NG-RANAccessPointPosition-directionOfAltitude) 				---- (ENUMERATED) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->nG-RANAccessPointPosition->directionOfAltitude
+                    height : (height) 				---- (ENUM-VALUE) ---- [UNK] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->nG-RANAccessPointPosition->directionOfAltitude->height
+                    depth : (depth) 				---- (ENUM-VALUE) ---- [UNK] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->nG-RANAccessPointPosition->directionOfAltitude->depth
+                uncertaintySemi-major : (INTEGER) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->nG-RANAccessPointPosition->uncertaintySemi-major
+                uncertaintySemi-minor : (INTEGER) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->nG-RANAccessPointPosition->uncertaintySemi-minor
+                orientationOfMajorAxis : (INTEGER) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->nG-RANAccessPointPosition->orientationOfMajorAxis
+                uncertaintyAltitude : (INTEGER) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->nG-RANAccessPointPosition->uncertaintyAltitude
+                confidence : (INTEGER) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->nG-RANAccessPointPosition->confidence
+                iE-Extensions : (NG-RANAccessPointPosition-ExtIEs) 				---- (ε) ---- [O] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->nG-RANAccessPointPosition->iE-Extensions
+            measuredResults : (MeasuredResults) 				---- (EXTERNAL) ---- [O] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->measuredResults
+            iE-Extensions : (E-CID-MeasurementResult-ExtIEs) 				---- (ε) ---- [O] ----PATH: E-CIDMeasurementReport->protocolIEs->E-CID-MeasurementResult->iE-Extensions
+        Cell-Portion-ID : (Cell-Portion-ID) 				---- (PRIMITIVE) ---- [O] ----PATH: E-CIDMeasurementReport->protocolIEs->Cell-Portion-ID

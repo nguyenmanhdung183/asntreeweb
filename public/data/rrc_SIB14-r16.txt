@@ -1,0 +1,4 @@
+
+SIB14-r16 : (SIB14-r16) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB14-r16
+    sl-V2X-ConfigCommonExt-r16 : (OCTET STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB14-r16->sl-V2X-ConfigCommonExt-r16
+    lateNonCriticalExtension : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB14-r16->lateNonCriticalExtension

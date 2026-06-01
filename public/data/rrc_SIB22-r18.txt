@@ -1,0 +1,11 @@
+
+SIB22-r18 : (SIB22-r18) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB22-r18
+    atg-Config-r18 : (ATG-Config-r18) 				---- (SEQUENCE) ---- [O] ----PATH: SIB22-r18->atg-Config-r18
+        atg-gNB-Location-r18 : (ReferenceLocation-r17) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB22-r18->atg-Config-r18->atg-gNB-Location-r18
+        height-gNB-r18 : (INTEGER) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB22-r18->atg-Config-r18->height-gNB-r18
+        cellSpecificKoffset-r18 : (INTEGER) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB22-r18->atg-Config-r18->cellSpecificKoffset-r18
+        ta-ReportATG-r18 : (ATG-Config-r18-ta-ReportATG-r18) 				---- (ENUMERATED) ---- [M] ----PATH: SIB22-r18->atg-Config-r18->ta-ReportATG-r18
+            enabled : (enabled) 				---- (ENUM) ---- [UNK] ----PATH: SIB22-r18->atg-Config-r18->ta-ReportATG-r18->enabled
+    hs-ATG-CellReselectionSet-r18 : (SIB22-r18-hs-ATG-CellReselectionSet-r18) 				---- (ENUMERATED) ---- [O] ----PATH: SIB22-r18->hs-ATG-CellReselectionSet-r18
+        true : (true) 				---- (ENUM) ---- [UNK] ----PATH: SIB22-r18->hs-ATG-CellReselectionSet-r18->true
+    lateNonCriticalExtension : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB22-r18->lateNonCriticalExtension

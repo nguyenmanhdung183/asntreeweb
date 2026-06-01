@@ -1,0 +1,36 @@
+
+PCCH-Message : (PCCH-Message) 				---- (SEQUENCE) ---- [UNK] ----PATH: PCCH-Message
+    message : (PCCH-MessageType) 				---- (CHOICE) ---- [M] ----PATH: PCCH-Message->message
+        c1 : (PCCH-MessageType-c1) 				---- (CHOICE) ---- [M] ----PATH: PCCH-Message->message->c1
+            paging : (Paging) 				---- (SEQUENCE) ---- [M] ----PATH: PCCH-Message->message->c1->paging
+                pagingRecordList : (PagingRecordList) 				---- (SEQUENCE-OF) ---- [O] ----PATH: PCCH-Message->message->c1->paging->pagingRecordList
+                    [item] : (PagingRecord) 				---- (SEQUENCE) ---- [UNK] ----PATH: PCCH-Message->message->c1->paging->pagingRecordList->[item]
+                        ue-Identity : (PagingUE-Identity) 				---- (CHOICE) ---- [M] ----PATH: PCCH-Message->message->c1->paging->pagingRecordList->[item]->ue-Identity
+                            ng-5G-S-TMSI : (NG-5G-S-TMSI) 				---- (EXTERNAL) ---- [M] ----PATH: PCCH-Message->message->c1->paging->pagingRecordList->[item]->ue-Identity->ng-5G-S-TMSI
+                            fullI-RNTI : (I-RNTI-Value) 				---- (EXTERNAL) ---- [M] ----PATH: PCCH-Message->message->c1->paging->pagingRecordList->[item]->ue-Identity->fullI-RNTI
+                        accessType : (PagingRecord-accessType) 				---- (ENUMERATED) ---- [M] ----PATH: PCCH-Message->message->c1->paging->pagingRecordList->[item]->accessType
+                            non3GPP : (non3GPP) 				---- (ENUM) ---- [UNK] ----PATH: PCCH-Message->message->c1->paging->pagingRecordList->[item]->accessType->non3GPP
+                lateNonCriticalExtension : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: PCCH-Message->message->c1->paging->lateNonCriticalExtension
+                nonCriticalExtension : (Paging-v1700-IEs) 				---- (SEQUENCE) ---- [O] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension
+                    pagingRecordList-v1700 : (PagingRecordList-v1700) 				---- (SEQUENCE-OF) ---- [O] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->pagingRecordList-v1700
+                        [item] : (PagingRecord-v1700) 				---- (SEQUENCE) ---- [UNK] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->pagingRecordList-v1700->[item]
+                            pagingCause-r17 : (PagingRecord-v1700-pagingCause-r17) 				---- (ENUMERATED) ---- [M] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->pagingRecordList-v1700->[item]->pagingCause-r17
+                                voice : (voice) 				---- (ENUM) ---- [UNK] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->pagingRecordList-v1700->[item]->pagingCause-r17->voice
+                    pagingGroupList-r17 : (PagingGroupList-r17) 				---- (SEQUENCE-OF) ---- [O] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->pagingGroupList-r17
+                        [item] : (TMGI-r17) 				---- (SEQUENCE) ---- [UNK] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->pagingGroupList-r17->[item]
+                            plmn-Id-r17 : (TMGI-r17-plmn-Id-r17) 				---- (CHOICE) ---- [M] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->pagingGroupList-r17->[item]->plmn-Id-r17
+                                plmn-Index : (INTEGER) 				---- (PRIMITIVE) ---- [M] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->pagingGroupList-r17->[item]->plmn-Id-r17->plmn-Index
+                                explicitValue : (PLMN-Identity) 				---- (PRIMITIVE) ---- [M] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->pagingGroupList-r17->[item]->plmn-Id-r17->explicitValue
+                            serviceId-r17 : (OCTET STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->pagingGroupList-r17->[item]->serviceId-r17
+                    nonCriticalExtension : (Paging-v1800-IEs) 				---- (SEQUENCE) ---- [O] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->nonCriticalExtension
+                        pagingRecordList-v1800 : (PagingRecordList-v1800) 				---- (SEQUENCE-OF) ---- [O] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->nonCriticalExtension->pagingRecordList-v1800
+                            [item] : (PagingRecord-v1800) 				---- (SEQUENCE) ---- [UNK] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->nonCriticalExtension->pagingRecordList-v1800->[item]
+                                mt-SDT : (PagingRecord-v1800-mt-SDT) 				---- (ENUMERATED) ---- [M] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->nonCriticalExtension->pagingRecordList-v1800->[item]->mt-SDT
+                                    true : (true) 				---- (ENUM) ---- [UNK] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->nonCriticalExtension->pagingRecordList-v1800->[item]->mt-SDT->true
+                        pagingGroupList-v1800 : (PagingGroupList-v1800) 				---- (SEQUENCE-OF) ---- [O] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->nonCriticalExtension->pagingGroupList-v1800
+                            [item] : (GroupPaging-r18) 				---- (SEQUENCE) ---- [UNK] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->nonCriticalExtension->pagingGroupList-v1800->[item]
+                                inactiveReceptionAllowed-r18 : (GroupPaging-r18-inactiveReceptionAllowed-r18) 				---- (ENUMERATED) ---- [M] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->nonCriticalExtension->pagingGroupList-v1800->[item]->inactiveReceptionAllowed-r18
+                                    true : (true) 				---- (ENUM) ---- [UNK] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->nonCriticalExtension->pagingGroupList-v1800->[item]->inactiveReceptionAllowed-r18->true
+                        nonCriticalExtension : (Paging-v1800-IEs-nonCriticalExtension) 				---- (SEQUENCE) ---- [M] ----PATH: PCCH-Message->message->c1->paging->nonCriticalExtension->nonCriticalExtension->nonCriticalExtension
+            spare1 : (NULL) 				---- (PRIMITIVE) ---- [M] ----PATH: PCCH-Message->message->c1->spare1
+        messageClassExtension : (PCCH-MessageType-messageClassExtension) 				---- (SEQUENCE) ---- [M] ----PATH: PCCH-Message->message->messageClassExtension

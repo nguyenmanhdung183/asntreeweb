@@ -1,0 +1,6 @@
+
+SIB23-r18 : (SIB23-r18) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB23-r18
+    segmentNumber-r18 : (INTEGER) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB23-r18->segmentNumber-r18
+    segmentType-r18 : (SIB23-r18-segmentType-r18) 				---- (ENUMERATED) ---- [M] ----PATH: SIB23-r18->segmentType-r18
+        notLastSegment : (notLastSegment) 				---- (ENUM) ---- [UNK] ----PATH: SIB23-r18->segmentType-r18->notLastSegment
+        lastSegment : (lastSegment) 				---- (ENUM) ---- [UNK] ----PATH: SIB23-r18->segmentType-r18->lastSegment

@@ -1,0 +1,6 @@
+
+SIB17bis-r18 : (SIB17bis-r18) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB17bis-r18
+    segmentNumber-r18 : (INTEGER) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB17bis-r18->segmentNumber-r18
+    segmentType-r18 : (SIB17bis-r18-segmentType-r18) 				---- (ENUMERATED) ---- [M] ----PATH: SIB17bis-r18->segmentType-r18
+        notLastSegment : (notLastSegment) 				---- (ENUM) ---- [UNK] ----PATH: SIB17bis-r18->segmentType-r18->notLastSegment
+        lastSegment : (lastSegment) 				---- (ENUM) ---- [UNK] ----PATH: SIB17bis-r18->segmentType-r18->lastSegment

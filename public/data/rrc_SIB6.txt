@@ -1,0 +1,6 @@
+
+SIB6 : (SIB6) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB6
+    messageIdentifier : (BIT STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB6->messageIdentifier
+    serialNumber : (BIT STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB6->serialNumber
+    warningType : (OCTET STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB6->warningType
+    lateNonCriticalExtension : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB6->lateNonCriticalExtension

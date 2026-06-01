@@ -1,0 +1,3 @@
+
+PrivateMessage : (PrivateMessage) 				---- (SEQUENCE) ---- [UNK] ----PATH: PrivateMessage
+    privateIEs : (PrivateIE-Container) 				---- (EXTERNAL) ---- [M] ----PATH: PrivateMessage->privateIEs

@@ -1,0 +1,10 @@
+
+SIB21-r17 : (SIB21-r17) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB21-r17
+    mbs-FSAI-IntraFreq-r17 : (MBS-FSAI-List-r17) 				---- (SEQUENCE-OF) ---- [O] ----PATH: SIB21-r17->mbs-FSAI-IntraFreq-r17
+        [item] : (MBS-FSAI-r17) 				---- (EXTERNAL) ---- [UNK] ----PATH: SIB21-r17->mbs-FSAI-IntraFreq-r17->[item]
+    mbs-FSAI-InterFreqList-r17 : (MBS-FSAI-InterFreqList-r17) 				---- (SEQUENCE-OF) ---- [O] ----PATH: SIB21-r17->mbs-FSAI-InterFreqList-r17
+        [item] : (MBS-FSAI-InterFreq-r17) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB21-r17->mbs-FSAI-InterFreqList-r17->[item]
+            dl-CarrierFreq-r17 : (ARFCN-ValueNR) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB21-r17->mbs-FSAI-InterFreqList-r17->[item]->dl-CarrierFreq-r17
+            mbs-FSAI-List-r17 : (MBS-FSAI-List-r17) 				---- (SEQUENCE-OF) ---- [M] ----PATH: SIB21-r17->mbs-FSAI-InterFreqList-r17->[item]->mbs-FSAI-List-r17
+                [item] : (MBS-FSAI-r17) 				---- (EXTERNAL) ---- [UNK] ----PATH: SIB21-r17->mbs-FSAI-InterFreqList-r17->[item]->mbs-FSAI-List-r17->[item]
+    lateNonCriticalExtension : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB21-r17->lateNonCriticalExtension

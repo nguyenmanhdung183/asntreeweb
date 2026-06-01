@@ -1,0 +1,14 @@
+
+OTDOAInformationFailure : (OTDOAInformationFailure) 				---- (SEQUENCE) ---- [UNK] ----PATH: OTDOAInformationFailure
+    protocolIEs : (OTDOAInformationFailure-IEs) 				---- (IE-LIST) ---- [M] ----PATH: OTDOAInformationFailure->protocolIEs
+        Cause : (Cause) 				---- (CHOICE) ---- [M] ----PATH: OTDOAInformationFailure->protocolIEs->Cause
+            radioNetwork : (CauseRadioNetwork) 				---- (PRIMITIVE) ---- [M] ----PATH: OTDOAInformationFailure->protocolIEs->Cause->radioNetwork
+            protocol : (CauseProtocol) 				---- (PRIMITIVE) ---- [M] ----PATH: OTDOAInformationFailure->protocolIEs->Cause->protocol
+            misc : (CauseMisc) 				---- (PRIMITIVE) ---- [M] ----PATH: OTDOAInformationFailure->protocolIEs->Cause->misc
+        CriticalityDiagnostics : (CriticalityDiagnostics) 				---- (SEQUENCE) ---- [O] ----PATH: OTDOAInformationFailure->protocolIEs->CriticalityDiagnostics
+            procedureCode : (ProcedureCode) 				---- (PRIMITIVE) ---- [O] ----PATH: OTDOAInformationFailure->protocolIEs->CriticalityDiagnostics->procedureCode
+            triggeringMessage : (TriggeringMessage) 				---- (PRIMITIVE) ---- [O] ----PATH: OTDOAInformationFailure->protocolIEs->CriticalityDiagnostics->triggeringMessage
+            procedureCriticality : (Criticality) 				---- (PRIMITIVE) ---- [O] ----PATH: OTDOAInformationFailure->protocolIEs->CriticalityDiagnostics->procedureCriticality
+            nrppatransactionID : (NRPPATransactionID) 				---- (PRIMITIVE) ---- [O] ----PATH: OTDOAInformationFailure->protocolIEs->CriticalityDiagnostics->nrppatransactionID
+            iEsCriticalityDiagnostics : (CriticalityDiagnostics-IE-List) 				---- (EXTERNAL) ---- [O] ----PATH: OTDOAInformationFailure->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics
+            iE-Extensions : (CriticalityDiagnostics-ExtIEs) 				---- (ε) ---- [O] ----PATH: OTDOAInformationFailure->protocolIEs->CriticalityDiagnostics->iE-Extensions

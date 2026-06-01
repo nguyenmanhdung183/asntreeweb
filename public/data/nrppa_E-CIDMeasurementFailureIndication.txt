@@ -1,0 +1,9 @@
+
+E-CIDMeasurementFailureIndication : (E-CIDMeasurementFailureIndication) 				---- (SEQUENCE) ---- [UNK] ----PATH: E-CIDMeasurementFailureIndication
+    protocolIEs : (E-CIDMeasurementFailureIndication-IEs) 				---- (IE-LIST) ---- [M] ----PATH: E-CIDMeasurementFailureIndication->protocolIEs
+        LMF-UE-Measurement-ID : (Measurement-ID) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementFailureIndication->protocolIEs->LMF-UE-Measurement-ID
+        RAN-UE-Measurement-ID : (Measurement-ID) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementFailureIndication->protocolIEs->RAN-UE-Measurement-ID
+        Cause : (Cause) 				---- (CHOICE) ---- [M] ----PATH: E-CIDMeasurementFailureIndication->protocolIEs->Cause
+            radioNetwork : (CauseRadioNetwork) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementFailureIndication->protocolIEs->Cause->radioNetwork
+            protocol : (CauseProtocol) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementFailureIndication->protocolIEs->Cause->protocol
+            misc : (CauseMisc) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementFailureIndication->protocolIEs->Cause->misc

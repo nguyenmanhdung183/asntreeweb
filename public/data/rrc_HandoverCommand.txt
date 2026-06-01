@@ -1,0 +1,14 @@
+
+HandoverCommand : (HandoverCommand) 				---- (SEQUENCE) ---- [UNK] ----PATH: HandoverCommand
+    criticalExtensions : (HandoverCommand-criticalExtensions) 				---- (CHOICE) ---- [M] ----PATH: HandoverCommand->criticalExtensions
+        c1 : (HandoverCommand-criticalExtensions-c1) 				---- (CHOICE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1
+            handoverCommand : (HandoverCommand-IEs) 				---- (SEQUENCE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1->handoverCommand
+                handoverCommandMessage : (OCTET STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1->handoverCommand->handoverCommandMessage
+                nonCriticalExtension : (HandoverCommand-v1800-IEs) 				---- (SEQUENCE) ---- [O] ----PATH: HandoverCommand->criticalExtensions->c1->handoverCommand->nonCriticalExtension
+                    candPSCellExecutionConditionInfo-r18 : (CandPSCellExecutionConditionInfo-r18) 				---- (SEQUENCE) ---- [O] ----PATH: HandoverCommand->criticalExtensions->c1->handoverCommand->nonCriticalExtension->candPSCellExecutionConditionInfo-r18
+                        candPSCellExecCondReportConfigNR-r18 : (SEQUENCE) 				---- (EXTERNAL) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1->handoverCommand->nonCriticalExtension->candPSCellExecutionConditionInfo-r18->candPSCellExecCondReportConfigNR-r18
+                    nonCriticalExtension : (HandoverCommand-v1800-IEs-nonCriticalExtension) 				---- (SEQUENCE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1->handoverCommand->nonCriticalExtension->nonCriticalExtension
+            spare3 : (NULL) 				---- (PRIMITIVE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1->spare3
+            spare2 : (NULL) 				---- (PRIMITIVE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1->spare2
+            spare1 : (NULL) 				---- (PRIMITIVE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (HandoverCommand-criticalExtensions-criticalExtensionsFuture) 				---- (SEQUENCE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->criticalExtensionsFuture

@@ -1,0 +1,15 @@
+
+UERadioAccessCapabilityInformation : (UERadioAccessCapabilityInformation) 				---- (SEQUENCE) ---- [UNK] ----PATH: UERadioAccessCapabilityInformation
+    criticalExtensions : (UERadioAccessCapabilityInformation-criticalExtensions) 				---- (CHOICE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions
+        c1 : (UERadioAccessCapabilityInformation-criticalExtensions-c1) 				---- (CHOICE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1
+            ueRadioAccessCapabilityInformation : (UERadioAccessCapabilityInformation-IEs) 				---- (SEQUENCE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->ueRadioAccessCapabilityInformation
+                ue-RadioAccessCapabilityInfo : (OCTET STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->ueRadioAccessCapabilityInformation->ue-RadioAccessCapabilityInfo
+                nonCriticalExtension : (UERadioAccessCapabilityInformation-IEs-nonCriticalExtension) 				---- (SEQUENCE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->ueRadioAccessCapabilityInformation->nonCriticalExtension
+            spare7 : (NULL) 				---- (PRIMITIVE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->spare7
+            spare6 : (NULL) 				---- (PRIMITIVE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->spare6
+            spare5 : (NULL) 				---- (PRIMITIVE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->spare5
+            spare4 : (NULL) 				---- (PRIMITIVE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->spare4
+            spare3 : (NULL) 				---- (PRIMITIVE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->spare3
+            spare2 : (NULL) 				---- (PRIMITIVE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->spare2
+            spare1 : (NULL) 				---- (PRIMITIVE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (UERadioAccessCapabilityInformation-criticalExtensions-criticalExtensionsFuture) 				---- (SEQUENCE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->criticalExtensionsFuture

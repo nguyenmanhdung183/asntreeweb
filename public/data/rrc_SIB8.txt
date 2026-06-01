@@ -1,0 +1,11 @@
+
+SIB8 : (SIB8) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB8
+    messageIdentifier : (BIT STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB8->messageIdentifier
+    serialNumber : (BIT STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB8->serialNumber
+    warningMessageSegmentType : (SIB8-warningMessageSegmentType) 				---- (ENUMERATED) ---- [M] ----PATH: SIB8->warningMessageSegmentType
+        notLastSegment : (notLastSegment) 				---- (ENUM) ---- [UNK] ----PATH: SIB8->warningMessageSegmentType->notLastSegment
+        lastSegment : (lastSegment) 				---- (ENUM) ---- [UNK] ----PATH: SIB8->warningMessageSegmentType->lastSegment
+    warningMessageSegment : (OCTET STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB8->warningMessageSegment
+    dataCodingScheme : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB8->dataCodingScheme
+    warningAreaCoordinatesSegment : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB8->warningAreaCoordinatesSegment
+    lateNonCriticalExtension : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB8->lateNonCriticalExtension

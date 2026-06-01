@@ -1,0 +1,15 @@
+
+E-CIDMeasurementInitiationFailure : (E-CIDMeasurementInitiationFailure) 				---- (SEQUENCE) ---- [UNK] ----PATH: E-CIDMeasurementInitiationFailure
+    protocolIEs : (E-CIDMeasurementInitiationFailure-IEs) 				---- (IE-LIST) ---- [M] ----PATH: E-CIDMeasurementInitiationFailure->protocolIEs
+        LMF-UE-Measurement-ID : (Measurement-ID) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementInitiationFailure->protocolIEs->LMF-UE-Measurement-ID
+        Cause : (Cause) 				---- (CHOICE) ---- [M] ----PATH: E-CIDMeasurementInitiationFailure->protocolIEs->Cause
+            radioNetwork : (CauseRadioNetwork) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementInitiationFailure->protocolIEs->Cause->radioNetwork
+            protocol : (CauseProtocol) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementInitiationFailure->protocolIEs->Cause->protocol
+            misc : (CauseMisc) 				---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementInitiationFailure->protocolIEs->Cause->misc
+        CriticalityDiagnostics : (CriticalityDiagnostics) 				---- (SEQUENCE) ---- [O] ----PATH: E-CIDMeasurementInitiationFailure->protocolIEs->CriticalityDiagnostics
+            procedureCode : (ProcedureCode) 				---- (PRIMITIVE) ---- [O] ----PATH: E-CIDMeasurementInitiationFailure->protocolIEs->CriticalityDiagnostics->procedureCode
+            triggeringMessage : (TriggeringMessage) 				---- (PRIMITIVE) ---- [O] ----PATH: E-CIDMeasurementInitiationFailure->protocolIEs->CriticalityDiagnostics->triggeringMessage
+            procedureCriticality : (Criticality) 				---- (PRIMITIVE) ---- [O] ----PATH: E-CIDMeasurementInitiationFailure->protocolIEs->CriticalityDiagnostics->procedureCriticality
+            nrppatransactionID : (NRPPATransactionID) 				---- (PRIMITIVE) ---- [O] ----PATH: E-CIDMeasurementInitiationFailure->protocolIEs->CriticalityDiagnostics->nrppatransactionID
+            iEsCriticalityDiagnostics : (CriticalityDiagnostics-IE-List) 				---- (EXTERNAL) ---- [O] ----PATH: E-CIDMeasurementInitiationFailure->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics
+            iE-Extensions : (CriticalityDiagnostics-ExtIEs) 				---- (ε) ---- [O] ----PATH: E-CIDMeasurementInitiationFailure->protocolIEs->CriticalityDiagnostics->iE-Extensions

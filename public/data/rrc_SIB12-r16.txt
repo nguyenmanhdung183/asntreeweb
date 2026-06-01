@@ -1,0 +1,6 @@
+
+SIB12-r16 : (SIB12-r16) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB12-r16
+    segmentNumber-r16 : (INTEGER) 				---- (PRIMITIVE) ---- [M] ----PATH: SIB12-r16->segmentNumber-r16
+    segmentType-r16 : (SIB12-r16-segmentType-r16) 				---- (ENUMERATED) ---- [M] ----PATH: SIB12-r16->segmentType-r16
+        notLastSegment : (notLastSegment) 				---- (ENUM) ---- [UNK] ----PATH: SIB12-r16->segmentType-r16->notLastSegment
+        lastSegment : (lastSegment) 				---- (ENUM) ---- [UNK] ----PATH: SIB12-r16->segmentType-r16->lastSegment

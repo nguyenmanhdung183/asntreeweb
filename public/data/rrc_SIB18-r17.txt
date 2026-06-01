@@ -1,0 +1,5 @@
+
+SIB18-r17 : (SIB18-r17) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB18-r17
+    gin-ElementList-r17 : (SEQUENCE) 				---- (EXTERNAL) ---- [O] ----PATH: SIB18-r17->gin-ElementList-r17
+    gins-PerSNPN-List-r17 : (SEQUENCE) 				---- (EXTERNAL) ---- [O] ----PATH: SIB18-r17->gins-PerSNPN-List-r17
+    lateNonCriticalExtension : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB18-r17->lateNonCriticalExtension

@@ -1,0 +1,6 @@
+
+SIB10-r16 : (SIB10-r16) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB10-r16
+    hrnn-List-r16 : (HRNN-List-r16) 				---- (SEQUENCE-OF) ---- [O] ----PATH: SIB10-r16->hrnn-List-r16
+        [item] : (HRNN-r16) 				---- (SEQUENCE) ---- [UNK] ----PATH: SIB10-r16->hrnn-List-r16->[item]
+            hrnn-r16 : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB10-r16->hrnn-List-r16->[item]->hrnn-r16
+    lateNonCriticalExtension : (OCTET STRING) 				---- (PRIMITIVE) ---- [O] ----PATH: SIB10-r16->lateNonCriticalExtension

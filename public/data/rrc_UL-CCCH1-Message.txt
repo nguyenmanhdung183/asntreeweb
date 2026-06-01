@@ -1,0 +1,40 @@
+
+UL-CCCH1-Message : (UL-CCCH1-Message) 				---- (SEQUENCE) ---- [UNK] ----PATH: UL-CCCH1-Message
+    message : (UL-CCCH1-MessageType) 				---- (CHOICE) ---- [M] ----PATH: UL-CCCH1-Message->message
+        c1 : (UL-CCCH1-MessageType-c1) 				---- (CHOICE) ---- [M] ----PATH: UL-CCCH1-Message->message->c1
+            rrcResumeRequest1 : (RRCResumeRequest1) 				---- (SEQUENCE) ---- [M] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1
+                rrcResumeRequest1 : (RRCResumeRequest1-IEs) 				---- (SEQUENCE) ---- [M] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1
+                    resumeIdentity : (I-RNTI-Value) 				---- (EXTERNAL) ---- [M] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeIdentity
+                    resumeMAC-I : (BIT STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeMAC-I
+                    resumeCause : (ResumeCause) 				---- (ENUMERATED) ---- [M] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause
+                        emergency : (emergency) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->emergency
+                        highPriorityAccess : (highPriorityAccess) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->highPriorityAccess
+                        mt-Access : (mt-Access) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->mt-Access
+                        mo-Signalling : (mo-Signalling) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->mo-Signalling
+                        emergency : (emergency) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->emergency
+                        highPriorityAccess : (highPriorityAccess) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->highPriorityAccess
+                        mt-Access : (mt-Access) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->mt-Access
+                        mo-Signalling : (mo-Signalling) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->mo-Signalling
+                        mo-Data : (mo-Data) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->mo-Data
+                        mo-VoiceCall : (mo-VoiceCall) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->mo-VoiceCall
+                        mo-VideoCall : (mo-VideoCall) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->mo-VideoCall
+                        mo-SMS : (mo-SMS) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->mo-SMS
+                        rna-Update : (rna-Update) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->rna-Update
+                        mps-PriorityAccess : (mps-PriorityAccess) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->mps-PriorityAccess
+                        mcs-PriorityAccess : (mcs-PriorityAccess) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->mcs-PriorityAccess
+                        mt-SDT-v1810 : (mt-SDT-v1810) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->mt-SDT-v1810
+                        srs-PosConfigOrActivationReq-v1800 : (srs-PosConfigOrActivationReq-v1800) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->srs-PosConfigOrActivationReq-v1800
+                        spare3 : (spare3) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->spare3
+                        spare2 : (spare2) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->spare2
+                        spare1 : (spare1) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->spare1
+                        mcs-PriorityAccess : (mcs-PriorityAccess) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->mcs-PriorityAccess
+                        mt-SDT-v1810 : (mt-SDT-v1810) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->mt-SDT-v1810
+                        srs-PosConfigOrActivationReq-v1800 : (srs-PosConfigOrActivationReq-v1800) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->srs-PosConfigOrActivationReq-v1800
+                        spare3 : (spare3) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->spare3
+                        spare2 : (spare2) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->spare2
+                        spare1 : (spare1) 				---- (ENUM) ---- [UNK] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->resumeCause->spare1
+                    spare : (BIT STRING) 				---- (PRIMITIVE) ---- [M] ----PATH: UL-CCCH1-Message->message->c1->rrcResumeRequest1->rrcResumeRequest1->spare
+            spare3 : (NULL) 				---- (PRIMITIVE) ---- [M] ----PATH: UL-CCCH1-Message->message->c1->spare3
+            spare2 : (NULL) 				---- (PRIMITIVE) ---- [M] ----PATH: UL-CCCH1-Message->message->c1->spare2
+            spare1 : (NULL) 				---- (PRIMITIVE) ---- [M] ----PATH: UL-CCCH1-Message->message->c1->spare1
+        messageClassExtension : (UL-CCCH1-MessageType-messageClassExtension) 				---- (SEQUENCE) ---- [M] ----PATH: UL-CCCH1-Message->message->messageClassExtension
