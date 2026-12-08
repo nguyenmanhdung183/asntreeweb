@@ -1,0 +1,8 @@
+RetrieveUEInformation : (RetrieveUEInformation) ---- (SEQUENCE) ---- [UNK] ----PATH: RetrieveUEInformation
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: RetrieveUEInformation->protocolIEs
+        S-TMSI : (S-TMSI) ---- (SEQUENCE) ---- [M] ----PATH: RetrieveUEInformation->protocolIEs->S-TMSI
+            mMEC : (MME-Code) ---- (PRIMITIVE) ---- [M] ----PATH: RetrieveUEInformation->protocolIEs->S-TMSI->mMEC
+            m-TMSI : (M-TMSI) ---- (PRIMITIVE) ---- [M] ----PATH: RetrieveUEInformation->protocolIEs->S-TMSI->m-TMSI
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: RetrieveUEInformation->protocolIEs->S-TMSI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RetrieveUEInformation->protocolIEs->S-TMSI->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RetrieveUEInformation->protocolIEs->...

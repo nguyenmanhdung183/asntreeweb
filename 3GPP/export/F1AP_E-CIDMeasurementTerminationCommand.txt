@@ -1,0 +1,7 @@
+E-CIDMeasurementTerminationCommand : (E-CIDMeasurementTerminationCommand) ---- (SEQUENCE) ---- [UNK] ----PATH: E-CIDMeasurementTerminationCommand
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: E-CIDMeasurementTerminationCommand->protocolIEs
+        GNB-CU-UE-F1AP-ID : (GNB-CU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementTerminationCommand->protocolIEs->GNB-CU-UE-F1AP-ID
+        GNB-DU-UE-F1AP-ID : (GNB-DU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementTerminationCommand->protocolIEs->GNB-DU-UE-F1AP-ID
+        LMF-UE-MeasurementID : (LMF-UE-MeasurementID) ---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementTerminationCommand->protocolIEs->LMF-UE-MeasurementID
+        RAN-UE-MeasurementID : (RAN-UE-MeasurementID) ---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementTerminationCommand->protocolIEs->RAN-UE-MeasurementID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: E-CIDMeasurementTerminationCommand->protocolIEs->...

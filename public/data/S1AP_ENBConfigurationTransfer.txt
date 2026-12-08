@@ -1,0 +1,56 @@
+ENBConfigurationTransfer : (ENBConfigurationTransfer) ---- (SEQUENCE) ---- [UNK] ----PATH: ENBConfigurationTransfer
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs
+        SONConfigurationTransfer : (SONConfigurationTransfer) ---- (SEQUENCE) ---- [O] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer
+            targeteNB-ID : (TargeteNB-ID) ---- (SEQUENCE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID
+                global-ENB-ID : (Global-ENB-ID) ---- (SEQUENCE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID->global-ENB-ID
+                    pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID->global-ENB-ID->pLMNidentity
+                    eNB-ID : (ENB-ID) ---- (CHOICE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID->global-ENB-ID->eNB-ID
+                        macroENB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID->global-ENB-ID->eNB-ID->macroENB-ID
+                        homeENB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID->global-ENB-ID->eNB-ID->homeENB-ID
+                        short-macroENB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID->global-ENB-ID->eNB-ID->short-macroENB-ID
+                        long-macroENB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID->global-ENB-ID->eNB-ID->long-macroENB-ID
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID->global-ENB-ID->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID->global-ENB-ID->iE-Extensions->...
+                selected-TAI : (TAI) ---- (SEQUENCE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID->selected-TAI
+                    pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID->selected-TAI->pLMNidentity
+                    tAC : (TAC) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID->selected-TAI->tAC
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID->selected-TAI->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID->selected-TAI->iE-Extensions->...
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->targeteNB-ID->iE-Extensions->...
+            sourceeNB-ID : (SourceeNB-ID) ---- (SEQUENCE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID
+                global-ENB-ID : (Global-ENB-ID) ---- (SEQUENCE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID->global-ENB-ID
+                    pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID->global-ENB-ID->pLMNidentity
+                    eNB-ID : (ENB-ID) ---- (CHOICE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID->global-ENB-ID->eNB-ID
+                        macroENB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID->global-ENB-ID->eNB-ID->macroENB-ID
+                        homeENB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID->global-ENB-ID->eNB-ID->homeENB-ID
+                        short-macroENB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID->global-ENB-ID->eNB-ID->short-macroENB-ID
+                        long-macroENB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID->global-ENB-ID->eNB-ID->long-macroENB-ID
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID->global-ENB-ID->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID->global-ENB-ID->iE-Extensions->...
+                selected-TAI : (TAI) ---- (SEQUENCE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID->selected-TAI
+                    pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID->selected-TAI->pLMNidentity
+                    tAC : (TAC) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID->selected-TAI->tAC
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID->selected-TAI->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID->selected-TAI->iE-Extensions->...
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sourceeNB-ID->iE-Extensions->...
+            sONInformation : (SONInformation) ---- (CHOICE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sONInformation
+                sONInformationRequest : (SONInformationRequest) ---- (ENUMERATED) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sONInformation->sONInformationRequest
+                    x2TNL-Configuration-Info : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sONInformation->sONInformationRequest->x2TNL-Configuration-Info
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sONInformation->sONInformationRequest->...
+                    time-Synchronisation-Info : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sONInformation->sONInformationRequest->time-Synchronisation-Info
+                    activate-Muting : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sONInformation->sONInformationRequest->activate-Muting
+                    deactivate-Muting : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sONInformation->sONInformationRequest->deactivate-Muting
+                sONInformationReply : (SONInformationReply) ---- (SEQUENCE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sONInformation->sONInformationReply
+                    x2TNLConfigurationInfo : (X2TNLConfigurationInfo) ---- (SEQUENCE) ---- [O] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sONInformation->sONInformationReply->x2TNLConfigurationInfo
+                        eNBX2TransportLayerAddresses : (ENBX2TLAs) ---- (SEQUENCE-OF) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sONInformation->sONInformationReply->x2TNLConfigurationInfo->eNBX2TransportLayerAddresses
+                            [item] : (TransportLayerAddress) ---- (PRIMITIVE) ---- [UNK] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sONInformation->sONInformationReply->x2TNLConfigurationInfo->eNBX2TransportLayerAddresses->[item]
+                        iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sONInformation->sONInformationReply->x2TNLConfigurationInfo->iE-Extensions
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sONInformation->sONInformationReply->x2TNLConfigurationInfo->iE-Extensions->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sONInformation->sONInformationReply->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sONInformation->sONInformationReply->iE-Extensions->...
+                sONInformation-Extension : (SONInformation-Extension) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->sONInformation->sONInformation-Extension
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBConfigurationTransfer->protocolIEs->SONConfigurationTransfer->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBConfigurationTransfer->protocolIEs->...

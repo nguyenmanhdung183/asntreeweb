@@ -1,0 +1,29 @@
+SecurityModeCommand : (SecurityModeCommand) ---- (SEQUENCE) ---- [UNK] ----PATH: SecurityModeCommand
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: SecurityModeCommand->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions
+        securityModeCommand : (SecurityModeCommand-IEs) ---- (SEQUENCE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand
+            securityConfigSMC : (SecurityConfigSMC) ---- (SEQUENCE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC
+                securityAlgorithmConfig : (SecurityAlgorithmConfig) ---- (SEQUENCE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig
+                    cipheringAlgorithm : (CipheringAlgorithm) ---- (ENUMERATED) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->cipheringAlgorithm
+                        nea0 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->cipheringAlgorithm->nea0
+                        nea1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->cipheringAlgorithm->nea1
+                        nea2 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->cipheringAlgorithm->nea2
+                        nea3 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->cipheringAlgorithm->nea3
+                        spare4 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->cipheringAlgorithm->spare4
+                        spare3 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->cipheringAlgorithm->spare3
+                        spare2 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->cipheringAlgorithm->spare2
+                        spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->cipheringAlgorithm->spare1
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->cipheringAlgorithm->...
+                    integrityProtAlgorithm : (IntegrityProtAlgorithm) ---- (ENUMERATED) ---- [O] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->integrityProtAlgorithm
+                        nia0 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->integrityProtAlgorithm->nia0
+                        nia1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->integrityProtAlgorithm->nia1
+                        nia2 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->integrityProtAlgorithm->nia2
+                        nia3 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->integrityProtAlgorithm->nia3
+                        spare4 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->integrityProtAlgorithm->spare4
+                        spare3 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->integrityProtAlgorithm->spare3
+                        spare2 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->integrityProtAlgorithm->spare2
+                        spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->integrityProtAlgorithm->spare1
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->securityConfigSMC->securityAlgorithmConfig->integrityProtAlgorithm->...
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->lateNonCriticalExtension
+            nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: SecurityModeCommand->criticalExtensions->securityModeCommand->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: SecurityModeCommand->criticalExtensions->criticalExtensionsFuture

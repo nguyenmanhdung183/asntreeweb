@@ -1,0 +1,5 @@
+GNBDUResourceCoordinationResponse : (GNBDUResourceCoordinationResponse) ---- (SEQUENCE) ---- [UNK] ----PATH: GNBDUResourceCoordinationResponse
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: GNBDUResourceCoordinationResponse->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: GNBDUResourceCoordinationResponse->protocolIEs->TransactionID
+        EUTRA-NR-CellResourceCoordinationReqAck-Container : (EUTRA-NR-CellResourceCoordinationReqAck-Container) ---- (PRIMITIVE) ---- [M] ----PATH: GNBDUResourceCoordinationResponse->protocolIEs->EUTRA-NR-CellResourceCoordinationReqAck-Container
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: GNBDUResourceCoordinationResponse->protocolIEs->...

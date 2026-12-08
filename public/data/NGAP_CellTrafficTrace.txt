@@ -1,0 +1,25 @@
+CellTrafficTrace : (CellTrafficTrace) ---- (SEQUENCE) ---- [UNK] ----PATH: CellTrafficTrace
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: CellTrafficTrace->protocolIEs
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->AMF-UE-NGAP-ID
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->RAN-UE-NGAP-ID
+        NGRANTraceID : (NGRANTraceID) ---- (PRIMITIVE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->NGRANTraceID
+        NGRAN-CGI : (NGRAN-CGI) ---- (CHOICE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->NGRAN-CGI
+            nR-CGI : (NR-CGI) ---- (SEQUENCE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->NGRAN-CGI->nR-CGI
+                pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->NGRAN-CGI->nR-CGI->pLMNIdentity
+                nRCellIdentity : (NRCellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->NGRAN-CGI->nR-CGI->nRCellIdentity
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: CellTrafficTrace->protocolIEs->NGRAN-CGI->nR-CGI->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: CellTrafficTrace->protocolIEs->NGRAN-CGI->nR-CGI->iE-Extensions->...
+            eUTRA-CGI : (EUTRA-CGI) ---- (SEQUENCE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->NGRAN-CGI->eUTRA-CGI
+                pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->NGRAN-CGI->eUTRA-CGI->pLMNIdentity
+                eUTRACellIdentity : (EUTRACellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->NGRAN-CGI->eUTRA-CGI->eUTRACellIdentity
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: CellTrafficTrace->protocolIEs->NGRAN-CGI->eUTRA-CGI->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: CellTrafficTrace->protocolIEs->NGRAN-CGI->eUTRA-CGI->iE-Extensions->...
+            choice-Extensions : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->NGRAN-CGI->choice-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: CellTrafficTrace->protocolIEs->NGRAN-CGI->choice-Extensions->...
+        TransportLayerAddress : (TransportLayerAddress) ---- (PRIMITIVE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->TransportLayerAddress
+        PrivacyIndicator : (PrivacyIndicator) ---- (ENUMERATED) ---- [O] ----PATH: CellTrafficTrace->protocolIEs->PrivacyIndicator
+            immediate-MDT : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->PrivacyIndicator->immediate-MDT
+            logged-MDT : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->PrivacyIndicator->logged-MDT
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: CellTrafficTrace->protocolIEs->PrivacyIndicator->...
+        URI-address : (URI-address) ---- (PRIMITIVE) ---- [O] ----PATH: CellTrafficTrace->protocolIEs->URI-address
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: CellTrafficTrace->protocolIEs->...

@@ -1,0 +1,16 @@
+UEContextResumeRequest : (UEContextResumeRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: UEContextResumeRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: UEContextResumeRequest->protocolIEs
+        MME-UE-S1AP-ID : (MME-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UEContextResumeRequest->protocolIEs->MME-UE-S1AP-ID
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UEContextResumeRequest->protocolIEs->ENB-UE-S1AP-ID
+        E-RABFailedToResumeListResumeReq : (E-RABFailedToResumeListResumeReq) ---- (PRIMITIVE) ---- [O] ----PATH: UEContextResumeRequest->protocolIEs->E-RABFailedToResumeListResumeReq
+        RRC-Establishment-Cause : (RRC-Establishment-Cause) ---- (ENUMERATED) ---- [O] ----PATH: UEContextResumeRequest->protocolIEs->RRC-Establishment-Cause
+            emergency : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UEContextResumeRequest->protocolIEs->RRC-Establishment-Cause->emergency
+            highPriorityAccess : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UEContextResumeRequest->protocolIEs->RRC-Establishment-Cause->highPriorityAccess
+            mt-Access : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UEContextResumeRequest->protocolIEs->RRC-Establishment-Cause->mt-Access
+            mo-Signalling : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UEContextResumeRequest->protocolIEs->RRC-Establishment-Cause->mo-Signalling
+            mo-Data : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UEContextResumeRequest->protocolIEs->RRC-Establishment-Cause->mo-Data
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UEContextResumeRequest->protocolIEs->RRC-Establishment-Cause->...
+            delay-TolerantAccess : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UEContextResumeRequest->protocolIEs->RRC-Establishment-Cause->delay-TolerantAccess
+            mo-VoiceCall : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UEContextResumeRequest->protocolIEs->RRC-Establishment-Cause->mo-VoiceCall
+            mo-ExceptionData : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UEContextResumeRequest->protocolIEs->RRC-Establishment-Cause->mo-ExceptionData
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UEContextResumeRequest->protocolIEs->...

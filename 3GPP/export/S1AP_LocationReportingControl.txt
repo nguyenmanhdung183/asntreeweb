@@ -1,0 +1,16 @@
+LocationReportingControl : (LocationReportingControl) ---- (SEQUENCE) ---- [UNK] ----PATH: LocationReportingControl
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: LocationReportingControl->protocolIEs
+        MME-UE-S1AP-ID : (MME-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: LocationReportingControl->protocolIEs->MME-UE-S1AP-ID
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: LocationReportingControl->protocolIEs->ENB-UE-S1AP-ID
+        RequestType : (RequestType) ---- (SEQUENCE) ---- [M] ----PATH: LocationReportingControl->protocolIEs->RequestType
+            eventType : (EventType) ---- (ENUMERATED) ---- [M] ----PATH: LocationReportingControl->protocolIEs->RequestType->eventType
+                direct : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: LocationReportingControl->protocolIEs->RequestType->eventType->direct
+                change-of-serve-cell : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: LocationReportingControl->protocolIEs->RequestType->eventType->change-of-serve-cell
+                stop-change-of-serve-cell : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: LocationReportingControl->protocolIEs->RequestType->eventType->stop-change-of-serve-cell
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: LocationReportingControl->protocolIEs->RequestType->eventType->...
+            reportArea : (ReportArea) ---- (ENUMERATED) ---- [M] ----PATH: LocationReportingControl->protocolIEs->RequestType->reportArea
+                ecgi : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: LocationReportingControl->protocolIEs->RequestType->reportArea->ecgi
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: LocationReportingControl->protocolIEs->RequestType->reportArea->...
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: LocationReportingControl->protocolIEs->RequestType->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: LocationReportingControl->protocolIEs->RequestType->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: LocationReportingControl->protocolIEs->...

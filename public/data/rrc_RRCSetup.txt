@@ -1,0 +1,15 @@
+RRCSetup : (RRCSetup) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCSetup
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: RRCSetup->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCSetup->criticalExtensions
+        rrcSetup : (RRCSetup-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCSetup->criticalExtensions->rrcSetup
+            radioBearerConfig : (RadioBearerConfig) ---- (SEQUENCE) ---- [M] ----PATH: RRCSetup->criticalExtensions->rrcSetup->radioBearerConfig
+                srb-ToAddModList : (SRB-ToAddModList) ---- (SEQUENCE-OF) ---- [O] ----PATH: RRCSetup->criticalExtensions->rrcSetup->radioBearerConfig->srb-ToAddModList
+                    [item] : (SRB-ToAddMod) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCSetup->criticalExtensions->rrcSetup->radioBearerConfig->srb-ToAddModList->[item]
+                        srb-Identity : (SRB-Identity) ---- (PRIMITIVE) ---- [M] ----PATH: RRCSetup->criticalExtensions->rrcSetup->radioBearerConfig->srb-ToAddModList->[item]->srb-Identity
+                        reestablishPDCP : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCSetup->criticalExtensions->rrcSetup->radioBearerConfig->srb-ToAddModList->[item]->reestablishPDCP
+                            true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetup->criticalExtensions->rrcSetup->radioBearerConfig->srb-ToAddModList->[item]->reestablishPDCP->true
+            masterCellGroup : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCSetup->criticalExtensions->rrcSetup->masterCellGroup
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: RRCSetup->criticalExtensions->rrcSetup->lateNonCriticalExtension
+            nonCriticalExtension : (RRCSetup-v1700-IEs) ---- (SEQUENCE) ---- [O] ----PATH: RRCSetup->criticalExtensions->rrcSetup->nonCriticalExtension
+                sl-ConfigDedicatedNR-r17 : (SetupRelease) ---- (PRIMITIVE) ---- [O] ----PATH: RRCSetup->criticalExtensions->rrcSetup->nonCriticalExtension->sl-ConfigDedicatedNR-r17
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCSetup->criticalExtensions->criticalExtensionsFuture

@@ -1,0 +1,22 @@
+RerouteNASRequest : (RerouteNASRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: RerouteNASRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: RerouteNASRequest->protocolIEs
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: RerouteNASRequest->protocolIEs->RAN-UE-NGAP-ID
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [O] ----PATH: RerouteNASRequest->protocolIEs->AMF-UE-NGAP-ID
+        OCTET STRING : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RerouteNASRequest->protocolIEs->OCTET STRING
+        AMFSetID : (AMFSetID) ---- (PRIMITIVE) ---- [M] ----PATH: RerouteNASRequest->protocolIEs->AMFSetID
+        AllowedNSSAI : (AllowedNSSAI) ---- (SEQUENCE-OF) ---- [O] ----PATH: RerouteNASRequest->protocolIEs->AllowedNSSAI
+            [item] : (AllowedNSSAI-Item) ---- (SEQUENCE) ---- [UNK] ----PATH: RerouteNASRequest->protocolIEs->AllowedNSSAI->[item]
+                s-NSSAI : (S-NSSAI) ---- (SEQUENCE) ---- [M] ----PATH: RerouteNASRequest->protocolIEs->AllowedNSSAI->[item]->s-NSSAI
+                    sST : (SST) ---- (PRIMITIVE) ---- [M] ----PATH: RerouteNASRequest->protocolIEs->AllowedNSSAI->[item]->s-NSSAI->sST
+                    sD : (SD) ---- (PRIMITIVE) ---- [O] ----PATH: RerouteNASRequest->protocolIEs->AllowedNSSAI->[item]->s-NSSAI->sD
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: RerouteNASRequest->protocolIEs->AllowedNSSAI->[item]->s-NSSAI->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RerouteNASRequest->protocolIEs->AllowedNSSAI->[item]->s-NSSAI->iE-Extensions->...
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: RerouteNASRequest->protocolIEs->AllowedNSSAI->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RerouteNASRequest->protocolIEs->AllowedNSSAI->[item]->iE-Extensions->...
+        SourceToTarget-AMFInformationReroute : (SourceToTarget-AMFInformationReroute) ---- (SEQUENCE) ---- [O] ----PATH: RerouteNASRequest->protocolIEs->SourceToTarget-AMFInformationReroute
+            configuredNSSAI : (ConfiguredNSSAI) ---- (PRIMITIVE) ---- [O] ----PATH: RerouteNASRequest->protocolIEs->SourceToTarget-AMFInformationReroute->configuredNSSAI
+            rejectedNSSAIinPLMN : (RejectedNSSAIinPLMN) ---- (PRIMITIVE) ---- [O] ----PATH: RerouteNASRequest->protocolIEs->SourceToTarget-AMFInformationReroute->rejectedNSSAIinPLMN
+            rejectedNSSAIinTA : (RejectedNSSAIinTA) ---- (PRIMITIVE) ---- [O] ----PATH: RerouteNASRequest->protocolIEs->SourceToTarget-AMFInformationReroute->rejectedNSSAIinTA
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: RerouteNASRequest->protocolIEs->SourceToTarget-AMFInformationReroute->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RerouteNASRequest->protocolIEs->SourceToTarget-AMFInformationReroute->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RerouteNASRequest->protocolIEs->...

@@ -1,0 +1,29 @@
+ENBConfigurationUpdate : (ENBConfigurationUpdate) ---- (SEQUENCE) ---- [UNK] ----PATH: ENBConfigurationUpdate
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: ENBConfigurationUpdate->protocolIEs
+        ENBname : (ENBname) ---- (PRIMITIVE) ---- [O] ----PATH: ENBConfigurationUpdate->protocolIEs->ENBname
+        SupportedTAs : (SupportedTAs) ---- (SEQUENCE-OF) ---- [O] ----PATH: ENBConfigurationUpdate->protocolIEs->SupportedTAs
+            [item] : (SupportedTAs-Item) ---- (SEQUENCE) ---- [UNK] ----PATH: ENBConfigurationUpdate->protocolIEs->SupportedTAs->[item]
+                tAC : (TAC) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationUpdate->protocolIEs->SupportedTAs->[item]->tAC
+                broadcastPLMNs : (BPLMNs) ---- (SEQUENCE-OF) ---- [M] ----PATH: ENBConfigurationUpdate->protocolIEs->SupportedTAs->[item]->broadcastPLMNs
+                    [item] : (PLMNidentity) ---- (PRIMITIVE) ---- [UNK] ----PATH: ENBConfigurationUpdate->protocolIEs->SupportedTAs->[item]->broadcastPLMNs->[item]
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ENBConfigurationUpdate->protocolIEs->SupportedTAs->[item]->iE-Extensions
+                    CRITICALITY : (CRITICALITY) ---- (PRIMITIVE) ---- [O] ----PATH: ENBConfigurationUpdate->protocolIEs->SupportedTAs->[item]->iE-Extensions->CRITICALITY reject   EXTENSION RAT-Type
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBConfigurationUpdate->protocolIEs->SupportedTAs->[item]->iE-Extensions->...
+        CSG-IdList : (CSG-IdList) ---- (SEQUENCE-OF) ---- [O] ----PATH: ENBConfigurationUpdate->protocolIEs->CSG-IdList
+            [item] : (CSG-IdList-Item) ---- (SEQUENCE) ---- [UNK] ----PATH: ENBConfigurationUpdate->protocolIEs->CSG-IdList->[item]
+                cSG-Id : (CSG-Id) ---- (PRIMITIVE) ---- [M] ----PATH: ENBConfigurationUpdate->protocolIEs->CSG-IdList->[item]->cSG-Id
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ENBConfigurationUpdate->protocolIEs->CSG-IdList->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBConfigurationUpdate->protocolIEs->CSG-IdList->[item]->iE-Extensions->...
+        PagingDRX : (PagingDRX) ---- (ENUMERATED) ---- [O] ----PATH: ENBConfigurationUpdate->protocolIEs->PagingDRX
+            v32 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ENBConfigurationUpdate->protocolIEs->PagingDRX->v32
+            v64 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ENBConfigurationUpdate->protocolIEs->PagingDRX->v64
+            v128 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ENBConfigurationUpdate->protocolIEs->PagingDRX->v128
+            v256 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ENBConfigurationUpdate->protocolIEs->PagingDRX->v256
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBConfigurationUpdate->protocolIEs->PagingDRX->...
+        NB-IoT-DefaultPagingDRX : (NB-IoT-DefaultPagingDRX) ---- (ENUMERATED) ---- [O] ----PATH: ENBConfigurationUpdate->protocolIEs->NB-IoT-DefaultPagingDRX
+            v128 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ENBConfigurationUpdate->protocolIEs->NB-IoT-DefaultPagingDRX->v128
+            v256 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ENBConfigurationUpdate->protocolIEs->NB-IoT-DefaultPagingDRX->v256
+            v512 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ENBConfigurationUpdate->protocolIEs->NB-IoT-DefaultPagingDRX->v512
+            v1024 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ENBConfigurationUpdate->protocolIEs->NB-IoT-DefaultPagingDRX->v1024
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBConfigurationUpdate->protocolIEs->NB-IoT-DefaultPagingDRX->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBConfigurationUpdate->protocolIEs->...

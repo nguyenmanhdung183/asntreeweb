@@ -1,0 +1,24 @@
+PWSCancelRequest : (PWSCancelRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: PWSCancelRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: PWSCancelRequest->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: PWSCancelRequest->protocolIEs->TransactionID
+        NumberofBroadcastRequest : (NumberofBroadcastRequest) ---- (PRIMITIVE) ---- [M] ----PATH: PWSCancelRequest->protocolIEs->NumberofBroadcastRequest
+        Broadcast-To-Be-Cancelled-List : (Broadcast-To-Be-Cancelled-List) ---- (SEQUENCE-OF) ---- [O] ----PATH: PWSCancelRequest->protocolIEs->Broadcast-To-Be-Cancelled-List
+            [item] : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [UNK] ----PATH: PWSCancelRequest->protocolIEs->Broadcast-To-Be-Cancelled-List->[item]
+                Broadcast-To-Be-Cancelled-Item : (Broadcast-To-Be-Cancelled-Item) ---- (SEQUENCE) ---- [M] ----PATH: PWSCancelRequest->protocolIEs->Broadcast-To-Be-Cancelled-List->[item]->Broadcast-To-Be-Cancelled-Item
+                    nRCGI : (NRCGI) ---- (SEQUENCE) ---- [M] ----PATH: PWSCancelRequest->protocolIEs->Broadcast-To-Be-Cancelled-List->[item]->Broadcast-To-Be-Cancelled-Item->nRCGI
+                        pLMN-Identity : (PLMN-Identity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSCancelRequest->protocolIEs->Broadcast-To-Be-Cancelled-List->[item]->Broadcast-To-Be-Cancelled-Item->nRCGI->pLMN-Identity
+                        nRCellIdentity : (NRCellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSCancelRequest->protocolIEs->Broadcast-To-Be-Cancelled-List->[item]->Broadcast-To-Be-Cancelled-Item->nRCGI->nRCellIdentity
+                        iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSCancelRequest->protocolIEs->Broadcast-To-Be-Cancelled-List->[item]->Broadcast-To-Be-Cancelled-Item->nRCGI->iE-Extensions
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSCancelRequest->protocolIEs->Broadcast-To-Be-Cancelled-List->[item]->Broadcast-To-Be-Cancelled-Item->nRCGI->iE-Extensions->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSCancelRequest->protocolIEs->Broadcast-To-Be-Cancelled-List->[item]->Broadcast-To-Be-Cancelled-Item->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSCancelRequest->protocolIEs->Broadcast-To-Be-Cancelled-List->[item]->Broadcast-To-Be-Cancelled-Item->iE-Extensions->...
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSCancelRequest->protocolIEs->Broadcast-To-Be-Cancelled-List->[item]->...
+        Cancel-all-Warning-Messages-Indicator : (Cancel-all-Warning-Messages-Indicator) ---- (ENUMERATED) ---- [O] ----PATH: PWSCancelRequest->protocolIEs->Cancel-all-Warning-Messages-Indicator
+            true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PWSCancelRequest->protocolIEs->Cancel-all-Warning-Messages-Indicator->true
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSCancelRequest->protocolIEs->Cancel-all-Warning-Messages-Indicator->...
+        NotificationInformation : (NotificationInformation) ---- (SEQUENCE) ---- [O] ----PATH: PWSCancelRequest->protocolIEs->NotificationInformation
+            message-Identifier : (MessageIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: PWSCancelRequest->protocolIEs->NotificationInformation->message-Identifier
+            serialNumber : (SerialNumber) ---- (PRIMITIVE) ---- [M] ----PATH: PWSCancelRequest->protocolIEs->NotificationInformation->serialNumber
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSCancelRequest->protocolIEs->NotificationInformation->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSCancelRequest->protocolIEs->NotificationInformation->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSCancelRequest->protocolIEs->...

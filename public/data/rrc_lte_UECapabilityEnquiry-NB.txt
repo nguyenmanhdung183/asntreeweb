@@ -1,0 +1,9 @@
+UECapabilityEnquiry-NB : (UECapabilityEnquiry-NB) ---- (SEQUENCE) ---- [UNK] ----PATH: UECapabilityEnquiry-NB
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityEnquiry-NB->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UECapabilityEnquiry-NB->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UECapabilityEnquiry-NB->criticalExtensions->c1
+            ueCapabilityEnquiry-r13 : (UECapabilityEnquiry-NB-r13-IEs) ---- (SEQUENCE) ---- [M] ----PATH: UECapabilityEnquiry-NB->criticalExtensions->c1->ueCapabilityEnquiry-r13
+                lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: UECapabilityEnquiry-NB->criticalExtensions->c1->ueCapabilityEnquiry-r13->lateNonCriticalExtension
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: UECapabilityEnquiry-NB->criticalExtensions->c1->ueCapabilityEnquiry-r13->nonCriticalExtension
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityEnquiry-NB->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: UECapabilityEnquiry-NB->criticalExtensions->criticalExtensionsFuture

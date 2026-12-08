@@ -1,0 +1,13 @@
+PDUSessionResourceReleaseCommand : (PDUSessionResourceReleaseCommand) ---- (SEQUENCE) ---- [UNK] ----PATH: PDUSessionResourceReleaseCommand
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: PDUSessionResourceReleaseCommand->protocolIEs
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceReleaseCommand->protocolIEs->AMF-UE-NGAP-ID
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceReleaseCommand->protocolIEs->RAN-UE-NGAP-ID
+        RANPagingPriority : (RANPagingPriority) ---- (PRIMITIVE) ---- [O] ----PATH: PDUSessionResourceReleaseCommand->protocolIEs->RANPagingPriority
+        NAS-PDU : (NAS-PDU) ---- (PRIMITIVE) ---- [O] ----PATH: PDUSessionResourceReleaseCommand->protocolIEs->NAS-PDU
+        PDUSessionResourceToReleaseListRelCmd : (PDUSessionResourceToReleaseListRelCmd) ---- (SEQUENCE-OF) ---- [M] ----PATH: PDUSessionResourceReleaseCommand->protocolIEs->PDUSessionResourceToReleaseListRelCmd
+            [item] : (PDUSessionResourceToReleaseItemRelCmd) ---- (SEQUENCE) ---- [UNK] ----PATH: PDUSessionResourceReleaseCommand->protocolIEs->PDUSessionResourceToReleaseListRelCmd->[item]
+                pDUSessionID : (PDUSessionID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceReleaseCommand->protocolIEs->PDUSessionResourceToReleaseListRelCmd->[item]->pDUSessionID
+                pDUSessionResourceReleaseCommandTransfer : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceReleaseCommand->protocolIEs->PDUSessionResourceToReleaseListRelCmd->[item]->pDUSessionResourceReleaseCommandTransfer
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PDUSessionResourceReleaseCommand->protocolIEs->PDUSessionResourceToReleaseListRelCmd->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceReleaseCommand->protocolIEs->PDUSessionResourceToReleaseListRelCmd->[item]->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceReleaseCommand->protocolIEs->...

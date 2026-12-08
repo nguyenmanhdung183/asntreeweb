@@ -1,0 +1,15 @@
+ULInformationTransfer : (ULInformationTransfer) ---- (SEQUENCE) ---- [UNK] ----PATH: ULInformationTransfer
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: ULInformationTransfer->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: ULInformationTransfer->criticalExtensions->c1
+            ulInformationTransfer-r8 : (ULInformationTransfer-r8-IEs) ---- (SEQUENCE) ---- [M] ----PATH: ULInformationTransfer->criticalExtensions->c1->ulInformationTransfer-r8
+                dedicatedInfoType : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: ULInformationTransfer->criticalExtensions->c1->ulInformationTransfer-r8->dedicatedInfoType
+                    dedicatedInfoNAS : (DedicatedInfoNAS) ---- (PRIMITIVE) ---- [M] ----PATH: ULInformationTransfer->criticalExtensions->c1->ulInformationTransfer-r8->dedicatedInfoType->dedicatedInfoNAS
+                    dedicatedInfoCDMA2000-1XRTT : (DedicatedInfoCDMA2000) ---- (PRIMITIVE) ---- [M] ----PATH: ULInformationTransfer->criticalExtensions->c1->ulInformationTransfer-r8->dedicatedInfoType->dedicatedInfoCDMA2000-1XRTT
+                    dedicatedInfoCDMA2000-HRPD : (DedicatedInfoCDMA2000) ---- (PRIMITIVE) ---- [M] ----PATH: ULInformationTransfer->criticalExtensions->c1->ulInformationTransfer-r8->dedicatedInfoType->dedicatedInfoCDMA2000-HRPD
+                nonCriticalExtension : (ULInformationTransfer-v8a0-IEs) ---- (SEQUENCE) ---- [O] ----PATH: ULInformationTransfer->criticalExtensions->c1->ulInformationTransfer-r8->nonCriticalExtension
+                    lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: ULInformationTransfer->criticalExtensions->c1->ulInformationTransfer-r8->nonCriticalExtension->lateNonCriticalExtension
+                    nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: ULInformationTransfer->criticalExtensions->c1->ulInformationTransfer-r8->nonCriticalExtension->nonCriticalExtension
+            spare3 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: ULInformationTransfer->criticalExtensions->c1->spare3
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: ULInformationTransfer->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: ULInformationTransfer->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: ULInformationTransfer->criticalExtensions->criticalExtensionsFuture

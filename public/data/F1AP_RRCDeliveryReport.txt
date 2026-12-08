@@ -1,0 +1,11 @@
+RRCDeliveryReport : (RRCDeliveryReport) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCDeliveryReport
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: RRCDeliveryReport->protocolIEs
+        GNB-CU-UE-F1AP-ID : (GNB-CU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: RRCDeliveryReport->protocolIEs->GNB-CU-UE-F1AP-ID
+        GNB-DU-UE-F1AP-ID : (GNB-DU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: RRCDeliveryReport->protocolIEs->GNB-DU-UE-F1AP-ID
+        RRCDeliveryStatus : (RRCDeliveryStatus) ---- (SEQUENCE) ---- [M] ----PATH: RRCDeliveryReport->protocolIEs->RRCDeliveryStatus
+            delivery-status : (PDCP-SN) ---- (PRIMITIVE) ---- [M] ----PATH: RRCDeliveryReport->protocolIEs->RRCDeliveryStatus->delivery-status
+            triggering-message : (PDCP-SN) ---- (PRIMITIVE) ---- [M] ----PATH: RRCDeliveryReport->protocolIEs->RRCDeliveryStatus->triggering-message
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: RRCDeliveryReport->protocolIEs->RRCDeliveryStatus->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RRCDeliveryReport->protocolIEs->RRCDeliveryStatus->iE-Extensions->...
+        SRBID : (SRBID) ---- (PRIMITIVE) ---- [M] ----PATH: RRCDeliveryReport->protocolIEs->SRBID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RRCDeliveryReport->protocolIEs->...

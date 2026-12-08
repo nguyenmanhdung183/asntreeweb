@@ -1,0 +1,26 @@
+PWSRestartIndication : (PWSRestartIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: PWSRestartIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: PWSRestartIndication->protocolIEs
+        ECGIListForRestart : (ECGIListForRestart) ---- (SEQUENCE-OF) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->ECGIListForRestart
+            [item] : (EUTRAN-CGI) ---- (SEQUENCE) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->ECGIListForRestart->[item]
+                pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->ECGIListForRestart->[item]->pLMNidentity
+                cell-ID : (CellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->ECGIListForRestart->[item]->cell-ID
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSRestartIndication->protocolIEs->ECGIListForRestart->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->ECGIListForRestart->[item]->iE-Extensions->...
+        Global-ENB-ID : (Global-ENB-ID) ---- (SEQUENCE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->Global-ENB-ID
+            pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->Global-ENB-ID->pLMNidentity
+            eNB-ID : (ENB-ID) ---- (CHOICE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->Global-ENB-ID->eNB-ID
+                macroENB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->Global-ENB-ID->eNB-ID->macroENB-ID
+                homeENB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->Global-ENB-ID->eNB-ID->homeENB-ID
+                short-macroENB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->Global-ENB-ID->eNB-ID->short-macroENB-ID
+                long-macroENB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->Global-ENB-ID->eNB-ID->long-macroENB-ID
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSRestartIndication->protocolIEs->Global-ENB-ID->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->Global-ENB-ID->iE-Extensions->...
+        TAIListForRestart : (TAIListForRestart) ---- (SEQUENCE-OF) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->TAIListForRestart
+            [item] : (TAI) ---- (SEQUENCE) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->TAIListForRestart->[item]
+                pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->TAIListForRestart->[item]->pLMNidentity
+                tAC : (TAC) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->TAIListForRestart->[item]->tAC
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSRestartIndication->protocolIEs->TAIListForRestart->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->TAIListForRestart->[item]->iE-Extensions->...
+        EmergencyAreaIDListForRestart : (EmergencyAreaIDListForRestart) ---- (SEQUENCE-OF) ---- [O] ----PATH: PWSRestartIndication->protocolIEs->EmergencyAreaIDListForRestart
+            [item] : (EmergencyAreaID) ---- (PRIMITIVE) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->EmergencyAreaIDListForRestart->[item]
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->...

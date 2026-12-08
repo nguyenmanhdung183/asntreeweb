@@ -1,0 +1,26 @@
+LocationReport : (LocationReport) ---- (SEQUENCE) ---- [UNK] ----PATH: LocationReport
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: LocationReport->protocolIEs
+        MME-UE-S1AP-ID : (MME-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: LocationReport->protocolIEs->MME-UE-S1AP-ID
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: LocationReport->protocolIEs->ENB-UE-S1AP-ID
+        EUTRAN-CGI : (EUTRAN-CGI) ---- (SEQUENCE) ---- [M] ----PATH: LocationReport->protocolIEs->EUTRAN-CGI
+            pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: LocationReport->protocolIEs->EUTRAN-CGI->pLMNidentity
+            cell-ID : (CellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: LocationReport->protocolIEs->EUTRAN-CGI->cell-ID
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: LocationReport->protocolIEs->EUTRAN-CGI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: LocationReport->protocolIEs->EUTRAN-CGI->iE-Extensions->...
+        TAI : (TAI) ---- (SEQUENCE) ---- [M] ----PATH: LocationReport->protocolIEs->TAI
+            pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: LocationReport->protocolIEs->TAI->pLMNidentity
+            tAC : (TAC) ---- (PRIMITIVE) ---- [M] ----PATH: LocationReport->protocolIEs->TAI->tAC
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: LocationReport->protocolIEs->TAI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: LocationReport->protocolIEs->TAI->iE-Extensions->...
+        RequestType : (RequestType) ---- (SEQUENCE) ---- [M] ----PATH: LocationReport->protocolIEs->RequestType
+            eventType : (EventType) ---- (ENUMERATED) ---- [M] ----PATH: LocationReport->protocolIEs->RequestType->eventType
+                direct : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: LocationReport->protocolIEs->RequestType->eventType->direct
+                change-of-serve-cell : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: LocationReport->protocolIEs->RequestType->eventType->change-of-serve-cell
+                stop-change-of-serve-cell : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: LocationReport->protocolIEs->RequestType->eventType->stop-change-of-serve-cell
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: LocationReport->protocolIEs->RequestType->eventType->...
+            reportArea : (ReportArea) ---- (ENUMERATED) ---- [M] ----PATH: LocationReport->protocolIEs->RequestType->reportArea
+                ecgi : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: LocationReport->protocolIEs->RequestType->reportArea->ecgi
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: LocationReport->protocolIEs->RequestType->reportArea->...
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: LocationReport->protocolIEs->RequestType->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: LocationReport->protocolIEs->RequestType->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: LocationReport->protocolIEs->...

@@ -1,0 +1,14 @@
+Paging : (Paging) ---- (SEQUENCE) ---- [UNK] ----PATH: Paging
+    pagingRecordList : (PagingRecordList) ---- (SEQUENCE-OF) ---- [O] ----PATH: Paging->pagingRecordList
+        [item] : (PagingRecord) ---- (SEQUENCE) ---- [UNK] ----PATH: Paging->pagingRecordList->[item]
+            ue-Identity : (PagingUE-Identity) ---- (CHOICE) ---- [M] ----PATH: Paging->pagingRecordList->[item]->ue-Identity
+                ng-5G-S-TMSI : (NG-5G-S-TMSI) ---- (PRIMITIVE) ---- [M] ----PATH: Paging->pagingRecordList->[item]->ue-Identity->ng-5G-S-TMSI
+                fullI-RNTI : (I-RNTI-Value) ---- (PRIMITIVE) ---- [M] ----PATH: Paging->pagingRecordList->[item]->ue-Identity->fullI-RNTI
+            accessType : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: Paging->pagingRecordList->[item]->accessType
+                non3GPP : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->pagingRecordList->[item]->accessType->non3GPP
+    nonCriticalExtension : (Paging-v1700-IEs) ---- (SEQUENCE) ---- [O] ----PATH: Paging->nonCriticalExtension
+        pagingRecordList-v1700 : (PagingRecordList-v1700) ---- (SEQUENCE-OF) ---- [O] ----PATH: Paging->nonCriticalExtension->pagingRecordList-v1700
+            [item] : (PagingRecord-v1700) ---- (SEQUENCE) ---- [UNK] ----PATH: Paging->nonCriticalExtension->pagingRecordList-v1700->[item]
+                pagingCause-r17 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: Paging->nonCriticalExtension->pagingRecordList-v1700->[item]->pagingCause-r17
+                    voice : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->nonCriticalExtension->pagingRecordList-v1700->[item]->pagingCause-r17->voice
+        nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: Paging->nonCriticalExtension->nonCriticalExtension

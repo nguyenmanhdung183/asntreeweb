@@ -1,0 +1,32 @@
+RRCConnectionResumeRequest-r13 : (RRCConnectionResumeRequest-r13) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCConnectionResumeRequest-r13
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions
+        rrcConnectionResumeRequest-r13 : (RRCConnectionResumeRequest-r13-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r13
+            resumeIdentity-r13 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r13->resumeIdentity-r13
+                resumeID-r13 : (ResumeIdentity-r13) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r13->resumeIdentity-r13->resumeID-r13
+                truncatedResumeID-r13 : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r13->resumeIdentity-r13->truncatedResumeID-r13
+            shortResumeMAC-I-r13 : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r13->shortResumeMAC-I-r13
+            resumeCause-r13 : (ResumeCause) ---- (ENUMERATED) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13
+                emergency : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13->emergency
+                highPriorityAccess : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13->highPriorityAccess
+                mt-Access : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13->mt-Access
+                mo-Signalling : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13->mo-Signalling
+                mo-Data : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13->mo-Data
+                delayTolerantAccess-v1020 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13->delayTolerantAccess-v1020
+                mo-VoiceCall-v1280 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13->mo-VoiceCall-v1280
+                spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13->spare1
+            spare : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r13->spare
+        rrcConnectionResumeRequest-r15 : (RRCConnectionResumeRequest-5GC-r15-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r15
+            resumeIdentity-r15 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r15->resumeIdentity-r15
+                fullI-RNTI-r15 : (I-RNTI-r15) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r15->resumeIdentity-r15->fullI-RNTI-r15
+                shortI-RNTI-r15 : (ShortI-RNTI-r15) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r15->resumeIdentity-r15->shortI-RNTI-r15
+            shortResumeMAC-I-r15 : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r15->shortResumeMAC-I-r15
+            resumeCause-r15 : (ResumeCause-r15) ---- (ENUMERATED) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r15->resumeCause-r15
+                emergency : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r15->resumeCause-r15->emergency
+                highPriorityAccess : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r15->resumeCause-r15->highPriorityAccess
+                mt-Access : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r15->resumeCause-r15->mt-Access
+                mo-Signalling : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r15->resumeCause-r15->mo-Signalling
+                mo-Data : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r15->resumeCause-r15->mo-Data
+                rna-Update : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r15->resumeCause-r15->rna-Update
+                mo-VoiceCall : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r15->resumeCause-r15->mo-VoiceCall
+                spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r15->resumeCause-r15->spare1
+            spare : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionResumeRequest-r13->criticalExtensions->rrcConnectionResumeRequest-r15->spare

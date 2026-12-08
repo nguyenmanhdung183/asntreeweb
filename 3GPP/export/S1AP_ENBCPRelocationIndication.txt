@@ -1,0 +1,24 @@
+ENBCPRelocationIndication : (ENBCPRelocationIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: ENBCPRelocationIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: ENBCPRelocationIndication->protocolIEs
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: ENBCPRelocationIndication->protocolIEs->ENB-UE-S1AP-ID
+        S-TMSI : (S-TMSI) ---- (SEQUENCE) ---- [M] ----PATH: ENBCPRelocationIndication->protocolIEs->S-TMSI
+            mMEC : (MME-Code) ---- (PRIMITIVE) ---- [M] ----PATH: ENBCPRelocationIndication->protocolIEs->S-TMSI->mMEC
+            m-TMSI : (M-TMSI) ---- (PRIMITIVE) ---- [M] ----PATH: ENBCPRelocationIndication->protocolIEs->S-TMSI->m-TMSI
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ENBCPRelocationIndication->protocolIEs->S-TMSI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBCPRelocationIndication->protocolIEs->S-TMSI->iE-Extensions->...
+        EUTRAN-CGI : (EUTRAN-CGI) ---- (SEQUENCE) ---- [M] ----PATH: ENBCPRelocationIndication->protocolIEs->EUTRAN-CGI
+            pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: ENBCPRelocationIndication->protocolIEs->EUTRAN-CGI->pLMNidentity
+            cell-ID : (CellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: ENBCPRelocationIndication->protocolIEs->EUTRAN-CGI->cell-ID
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ENBCPRelocationIndication->protocolIEs->EUTRAN-CGI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBCPRelocationIndication->protocolIEs->EUTRAN-CGI->iE-Extensions->...
+        TAI : (TAI) ---- (SEQUENCE) ---- [M] ----PATH: ENBCPRelocationIndication->protocolIEs->TAI
+            pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: ENBCPRelocationIndication->protocolIEs->TAI->pLMNidentity
+            tAC : (TAC) ---- (PRIMITIVE) ---- [M] ----PATH: ENBCPRelocationIndication->protocolIEs->TAI->tAC
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ENBCPRelocationIndication->protocolIEs->TAI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBCPRelocationIndication->protocolIEs->TAI->iE-Extensions->...
+        UL-CP-SecurityInformation : (UL-CP-SecurityInformation) ---- (SEQUENCE) ---- [M] ----PATH: ENBCPRelocationIndication->protocolIEs->UL-CP-SecurityInformation
+            ul-NAS-MAC : (UL-NAS-MAC) ---- (PRIMITIVE) ---- [M] ----PATH: ENBCPRelocationIndication->protocolIEs->UL-CP-SecurityInformation->ul-NAS-MAC
+            ul-NAS-Count : (UL-NAS-Count) ---- (PRIMITIVE) ---- [M] ----PATH: ENBCPRelocationIndication->protocolIEs->UL-CP-SecurityInformation->ul-NAS-Count
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ENBCPRelocationIndication->protocolIEs->UL-CP-SecurityInformation->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBCPRelocationIndication->protocolIEs->UL-CP-SecurityInformation->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ENBCPRelocationIndication->protocolIEs->...

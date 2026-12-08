@@ -1,0 +1,6 @@
+RRCReject : (RRCReject) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCReject
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCReject->criticalExtensions
+        rrcReject : (RRCReject-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCReject->criticalExtensions->rrcReject
+            waitTime : (RejectWaitTime) ---- (PRIMITIVE) ---- [O] ----PATH: RRCReject->criticalExtensions->rrcReject->waitTime
+            nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: RRCReject->criticalExtensions->rrcReject->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCReject->criticalExtensions->criticalExtensionsFuture

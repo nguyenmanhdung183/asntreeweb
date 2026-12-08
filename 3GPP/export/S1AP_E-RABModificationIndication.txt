@@ -1,0 +1,44 @@
+E-RABModificationIndication : (E-RABModificationIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: E-RABModificationIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs
+        MME-UE-S1AP-ID : (MME-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->MME-UE-S1AP-ID
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->ENB-UE-S1AP-ID
+        E-RABToBeModifiedListBearerModInd : (E-RABToBeModifiedListBearerModInd) ---- (PRIMITIVE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->E-RABToBeModifiedListBearerModInd
+        E-RABNotToBeModifiedListBearerModInd : (E-RABNotToBeModifiedListBearerModInd) ---- (PRIMITIVE) ---- [O] ----PATH: E-RABModificationIndication->protocolIEs->E-RABNotToBeModifiedListBearerModInd
+        CSGMembershipInfo : (CSGMembershipInfo) ---- (SEQUENCE) ---- [O] ----PATH: E-RABModificationIndication->protocolIEs->CSGMembershipInfo
+            cSGMembershipStatus : (CSGMembershipStatus) ---- (ENUMERATED) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->CSGMembershipInfo->cSGMembershipStatus
+                member : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->CSGMembershipInfo->cSGMembershipStatus->member
+                not-member : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->CSGMembershipInfo->cSGMembershipStatus->not-member
+            cSG-Id : (CSG-Id) ---- (PRIMITIVE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->CSGMembershipInfo->cSG-Id
+            cellAccessMode : (CellAccessMode) ---- (ENUMERATED) ---- [O] ----PATH: E-RABModificationIndication->protocolIEs->CSGMembershipInfo->cellAccessMode
+                hybrid : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->CSGMembershipInfo->cellAccessMode->hybrid
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: E-RABModificationIndication->protocolIEs->CSGMembershipInfo->cellAccessMode->...
+            pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [O] ----PATH: E-RABModificationIndication->protocolIEs->CSGMembershipInfo->pLMNidentity
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: E-RABModificationIndication->protocolIEs->CSGMembershipInfo->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: E-RABModificationIndication->protocolIEs->CSGMembershipInfo->iE-Extensions->...
+        TunnelInformation : (TunnelInformation) ---- (SEQUENCE) ---- [O] ----PATH: E-RABModificationIndication->protocolIEs->TunnelInformation
+            transportLayerAddress : (TransportLayerAddress) ---- (PRIMITIVE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->TunnelInformation->transportLayerAddress
+            uDP-Port-Number : (Port-Number) ---- (PRIMITIVE) ---- [O] ----PATH: E-RABModificationIndication->protocolIEs->TunnelInformation->uDP-Port-Number
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: E-RABModificationIndication->protocolIEs->TunnelInformation->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: E-RABModificationIndication->protocolIEs->TunnelInformation->iE-Extensions->...
+        SecondaryRATDataUsageReportList : (SecondaryRATDataUsageReportList) ---- (SEQUENCE-OF) ---- [O] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList
+            [item] : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [UNK] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]
+                SecondaryRATDataUsageReportItem : (SecondaryRATDataUsageReportItem) ---- (SEQUENCE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem
+                    e-RAB-ID : (E-RAB-ID) ---- (PRIMITIVE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->e-RAB-ID
+                    secondaryRATType : (SecondaryRATType) ---- (ENUMERATED) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->secondaryRATType
+                        nR : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->secondaryRATType->nR
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->secondaryRATType->...
+                        unlicensed : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->secondaryRATType->unlicensed
+                    e-RABUsageReportList : (E-RABUsageReportList) ---- (SEQUENCE-OF) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->e-RABUsageReportList
+                        [item] : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [UNK] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->e-RABUsageReportList->[item]
+                            E-RABUsageReportItem : (E-RABUsageReportItem) ---- (SEQUENCE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->e-RABUsageReportList->[item]->E-RABUsageReportItem
+                                startTimestamp : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->e-RABUsageReportList->[item]->E-RABUsageReportItem->startTimestamp
+                                endTimestamp : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->e-RABUsageReportList->[item]->E-RABUsageReportItem->endTimestamp
+                                usageCountUL : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->e-RABUsageReportList->[item]->E-RABUsageReportItem->usageCountUL
+                                usageCountDL : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->e-RABUsageReportList->[item]->E-RABUsageReportItem->usageCountDL
+                                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->e-RABUsageReportList->[item]->E-RABUsageReportItem->iE-Extensions
+                                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->e-RABUsageReportList->[item]->E-RABUsageReportItem->iE-Extensions->...
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->e-RABUsageReportList->[item]->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->SecondaryRATDataUsageReportItem->iE-Extensions->...
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: E-RABModificationIndication->protocolIEs->SecondaryRATDataUsageReportList->[item]->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: E-RABModificationIndication->protocolIEs->...

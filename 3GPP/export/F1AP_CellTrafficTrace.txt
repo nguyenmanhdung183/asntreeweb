@@ -1,0 +1,12 @@
+CellTrafficTrace : (CellTrafficTrace) ---- (SEQUENCE) ---- [UNK] ----PATH: CellTrafficTrace
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: CellTrafficTrace->protocolIEs
+        GNB-CU-UE-F1AP-ID : (GNB-CU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->GNB-CU-UE-F1AP-ID
+        GNB-DU-UE-F1AP-ID : (GNB-DU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->GNB-DU-UE-F1AP-ID
+        TraceID : (TraceID) ---- (PRIMITIVE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->TraceID
+        TransportLayerAddress : (TransportLayerAddress) ---- (PRIMITIVE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->TransportLayerAddress
+        PrivacyIndicator : (PrivacyIndicator) ---- (ENUMERATED) ---- [O] ----PATH: CellTrafficTrace->protocolIEs->PrivacyIndicator
+            immediate-MDT : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->PrivacyIndicator->immediate-MDT
+            logged-MDT : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: CellTrafficTrace->protocolIEs->PrivacyIndicator->logged-MDT
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: CellTrafficTrace->protocolIEs->PrivacyIndicator->...
+        URI-address : (URI-address) ---- (PRIMITIVE) ---- [O] ----PATH: CellTrafficTrace->protocolIEs->URI-address
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: CellTrafficTrace->protocolIEs->...

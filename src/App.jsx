@@ -248,6 +248,40 @@ function fileSearchMatch(fileName, term) {
   return normalizedFile.includes(normalizedTerm)
 }
 
+function getFileProtocolLabel(file) {
+  if (file.type !== 'txt') return ''
+
+  const fileName = (file.fname || file.name).replace(/\.txt$/i, '')
+  if (/^rrc_lte_/i.test(fileName)) return 'LTE · TS 36.331 · v15.3.0'
+  if (/^rrc_/i.test(fileName)) return '5G NR · TS 38.331'
+  if (/^nrppa_/i.test(fileName)) return '5G NR · TS 38.455'
+
+  const e2smVersions = {
+    CCC: 'v06.00',
+    KPM: 'v07.00',
+    LLC: 'v01.00',
+    NI: 'v01.00.00',
+    RC: 'v09.00',
+  }
+  const e2smMatch = fileName.match(/^E2SM_([A-Z]+)/i)
+  if (e2smMatch) {
+    const model = e2smMatch[1].toUpperCase()
+    return `O-RAN · E2SM-${model}${e2smVersions[model] ? ` · ${e2smVersions[model]}` : ''}`
+  }
+  if (/^E2SM(?:\.|$)/i.test(fileName)) return 'O-RAN · E2SM · v07.00'
+  if (/^(?:E2GAP|UCR)/i.test(fileName)) {
+    return /^UCR/i.test(fileName) ? 'O-RAN · UCR · v10.00' : 'O-RAN · E2GAP · v08.00'
+  }
+  if (/^(?:E2|RIC|ErrorIndication|Reset)/i.test(fileName)) return 'O-RAN · E2AP · v08.00'
+  if (/^S1AP/i.test(fileName)) return 'LTE · TS 36.413 · v15.3.0'
+  if (/^F1AP/i.test(fileName)) return '5G · TS 38.473 · v16.3.1'
+  if (/^NGAP/i.test(fileName)) return '5G · TS 38.413 · v16.2.0'
+  if (/^OAM/i.test(fileName)) return '5G · TS 28.552 · v17.7.1'
+  if (/^X2AP/i.test(fileName)) return 'LTE · TS 36.423 · v18.1.0'
+  if (/^XNAP/i.test(fileName)) return '5G · TS 38.423 · v18.1.0'
+  return ''
+}
+
 // ─── Main App ─────────────────────────────────────────────────────────────────
 export default function App() {
   const [files, setFiles] = useState([])          // { name, tree }[]
@@ -1421,7 +1455,7 @@ export default function App() {
     }
     const list = files.filter(f => f.type === fileListTab)
     if (!fileSearch.trim()) return list
-    return list.filter(f => fileSearchMatch(f.name, fileSearch))
+    return list.filter(f => fileSearchMatch(`${f.name} ${getFileProtocolLabel(f)}`, fileSearch))
   }, [files, notes, fileSearch, fileListTab])
 
   const handleFileListTabChange = (tab) => {
@@ -1982,6 +2016,9 @@ export default function App() {
                 {f.type === 'pdf' ? '📕' : f.type === 'note' ? '📝' : f.type === 'other' ? '📁' : '📄'}
               </span>
               <span className="file-name">{f.name}</span>
+              {getFileProtocolLabel(f) && (
+                <span className="file-meta-badge">{getFileProtocolLabel(f)}</span>
+              )}
             </button>
           ))}
         </nav>

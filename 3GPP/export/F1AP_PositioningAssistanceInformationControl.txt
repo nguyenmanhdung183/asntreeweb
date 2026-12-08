@@ -1,0 +1,16 @@
+PositioningAssistanceInformationControl : (PositioningAssistanceInformationControl) ---- (SEQUENCE) ---- [UNK] ----PATH: PositioningAssistanceInformationControl
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: PositioningAssistanceInformationControl->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: PositioningAssistanceInformationControl->protocolIEs->TransactionID
+        PosAssistance-Information : (PosAssistance-Information) ---- (PRIMITIVE) ---- [O] ----PATH: PositioningAssistanceInformationControl->protocolIEs->PosAssistance-Information
+        PosBroadcast : (PosBroadcast) ---- (ENUMERATED) ---- [O] ----PATH: PositioningAssistanceInformationControl->protocolIEs->PosBroadcast
+            start : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PositioningAssistanceInformationControl->protocolIEs->PosBroadcast->start
+            stop : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PositioningAssistanceInformationControl->protocolIEs->PosBroadcast->stop
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PositioningAssistanceInformationControl->protocolIEs->PosBroadcast->...
+        PositioningBroadcastCells : (PositioningBroadcastCells) ---- (SEQUENCE-OF) ---- [O] ----PATH: PositioningAssistanceInformationControl->protocolIEs->PositioningBroadcastCells
+            [item] : (NRCGI) ---- (SEQUENCE) ---- [UNK] ----PATH: PositioningAssistanceInformationControl->protocolIEs->PositioningBroadcastCells->[item]
+                pLMN-Identity : (PLMN-Identity) ---- (PRIMITIVE) ---- [M] ----PATH: PositioningAssistanceInformationControl->protocolIEs->PositioningBroadcastCells->[item]->pLMN-Identity
+                nRCellIdentity : (NRCellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PositioningAssistanceInformationControl->protocolIEs->PositioningBroadcastCells->[item]->nRCellIdentity
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PositioningAssistanceInformationControl->protocolIEs->PositioningBroadcastCells->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PositioningAssistanceInformationControl->protocolIEs->PositioningBroadcastCells->[item]->iE-Extensions->...
+        RoutingID : (RoutingID) ---- (PRIMITIVE) ---- [O] ----PATH: PositioningAssistanceInformationControl->protocolIEs->RoutingID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PositioningAssistanceInformationControl->protocolIEs->...

@@ -1,0 +1,22 @@
+SCG-Config-r12 : (SCG-Config-r12) ---- (SEQUENCE) ---- [UNK] ----PATH: SCG-Config-r12
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: SCG-Config-r12->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: SCG-Config-r12->criticalExtensions->c1
+            scg-Config-r12 : (SCG-Config-r12-IEs) ---- (SEQUENCE) ---- [M] ----PATH: SCG-Config-r12->criticalExtensions->c1->scg-Config-r12
+                scg-RadioConfig-r12 : (SCG-ConfigPartSCG-r12) ---- (SEQUENCE) ---- [O] ----PATH: SCG-Config-r12->criticalExtensions->c1->scg-Config-r12->scg-RadioConfig-r12
+                    radioResourceConfigDedicatedSCG-r12 : (RadioResourceConfigDedicatedSCG-r12) ---- (SEQUENCE) ---- [O] ----PATH: SCG-Config-r12->criticalExtensions->c1->scg-Config-r12->scg-RadioConfig-r12->radioResourceConfigDedicatedSCG-r12
+                        drb-ToAddModListSCG-r12 : (DRB-ToAddModListSCG-r12) ---- (SEQUENCE-OF) ---- [O] ----PATH: SCG-Config-r12->criticalExtensions->c1->scg-Config-r12->scg-RadioConfig-r12->radioResourceConfigDedicatedSCG-r12->drb-ToAddModListSCG-r12
+                            [item] : (DRB-ToAddModSCG-r12) ---- (SEQUENCE) ---- [UNK] ----PATH: SCG-Config-r12->criticalExtensions->c1->scg-Config-r12->scg-RadioConfig-r12->radioResourceConfigDedicatedSCG-r12->drb-ToAddModListSCG-r12->[item]
+                                drb-Identity-r12 : (DRB-Identity) ---- (PRIMITIVE) ---- [M] ----PATH: SCG-Config-r12->criticalExtensions->c1->scg-Config-r12->scg-RadioConfig-r12->radioResourceConfigDedicatedSCG-r12->drb-ToAddModListSCG-r12->[item]->drb-Identity-r12
+                                drb-Type-r12 : (CHOICE) ---- (CHOICE) ---- [O] ----PATH: SCG-Config-r12->criticalExtensions->c1->scg-Config-r12->scg-RadioConfig-r12->radioResourceConfigDedicatedSCG-r12->drb-ToAddModListSCG-r12->[item]->drb-Type-r12
+                                    split-r12 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: SCG-Config-r12->criticalExtensions->c1->scg-Config-r12->scg-RadioConfig-r12->radioResourceConfigDedicatedSCG-r12->drb-ToAddModListSCG-r12->[item]->drb-Type-r12->split-r12
+                                    scg-r12 : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: SCG-Config-r12->criticalExtensions->c1->scg-Config-r12->scg-RadioConfig-r12->radioResourceConfigDedicatedSCG-r12->drb-ToAddModListSCG-r12->[item]->drb-Type-r12->scg-r12
+                                        eps-BearerIdentity-r12 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: SCG-Config-r12->criticalExtensions->c1->scg-Config-r12->scg-RadioConfig-r12->radioResourceConfigDedicatedSCG-r12->drb-ToAddModListSCG-r12->[item]->drb-Type-r12->scg-r12->eps-BearerIdentity-r12
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: SCG-Config-r12->criticalExtensions->c1->scg-Config-r12->nonCriticalExtension
+            spare7 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: SCG-Config-r12->criticalExtensions->c1->spare7
+            spare6 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: SCG-Config-r12->criticalExtensions->c1->spare6
+            spare5 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: SCG-Config-r12->criticalExtensions->c1->spare5
+            spare4 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: SCG-Config-r12->criticalExtensions->c1->spare4
+            spare3 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: SCG-Config-r12->criticalExtensions->c1->spare3
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: SCG-Config-r12->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: SCG-Config-r12->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: SCG-Config-r12->criticalExtensions->criticalExtensionsFuture

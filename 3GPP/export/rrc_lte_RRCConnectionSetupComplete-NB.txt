@@ -1,0 +1,30 @@
+RRCConnectionSetupComplete-NB : (RRCConnectionSetupComplete-NB) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCConnectionSetupComplete-NB
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionSetupComplete-NB->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions
+        rrcConnectionSetupComplete-r13 : (RRCConnectionSetupComplete-NB-r13-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13
+            selectedPLMN-Identity-r13 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->selectedPLMN-Identity-r13
+            s-TMSI-r13 : (S-TMSI) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->s-TMSI-r13
+                mmec : (MMEC) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->s-TMSI-r13->mmec
+                m-TMSI : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->s-TMSI-r13->m-TMSI
+            registeredMME-r13 : (RegisteredMME) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->registeredMME-r13
+                plmn-Identity : (PLMN-Identity) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->registeredMME-r13->plmn-Identity
+                    mcc : (MCC) ---- (SEQUENCE-OF) ---- [O] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->registeredMME-r13->plmn-Identity->mcc
+                        [item] : (MCC-MNC-Digit) ---- (PRIMITIVE) ---- [UNK] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->registeredMME-r13->plmn-Identity->mcc->[item]
+                mmegi : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->registeredMME-r13->mmegi
+                mmec : (MMEC) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->registeredMME-r13->mmec
+            dedicatedInfoNAS-r13 : (DedicatedInfoNAS) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->dedicatedInfoNAS-r13
+            attachWithoutPDN-Connectivity-r13 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->attachWithoutPDN-Connectivity-r13
+                true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->attachWithoutPDN-Connectivity-r13->true
+            up-CIoT-EPS-Optimisation-r13 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->up-CIoT-EPS-Optimisation-r13
+                true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->up-CIoT-EPS-Optimisation-r13->true
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->lateNonCriticalExtension
+            nonCriticalExtension : (RRCConnectionSetupComplete-NB-v1430-IEs) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->nonCriticalExtension
+                gummei-Type-r14 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->nonCriticalExtension->gummei-Type-r14
+                    mapped : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->nonCriticalExtension->gummei-Type-r14->mapped
+                dcn-ID-r14 : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->nonCriticalExtension->dcn-ID-r14
+                nonCriticalExtension : (RRCConnectionSetupComplete-NB-v1470-IEs) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->nonCriticalExtension->nonCriticalExtension
+                    measResultServCell-r14 : (MeasResultServCell-NB-r14) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->nonCriticalExtension->nonCriticalExtension->measResultServCell-r14
+                        nrsrpResult-r14 : (NRSRP-Range-NB-r14) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->nonCriticalExtension->nonCriticalExtension->measResultServCell-r14->nrsrpResult-r14
+                        nrsrqResult-r14 : (NRSRQ-Range-NB-r14) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->nonCriticalExtension->nonCriticalExtension->measResultServCell-r14->nrsrqResult-r14
+                    nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->rrcConnectionSetupComplete-r13->nonCriticalExtension->nonCriticalExtension->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionSetupComplete-NB->criticalExtensions->criticalExtensionsFuture

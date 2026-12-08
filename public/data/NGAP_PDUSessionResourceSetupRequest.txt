@@ -1,0 +1,24 @@
+PDUSessionResourceSetupRequest : (PDUSessionResourceSetupRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: PDUSessionResourceSetupRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: PDUSessionResourceSetupRequest->protocolIEs
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->AMF-UE-NGAP-ID
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->RAN-UE-NGAP-ID
+        RANPagingPriority : (RANPagingPriority) ---- (PRIMITIVE) ---- [O] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->RANPagingPriority
+        NAS-PDU : (NAS-PDU) ---- (PRIMITIVE) ---- [O] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->NAS-PDU
+        PDUSessionResourceSetupListSUReq : (PDUSessionResourceSetupListSUReq) ---- (SEQUENCE-OF) ---- [M] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->PDUSessionResourceSetupListSUReq
+            [item] : (PDUSessionResourceSetupItemSUReq) ---- (SEQUENCE) ---- [UNK] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->PDUSessionResourceSetupListSUReq->[item]
+                pDUSessionID : (PDUSessionID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->PDUSessionResourceSetupListSUReq->[item]->pDUSessionID
+                pDUSessionNAS-PDU : (NAS-PDU) ---- (PRIMITIVE) ---- [O] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->PDUSessionResourceSetupListSUReq->[item]->pDUSessionNAS-PDU
+                s-NSSAI : (S-NSSAI) ---- (SEQUENCE) ---- [M] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->PDUSessionResourceSetupListSUReq->[item]->s-NSSAI
+                    sST : (SST) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->PDUSessionResourceSetupListSUReq->[item]->s-NSSAI->sST
+                    sD : (SD) ---- (PRIMITIVE) ---- [O] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->PDUSessionResourceSetupListSUReq->[item]->s-NSSAI->sD
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->PDUSessionResourceSetupListSUReq->[item]->s-NSSAI->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->PDUSessionResourceSetupListSUReq->[item]->s-NSSAI->iE-Extensions->...
+                pDUSessionResourceSetupRequestTransfer : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->PDUSessionResourceSetupListSUReq->[item]->pDUSessionResourceSetupRequestTransfer
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->PDUSessionResourceSetupListSUReq->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->PDUSessionResourceSetupListSUReq->[item]->iE-Extensions->...
+        UEAggregateMaximumBitRate : (UEAggregateMaximumBitRate) ---- (SEQUENCE) ---- [O] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->UEAggregateMaximumBitRate
+            uEAggregateMaximumBitRateDL : (BitRate) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->UEAggregateMaximumBitRate->uEAggregateMaximumBitRateDL
+            uEAggregateMaximumBitRateUL : (BitRate) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->UEAggregateMaximumBitRate->uEAggregateMaximumBitRateUL
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->UEAggregateMaximumBitRate->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->UEAggregateMaximumBitRate->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceSetupRequest->protocolIEs->...

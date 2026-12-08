@@ -1,0 +1,5 @@
+NASDeliveryIndication : (NASDeliveryIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: NASDeliveryIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: NASDeliveryIndication->protocolIEs
+        MME-UE-S1AP-ID : (MME-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: NASDeliveryIndication->protocolIEs->MME-UE-S1AP-ID
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: NASDeliveryIndication->protocolIEs->ENB-UE-S1AP-ID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: NASDeliveryIndication->protocolIEs->...

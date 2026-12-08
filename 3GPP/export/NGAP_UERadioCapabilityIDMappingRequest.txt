@@ -1,0 +1,4 @@
+UERadioCapabilityIDMappingRequest : (UERadioCapabilityIDMappingRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: UERadioCapabilityIDMappingRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: UERadioCapabilityIDMappingRequest->protocolIEs
+        UERadioCapabilityID : (UERadioCapabilityID) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioCapabilityIDMappingRequest->protocolIEs->UERadioCapabilityID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UERadioCapabilityIDMappingRequest->protocolIEs->...

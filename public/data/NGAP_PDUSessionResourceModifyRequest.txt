@@ -1,0 +1,13 @@
+PDUSessionResourceModifyRequest : (PDUSessionResourceModifyRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: PDUSessionResourceModifyRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: PDUSessionResourceModifyRequest->protocolIEs
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceModifyRequest->protocolIEs->AMF-UE-NGAP-ID
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceModifyRequest->protocolIEs->RAN-UE-NGAP-ID
+        RANPagingPriority : (RANPagingPriority) ---- (PRIMITIVE) ---- [O] ----PATH: PDUSessionResourceModifyRequest->protocolIEs->RANPagingPriority
+        PDUSessionResourceModifyListModReq : (PDUSessionResourceModifyListModReq) ---- (SEQUENCE-OF) ---- [M] ----PATH: PDUSessionResourceModifyRequest->protocolIEs->PDUSessionResourceModifyListModReq
+            [item] : (PDUSessionResourceModifyItemModReq) ---- (SEQUENCE) ---- [UNK] ----PATH: PDUSessionResourceModifyRequest->protocolIEs->PDUSessionResourceModifyListModReq->[item]
+                pDUSessionID : (PDUSessionID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceModifyRequest->protocolIEs->PDUSessionResourceModifyListModReq->[item]->pDUSessionID
+                nAS-PDU : (NAS-PDU) ---- (PRIMITIVE) ---- [O] ----PATH: PDUSessionResourceModifyRequest->protocolIEs->PDUSessionResourceModifyListModReq->[item]->nAS-PDU
+                pDUSessionResourceModifyRequestTransfer : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceModifyRequest->protocolIEs->PDUSessionResourceModifyListModReq->[item]->pDUSessionResourceModifyRequestTransfer
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PDUSessionResourceModifyRequest->protocolIEs->PDUSessionResourceModifyListModReq->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceModifyRequest->protocolIEs->PDUSessionResourceModifyListModReq->[item]->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceModifyRequest->protocolIEs->...

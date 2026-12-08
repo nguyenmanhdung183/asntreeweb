@@ -1,0 +1,28 @@
+UECapabilityEnquiry : (UECapabilityEnquiry) ---- (SEQUENCE) ---- [UNK] ----PATH: UECapabilityEnquiry
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityEnquiry->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->c1
+            ueCapabilityEnquiry-r8 : (UECapabilityEnquiry-r8-IEs) ---- (SEQUENCE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8
+                ue-CapabilityRequest : (UE-CapabilityRequest) ---- (SEQUENCE-OF) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->ue-CapabilityRequest
+                    [item] : (RAT-Type) ---- (ENUMERATED) ---- [UNK] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->ue-CapabilityRequest->[item]
+                        eutra : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->ue-CapabilityRequest->[item]->eutra
+                        utra : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->ue-CapabilityRequest->[item]->utra
+                        geran-cs : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->ue-CapabilityRequest->[item]->geran-cs
+                        geran-ps : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->ue-CapabilityRequest->[item]->geran-ps
+                        cdma2000-1XRTT : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->ue-CapabilityRequest->[item]->cdma2000-1XRTT
+                        nr : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->ue-CapabilityRequest->[item]->nr
+                        eutra-nr : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->ue-CapabilityRequest->[item]->eutra-nr
+                        spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->ue-CapabilityRequest->[item]->spare1
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->ue-CapabilityRequest->[item]->...
+                nonCriticalExtension : (UECapabilityEnquiry-v8a0-IEs) ---- (SEQUENCE) ---- [O] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->nonCriticalExtension
+                    lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->nonCriticalExtension->lateNonCriticalExtension
+                    nonCriticalExtension : (UECapabilityEnquiry-v1180-IEs) ---- (SEQUENCE) ---- [O] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->nonCriticalExtension->nonCriticalExtension
+                        requestedFrequencyBands-r11 : (SEQUENCE) ---- (SEQUENCE-OF) ---- [O] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->nonCriticalExtension->nonCriticalExtension->requestedFrequencyBands-r11
+                            [item] : (FreqBandIndicator-r11) ---- (PRIMITIVE) ---- [UNK] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->nonCriticalExtension->nonCriticalExtension->requestedFrequencyBands-r11->[item]
+                        nonCriticalExtension : (UECapabilityEnquiry-v1310-IEs) ---- (SEQUENCE) ---- [O] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->nonCriticalExtension->nonCriticalExtension->nonCriticalExtension
+                            requestReducedFormat-r13 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->nonCriticalExtension->nonCriticalExtension->nonCriticalExtension->requestReducedFormat-r13
+                                true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->ueCapabilityEnquiry-r8->nonCriticalExtension->nonCriticalExtension->nonCriticalExtension->requestReducedFormat-r13->true
+            spare3 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->spare3
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->criticalExtensionsFuture

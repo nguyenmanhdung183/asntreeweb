@@ -1,0 +1,21 @@
+FailureInformation : (FailureInformation) ---- (SEQUENCE) ---- [UNK] ----PATH: FailureInformation
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: FailureInformation->criticalExtensions
+        failureInformation : (FailureInformation-IEs) ---- (SEQUENCE) ---- [M] ----PATH: FailureInformation->criticalExtensions->failureInformation
+            failureInfoRLC-Bearer : (FailureInfoRLC-Bearer) ---- (SEQUENCE) ---- [O] ----PATH: FailureInformation->criticalExtensions->failureInformation->failureInfoRLC-Bearer
+                cellGroupId : (CellGroupId) ---- (PRIMITIVE) ---- [M] ----PATH: FailureInformation->criticalExtensions->failureInformation->failureInfoRLC-Bearer->cellGroupId
+                logicalChannelIdentity : (LogicalChannelIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: FailureInformation->criticalExtensions->failureInformation->failureInfoRLC-Bearer->logicalChannelIdentity
+                failureType : (ENUMERATED) ---- (ENUMERATED) ---- [M] ----PATH: FailureInformation->criticalExtensions->failureInformation->failureInfoRLC-Bearer->failureType
+                    rlc-failure : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: FailureInformation->criticalExtensions->failureInformation->failureInfoRLC-Bearer->failureType->rlc-failure
+                    spare3 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: FailureInformation->criticalExtensions->failureInformation->failureInfoRLC-Bearer->failureType->spare3
+                    spare2 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: FailureInformation->criticalExtensions->failureInformation->failureInfoRLC-Bearer->failureType->spare2
+                    spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: FailureInformation->criticalExtensions->failureInformation->failureInfoRLC-Bearer->failureType->spare1
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: FailureInformation->criticalExtensions->failureInformation->lateNonCriticalExtension
+            nonCriticalExtension : (FailureInformation-v1610-IEs) ---- (SEQUENCE) ---- [O] ----PATH: FailureInformation->criticalExtensions->failureInformation->nonCriticalExtension
+                failureInfoDAPS-r16 : (FailureInfoDAPS-r16) ---- (SEQUENCE) ---- [O] ----PATH: FailureInformation->criticalExtensions->failureInformation->nonCriticalExtension->failureInfoDAPS-r16
+                    failureType-r16 : (ENUMERATED) ---- (ENUMERATED) ---- [M] ----PATH: FailureInformation->criticalExtensions->failureInformation->nonCriticalExtension->failureInfoDAPS-r16->failureType-r16
+                        daps-failure : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: FailureInformation->criticalExtensions->failureInformation->nonCriticalExtension->failureInfoDAPS-r16->failureType-r16->daps-failure
+                        spare3 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: FailureInformation->criticalExtensions->failureInformation->nonCriticalExtension->failureInfoDAPS-r16->failureType-r16->spare3
+                        spare2 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: FailureInformation->criticalExtensions->failureInformation->nonCriticalExtension->failureInfoDAPS-r16->failureType-r16->spare2
+                        spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: FailureInformation->criticalExtensions->failureInformation->nonCriticalExtension->failureInfoDAPS-r16->failureType-r16->spare1
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: FailureInformation->criticalExtensions->failureInformation->nonCriticalExtension->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: FailureInformation->criticalExtensions->criticalExtensionsFuture

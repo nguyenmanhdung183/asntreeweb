@@ -1,0 +1,15 @@
+PWSRestartIndication : (PWSRestartIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: PWSRestartIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: PWSRestartIndication->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->TransactionID
+        NR-CGI-List-For-Restart-List : (NR-CGI-List-For-Restart-List) ---- (SEQUENCE-OF) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->NR-CGI-List-For-Restart-List
+            [item] : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->NR-CGI-List-For-Restart-List->[item]
+                NR-CGI-List-For-Restart-Item : (NR-CGI-List-For-Restart-Item) ---- (SEQUENCE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->NR-CGI-List-For-Restart-List->[item]->NR-CGI-List-For-Restart-Item
+                    nRCGI : (NRCGI) ---- (SEQUENCE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->NR-CGI-List-For-Restart-List->[item]->NR-CGI-List-For-Restart-Item->nRCGI
+                        pLMN-Identity : (PLMN-Identity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->NR-CGI-List-For-Restart-List->[item]->NR-CGI-List-For-Restart-Item->nRCGI->pLMN-Identity
+                        nRCellIdentity : (NRCellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->NR-CGI-List-For-Restart-List->[item]->NR-CGI-List-For-Restart-Item->nRCGI->nRCellIdentity
+                        iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSRestartIndication->protocolIEs->NR-CGI-List-For-Restart-List->[item]->NR-CGI-List-For-Restart-Item->nRCGI->iE-Extensions
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->NR-CGI-List-For-Restart-List->[item]->NR-CGI-List-For-Restart-Item->nRCGI->iE-Extensions->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSRestartIndication->protocolIEs->NR-CGI-List-For-Restart-List->[item]->NR-CGI-List-For-Restart-Item->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->NR-CGI-List-For-Restart-List->[item]->NR-CGI-List-For-Restart-Item->iE-Extensions->...
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->NR-CGI-List-For-Restart-List->[item]->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->...

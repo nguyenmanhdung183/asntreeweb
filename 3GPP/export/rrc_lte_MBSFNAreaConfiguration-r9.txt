@@ -1,0 +1,76 @@
+MBSFNAreaConfiguration-r9 : (MBSFNAreaConfiguration-r9) ---- (SEQUENCE) ---- [UNK] ----PATH: MBSFNAreaConfiguration-r9
+    commonSF-Alloc-r9 : (CommonSF-AllocPatternList-r9) ---- (SEQUENCE-OF) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-Alloc-r9
+        [item] : (MBSFN-SubframeConfig) ---- (SEQUENCE) ---- [UNK] ----PATH: MBSFNAreaConfiguration-r9->commonSF-Alloc-r9->[item]
+            radioframeAllocationPeriod : (ENUMERATED) ---- (ENUMERATED) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-Alloc-r9->[item]->radioframeAllocationPeriod
+                n1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-Alloc-r9->[item]->radioframeAllocationPeriod->n1
+                n2 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-Alloc-r9->[item]->radioframeAllocationPeriod->n2
+                n4 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-Alloc-r9->[item]->radioframeAllocationPeriod->n4
+                n8 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-Alloc-r9->[item]->radioframeAllocationPeriod->n8
+                n16 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-Alloc-r9->[item]->radioframeAllocationPeriod->n16
+                n32 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-Alloc-r9->[item]->radioframeAllocationPeriod->n32
+            radioframeAllocationOffset : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-Alloc-r9->[item]->radioframeAllocationOffset
+            subframeAllocation : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-Alloc-r9->[item]->subframeAllocation
+                oneFrame : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-Alloc-r9->[item]->subframeAllocation->oneFrame
+                fourFrames : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-Alloc-r9->[item]->subframeAllocation->fourFrames
+    commonSF-AllocPeriod-r9 : (ENUMERATED) ---- (ENUMERATED) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-AllocPeriod-r9
+        rf4 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-AllocPeriod-r9->rf4
+        rf8 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-AllocPeriod-r9->rf8
+        rf16 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-AllocPeriod-r9->rf16
+        rf32 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-AllocPeriod-r9->rf32
+        rf64 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-AllocPeriod-r9->rf64
+        rf128 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-AllocPeriod-r9->rf128
+        rf256 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->commonSF-AllocPeriod-r9->rf256
+    pmch-InfoList-r9 : (PMCH-InfoList-r9) ---- (SEQUENCE-OF) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9
+        [item] : (PMCH-Info-r9) ---- (SEQUENCE) ---- [UNK] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]
+            pmch-Config-r9 : (PMCH-Config-r9) ---- (SEQUENCE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->pmch-Config-r9
+                sf-AllocEnd-r9 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->pmch-Config-r9->sf-AllocEnd-r9
+                elease : (15 dataMCS-r9   INTEGER (0..28)) ---- (PRIMITIVE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->pmch-Config-r9->elease
+                mch-SchedulingPeriod-r9 : (ENUMERATED) ---- (ENUMERATED) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->pmch-Config-r9->mch-SchedulingPeriod-r9
+                    rf8 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->pmch-Config-r9->mch-SchedulingPeriod-r9->rf8
+                    rf16 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->pmch-Config-r9->mch-SchedulingPeriod-r9->rf16
+                    rf32 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->pmch-Config-r9->mch-SchedulingPeriod-r9->rf32
+                    rf64 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->pmch-Config-r9->mch-SchedulingPeriod-r9->rf64
+                    rf128 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->pmch-Config-r9->mch-SchedulingPeriod-r9->rf128
+                    rf256 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->pmch-Config-r9->mch-SchedulingPeriod-r9->rf256
+                    rf512 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->pmch-Config-r9->mch-SchedulingPeriod-r9->rf512
+                    rf1024 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->pmch-Config-r9->mch-SchedulingPeriod-r9->rf1024
+            mbms-SessionInfoList-r9 : (MBMS-SessionInfoList-r9) ---- (SEQUENCE-OF) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->mbms-SessionInfoList-r9
+                [item] : (MBMS-SessionInfo-r9) ---- (SEQUENCE) ---- [UNK] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->mbms-SessionInfoList-r9->[item]
+                    tmgi-r9 : (TMGI-r9) ---- (SEQUENCE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->mbms-SessionInfoList-r9->[item]->tmgi-r9
+                        plmn-Id-r9 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->mbms-SessionInfoList-r9->[item]->tmgi-r9->plmn-Id-r9
+                            plmn-Index-r9 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->mbms-SessionInfoList-r9->[item]->tmgi-r9->plmn-Id-r9->plmn-Index-r9
+                            explicitValue-r9 : (PLMN-Identity) ---- (SEQUENCE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->mbms-SessionInfoList-r9->[item]->tmgi-r9->plmn-Id-r9->explicitValue-r9
+                                mcc : (MCC) ---- (SEQUENCE-OF) ---- [O] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->mbms-SessionInfoList-r9->[item]->tmgi-r9->plmn-Id-r9->explicitValue-r9->mcc
+                                    [item] : (MCC-MNC-Digit) ---- (PRIMITIVE) ---- [UNK] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->mbms-SessionInfoList-r9->[item]->tmgi-r9->plmn-Id-r9->explicitValue-r9->mcc->[item]
+                        serviceId-r9 : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->mbms-SessionInfoList-r9->[item]->tmgi-r9->serviceId-r9
+                    sessionId-r9 : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: MBSFNAreaConfiguration-r9->pmch-InfoList-r9->[item]->mbms-SessionInfoList-r9->[item]->sessionId-r9
+    nonCriticalExtension : (MBSFNAreaConfiguration-v930-IEs) ---- (SEQUENCE) ---- [O] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension
+        lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->lateNonCriticalExtension
+        nonCriticalExtension : (MBSFNAreaConfiguration-v1250-IEs) ---- (SEQUENCE) ---- [O] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension
+            pmch-InfoListExt-r12 : (PMCH-InfoListExt-r12) ---- (SEQUENCE-OF) ---- [O] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12
+                [item] : (PMCH-InfoExt-r12) ---- (SEQUENCE) ---- [UNK] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]
+                    pmch-Config-r12 : (PMCH-Config-r12) ---- (SEQUENCE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->pmch-Config-r12
+                        sf-AllocEnd-r12 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->pmch-Config-r12->sf-AllocEnd-r12
+                        dataMCS-r12 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->pmch-Config-r12->dataMCS-r12
+                            normal-r12 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->pmch-Config-r12->dataMCS-r12->normal-r12
+                            higerOrder-r12 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->pmch-Config-r12->dataMCS-r12->higerOrder-r12
+                        mch-SchedulingPeriod-r12 : (ENUMERATED) ---- (ENUMERATED) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->pmch-Config-r12->mch-SchedulingPeriod-r12
+                            rf4 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->pmch-Config-r12->mch-SchedulingPeriod-r12->rf4
+                            rf8 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->pmch-Config-r12->mch-SchedulingPeriod-r12->rf8
+                            rf16 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->pmch-Config-r12->mch-SchedulingPeriod-r12->rf16
+                            rf32 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->pmch-Config-r12->mch-SchedulingPeriod-r12->rf32
+                            rf64 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->pmch-Config-r12->mch-SchedulingPeriod-r12->rf64
+                            rf128 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->pmch-Config-r12->mch-SchedulingPeriod-r12->rf128
+                            rf256 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->pmch-Config-r12->mch-SchedulingPeriod-r12->rf256
+                            rf512 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->pmch-Config-r12->mch-SchedulingPeriod-r12->rf512
+                            rf1024 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->pmch-Config-r12->mch-SchedulingPeriod-r12->rf1024
+                    mbms-SessionInfoList-r12 : (MBMS-SessionInfoList-r9) ---- (SEQUENCE-OF) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->mbms-SessionInfoList-r12
+                        [item] : (MBMS-SessionInfo-r9) ---- (SEQUENCE) ---- [UNK] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->mbms-SessionInfoList-r12->[item]
+                            tmgi-r9 : (TMGI-r9) ---- (SEQUENCE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->mbms-SessionInfoList-r12->[item]->tmgi-r9
+                                plmn-Id-r9 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->mbms-SessionInfoList-r12->[item]->tmgi-r9->plmn-Id-r9
+                                    plmn-Index-r9 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->mbms-SessionInfoList-r12->[item]->tmgi-r9->plmn-Id-r9->plmn-Index-r9
+                                    explicitValue-r9 : (PLMN-Identity) ---- (SEQUENCE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->mbms-SessionInfoList-r12->[item]->tmgi-r9->plmn-Id-r9->explicitValue-r9
+                                        mcc : (MCC) ---- (SEQUENCE-OF) ---- [O] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->mbms-SessionInfoList-r12->[item]->tmgi-r9->plmn-Id-r9->explicitValue-r9->mcc
+                                            [item] : (MCC-MNC-Digit) ---- (PRIMITIVE) ---- [UNK] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->mbms-SessionInfoList-r12->[item]->tmgi-r9->plmn-Id-r9->explicitValue-r9->mcc->[item]
+                                serviceId-r9 : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->mbms-SessionInfoList-r12->[item]->tmgi-r9->serviceId-r9
+                            sessionId-r9 : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: MBSFNAreaConfiguration-r9->nonCriticalExtension->nonCriticalExtension->pmch-InfoListExt-r12->[item]->mbms-SessionInfoList-r12->[item]->sessionId-r9

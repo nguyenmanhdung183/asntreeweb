@@ -1,0 +1,5 @@
+RemoteUEInformationSidelink-r17 : (RemoteUEInformationSidelink-r17) ---- (SEQUENCE) ---- [UNK] ----PATH: RemoteUEInformationSidelink-r17
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RemoteUEInformationSidelink-r17->criticalExtensions
+        remoteInformationSidelink-r17 : (RemoteUEInformationSidelink-r17-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RemoteUEInformationSidelink-r17->criticalExtensions->remoteInformationSidelink-r17
+            sl-Requested-SI-List-r17 : (SetupRelease) ---- (PRIMITIVE) ---- [O] ----PATH: RemoteUEInformationSidelink-r17->criticalExtensions->remoteInformationSidelink-r17->sl-Requested-SI-List-r17
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RemoteUEInformationSidelink-r17->criticalExtensions->criticalExtensionsFuture

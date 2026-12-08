@@ -1,0 +1,15 @@
+UEInactivityNotification : (UEInactivityNotification) ---- (SEQUENCE) ---- [UNK] ----PATH: UEInactivityNotification
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: UEInactivityNotification->protocolIEs
+        GNB-CU-UE-F1AP-ID : (GNB-CU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UEInactivityNotification->protocolIEs->GNB-CU-UE-F1AP-ID
+        GNB-DU-UE-F1AP-ID : (GNB-DU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UEInactivityNotification->protocolIEs->GNB-DU-UE-F1AP-ID
+        DRB-Activity-List : (DRB-Activity-List) ---- (SEQUENCE-OF) ---- [M] ----PATH: UEInactivityNotification->protocolIEs->DRB-Activity-List
+            [item] : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [UNK] ----PATH: UEInactivityNotification->protocolIEs->DRB-Activity-List->[item]
+                DRB-Activity-Item : (DRB-Activity-Item) ---- (SEQUENCE) ---- [M] ----PATH: UEInactivityNotification->protocolIEs->DRB-Activity-List->[item]->DRB-Activity-Item
+                    dRBID : (DRBID) ---- (PRIMITIVE) ---- [M] ----PATH: UEInactivityNotification->protocolIEs->DRB-Activity-List->[item]->DRB-Activity-Item->dRBID
+                    dRB-Activity : (DRB-Activity) ---- (ENUMERATED) ---- [O] ----PATH: UEInactivityNotification->protocolIEs->DRB-Activity-List->[item]->DRB-Activity-Item->dRB-Activity
+                        active : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UEInactivityNotification->protocolIEs->DRB-Activity-List->[item]->DRB-Activity-Item->dRB-Activity->active
+                        not-active : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UEInactivityNotification->protocolIEs->DRB-Activity-List->[item]->DRB-Activity-Item->dRB-Activity->not-active
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: UEInactivityNotification->protocolIEs->DRB-Activity-List->[item]->DRB-Activity-Item->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UEInactivityNotification->protocolIEs->DRB-Activity-List->[item]->DRB-Activity-Item->iE-Extensions->...
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UEInactivityNotification->protocolIEs->DRB-Activity-List->[item]->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UEInactivityNotification->protocolIEs->...

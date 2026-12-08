@@ -1,0 +1,6 @@
+DeactivateTrace : (DeactivateTrace) ---- (SEQUENCE) ---- [UNK] ----PATH: DeactivateTrace
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: DeactivateTrace->protocolIEs
+        MME-UE-S1AP-ID : (MME-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: DeactivateTrace->protocolIEs->MME-UE-S1AP-ID
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: DeactivateTrace->protocolIEs->ENB-UE-S1AP-ID
+        E-UTRAN-Trace-ID : (E-UTRAN-Trace-ID) ---- (PRIMITIVE) ---- [M] ----PATH: DeactivateTrace->protocolIEs->E-UTRAN-Trace-ID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DeactivateTrace->protocolIEs->...

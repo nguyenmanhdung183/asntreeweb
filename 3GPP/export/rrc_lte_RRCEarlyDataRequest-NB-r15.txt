@@ -1,0 +1,28 @@
+RRCEarlyDataRequest-NB-r15 : (RRCEarlyDataRequest-NB-r15) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCEarlyDataRequest-NB-r15
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions
+        rrcEarlyDataRequest-r15 : (RRCEarlyDataRequest-NB-r15-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15
+            s-TMSI-r15 : (S-TMSI) ---- (SEQUENCE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->s-TMSI-r15
+                mmec : (MMEC) ---- (PRIMITIVE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->s-TMSI-r15->mmec
+                m-TMSI : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->s-TMSI-r15->m-TMSI
+            establishmentCause-r15 : (ENUMERATED) ---- (ENUMERATED) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->establishmentCause-r15
+                mo-Data-r15 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->establishmentCause-r15->mo-Data-r15
+                mo-ExceptionData-r15 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->establishmentCause-r15->mo-ExceptionData-r15
+                delayTolerantAccess-r15 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->establishmentCause-r15->delayTolerantAccess-r15
+                spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->establishmentCause-r15->spare1
+            cqi-NPDCCH-r15 : (CQI-NPDCCH-NB-r14) ---- (ENUMERATED) ---- [O] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->cqi-NPDCCH-r15
+                noMeasurements : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->cqi-NPDCCH-r15->noMeasurements
+                candidateRep-A : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->cqi-NPDCCH-r15->candidateRep-A
+                candidateRep-B : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->cqi-NPDCCH-r15->candidateRep-B
+                candidateRep-C : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->cqi-NPDCCH-r15->candidateRep-C
+                candidateRep-D : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->cqi-NPDCCH-r15->candidateRep-D
+                candidateRep-E : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->cqi-NPDCCH-r15->candidateRep-E
+                candidateRep-F : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->cqi-NPDCCH-r15->candidateRep-F
+                candidateRep-G : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->cqi-NPDCCH-r15->candidateRep-G
+                candidateRep-H : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->cqi-NPDCCH-r15->candidateRep-H
+                candidateRep-I : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->cqi-NPDCCH-r15->candidateRep-I
+                candidateRep-J : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->cqi-NPDCCH-r15->candidateRep-J
+                candidateRep-K : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->cqi-NPDCCH-r15->candidateRep-K
+                candidateRep-L : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->cqi-NPDCCH-r15->candidateRep-L
+            dedicatedInfoNAS-r15 : (DedicatedInfoNAS) ---- (PRIMITIVE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->dedicatedInfoNAS-r15
+            nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->rrcEarlyDataRequest-r15->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCEarlyDataRequest-NB-r15->criticalExtensions->criticalExtensionsFuture

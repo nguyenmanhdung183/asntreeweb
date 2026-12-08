@@ -1,0 +1,8 @@
+RRCSystemInfoRequest : (RRCSystemInfoRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCSystemInfoRequest
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCSystemInfoRequest->criticalExtensions
+        rrcSystemInfoRequest : (RRCSystemInfoRequest-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCSystemInfoRequest->criticalExtensions->rrcSystemInfoRequest
+            requested-SI-List : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCSystemInfoRequest->criticalExtensions->rrcSystemInfoRequest->requested-SI-List
+        criticalExtensionsFuture-r16 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCSystemInfoRequest->criticalExtensions->criticalExtensionsFuture-r16
+            rrcPosSystemInfoRequest-r16 : (RRC-PosSystemInfoRequest-r16-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCSystemInfoRequest->criticalExtensions->criticalExtensionsFuture-r16->rrcPosSystemInfoRequest-r16
+                requestedPosSI-List : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCSystemInfoRequest->criticalExtensions->criticalExtensionsFuture-r16->rrcPosSystemInfoRequest-r16->requestedPosSI-List
+            criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCSystemInfoRequest->criticalExtensions->criticalExtensionsFuture-r16->criticalExtensionsFuture

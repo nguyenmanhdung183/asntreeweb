@@ -1,0 +1,19 @@
+TraceStart : (TraceStart) ---- (SEQUENCE) ---- [UNK] ----PATH: TraceStart
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: TraceStart->protocolIEs
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: TraceStart->protocolIEs->AMF-UE-NGAP-ID
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: TraceStart->protocolIEs->RAN-UE-NGAP-ID
+        TraceActivation : (TraceActivation) ---- (SEQUENCE) ---- [M] ----PATH: TraceStart->protocolIEs->TraceActivation
+            nGRANTraceID : (NGRANTraceID) ---- (PRIMITIVE) ---- [M] ----PATH: TraceStart->protocolIEs->TraceActivation->nGRANTraceID
+            interfacesToTrace : (InterfacesToTrace) ---- (PRIMITIVE) ---- [M] ----PATH: TraceStart->protocolIEs->TraceActivation->interfacesToTrace
+            traceDepth : (TraceDepth) ---- (ENUMERATED) ---- [M] ----PATH: TraceStart->protocolIEs->TraceActivation->traceDepth
+                minimum : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: TraceStart->protocolIEs->TraceActivation->traceDepth->minimum
+                medium : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: TraceStart->protocolIEs->TraceActivation->traceDepth->medium
+                maximum : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: TraceStart->protocolIEs->TraceActivation->traceDepth->maximum
+                minimumWithoutVendorSpecificExtension : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: TraceStart->protocolIEs->TraceActivation->traceDepth->minimumWithoutVendorSpecificExtension
+                mediumWithoutVendorSpecificExtension : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: TraceStart->protocolIEs->TraceActivation->traceDepth->mediumWithoutVendorSpecificExtension
+                maximumWithoutVendorSpecificExtension : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: TraceStart->protocolIEs->TraceActivation->traceDepth->maximumWithoutVendorSpecificExtension
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: TraceStart->protocolIEs->TraceActivation->traceDepth->...
+            traceCollectionEntityIPAddress : (TransportLayerAddress) ---- (PRIMITIVE) ---- [M] ----PATH: TraceStart->protocolIEs->TraceActivation->traceCollectionEntityIPAddress
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: TraceStart->protocolIEs->TraceActivation->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: TraceStart->protocolIEs->TraceActivation->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: TraceStart->protocolIEs->...

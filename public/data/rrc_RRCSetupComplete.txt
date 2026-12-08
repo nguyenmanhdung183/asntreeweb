@@ -1,0 +1,52 @@
+RRCSetupComplete : (RRCSetupComplete) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCSetupComplete
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: RRCSetupComplete->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions
+        rrcSetupComplete : (RRCSetupComplete-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete
+            selectedPLMN-Identity : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->selectedPLMN-Identity
+            registeredAMF : (RegisteredAMF) ---- (SEQUENCE) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->registeredAMF
+                plmn-Identity : (PLMN-Identity) ---- (SEQUENCE) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->registeredAMF->plmn-Identity
+                    mcc : (MCC) ---- (SEQUENCE-OF) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->registeredAMF->plmn-Identity->mcc
+                        [item] : (MCC-MNC-Digit) ---- (PRIMITIVE) ---- [UNK] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->registeredAMF->plmn-Identity->mcc->[item]
+                amf-Identifier : (AMF-Identifier) ---- (PRIMITIVE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->registeredAMF->amf-Identifier
+            guami-Type : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->guami-Type
+                native : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->guami-Type->native
+                mapped : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->guami-Type->mapped
+            s-NSSAI-List : (SEQUENCE) ---- (SEQUENCE-OF) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->s-NSSAI-List
+                [item] : (S-NSSAI) ---- (CHOICE) ---- [UNK] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->s-NSSAI-List->[item]
+                    sst : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->s-NSSAI-List->[item]->sst
+                    sst-SD : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->s-NSSAI-List->[item]->sst-SD
+            dedicatedNAS-Message : (DedicatedNAS-Message) ---- (PRIMITIVE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->dedicatedNAS-Message
+            ng-5G-S-TMSI-Value : (CHOICE) ---- (CHOICE) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->ng-5G-S-TMSI-Value
+                ng-5G-S-TMSI : (NG-5G-S-TMSI) ---- (PRIMITIVE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->ng-5G-S-TMSI-Value->ng-5G-S-TMSI
+                ng-5G-S-TMSI-Part2 : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->ng-5G-S-TMSI-Value->ng-5G-S-TMSI-Part2
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->lateNonCriticalExtension
+            nonCriticalExtension : (RRCSetupComplete-v1610-IEs) ---- (SEQUENCE) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension
+                iab-NodeIndication-r16 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->iab-NodeIndication-r16
+                    true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->iab-NodeIndication-r16->true
+                idleMeasAvailable-r16 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->idleMeasAvailable-r16
+                    true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->idleMeasAvailable-r16->true
+                ue-MeasurementsAvailable-r16 : (UE-MeasurementsAvailable-r16) ---- (SEQUENCE) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->ue-MeasurementsAvailable-r16
+                    logMeasAvailable-r16 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->ue-MeasurementsAvailable-r16->logMeasAvailable-r16
+                        true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->ue-MeasurementsAvailable-r16->logMeasAvailable-r16->true
+                    logMeasAvailableBT-r16 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->ue-MeasurementsAvailable-r16->logMeasAvailableBT-r16
+                        true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->ue-MeasurementsAvailable-r16->logMeasAvailableBT-r16->true
+                    logMeasAvailableWLAN-r16 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->ue-MeasurementsAvailable-r16->logMeasAvailableWLAN-r16
+                        true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->ue-MeasurementsAvailable-r16->logMeasAvailableWLAN-r16->true
+                    connEstFailInfoAvailable-r16 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->ue-MeasurementsAvailable-r16->connEstFailInfoAvailable-r16
+                        true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->ue-MeasurementsAvailable-r16->connEstFailInfoAvailable-r16->true
+                    rlf-InfoAvailable-r16 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->ue-MeasurementsAvailable-r16->rlf-InfoAvailable-r16
+                        true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->ue-MeasurementsAvailable-r16->rlf-InfoAvailable-r16->true
+                    successHO-InfoAvailable-r17 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->ue-MeasurementsAvailable-r16->successHO-InfoAvailable-r17
+                        true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->ue-MeasurementsAvailable-r16->successHO-InfoAvailable-r17->true
+                mobilityHistoryAvail-r16 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->mobilityHistoryAvail-r16
+                    true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->mobilityHistoryAvail-r16->true
+                mobilityState-r16 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->mobilityState-r16
+                    normal : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->mobilityState-r16->normal
+                    medium : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->mobilityState-r16->medium
+                    high : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->mobilityState-r16->high
+                    spare : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->mobilityState-r16->spare
+                nonCriticalExtension : (RRCSetupComplete-v1700-IEs) ---- (SEQUENCE) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->nonCriticalExtension
+                    onboardingRequest-r17 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->nonCriticalExtension->onboardingRequest-r17
+                        true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->nonCriticalExtension->onboardingRequest-r17->true
+                    nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: RRCSetupComplete->criticalExtensions->rrcSetupComplete->nonCriticalExtension->nonCriticalExtension->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCSetupComplete->criticalExtensions->criticalExtensionsFuture

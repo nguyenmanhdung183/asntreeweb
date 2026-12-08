@@ -1,0 +1,7 @@
+RRCConnectionReestablishmentReject : (RRCConnectionReestablishmentReject) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCConnectionReestablishmentReject
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCConnectionReestablishmentReject->criticalExtensions
+        rrcConnectionReestablishmentReject-r8 : (RRCConnectionReestablishmentReject-r8-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionReestablishmentReject->criticalExtensions->rrcConnectionReestablishmentReject-r8
+            nonCriticalExtension : (RRCConnectionReestablishmentReject-v8a0-IEs) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionReestablishmentReject->criticalExtensions->rrcConnectionReestablishmentReject-r8->nonCriticalExtension
+                lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: RRCConnectionReestablishmentReject->criticalExtensions->rrcConnectionReestablishmentReject-r8->nonCriticalExtension->lateNonCriticalExtension
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionReestablishmentReject->criticalExtensions->rrcConnectionReestablishmentReject-r8->nonCriticalExtension->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionReestablishmentReject->criticalExtensions->criticalExtensionsFuture

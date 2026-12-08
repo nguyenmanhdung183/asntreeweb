@@ -1,0 +1,18 @@
+AMFStatusIndication : (AMFStatusIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: AMFStatusIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: AMFStatusIndication->protocolIEs
+        UnavailableGUAMIList : (UnavailableGUAMIList) ---- (SEQUENCE-OF) ---- [M] ----PATH: AMFStatusIndication->protocolIEs->UnavailableGUAMIList
+            [item] : (UnavailableGUAMIItem) ---- (SEQUENCE) ---- [UNK] ----PATH: AMFStatusIndication->protocolIEs->UnavailableGUAMIList->[item]
+                gUAMI : (GUAMI) ---- (SEQUENCE) ---- [M] ----PATH: AMFStatusIndication->protocolIEs->UnavailableGUAMIList->[item]->gUAMI
+                    pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: AMFStatusIndication->protocolIEs->UnavailableGUAMIList->[item]->gUAMI->pLMNIdentity
+                    aMFRegionID : (AMFRegionID) ---- (PRIMITIVE) ---- [M] ----PATH: AMFStatusIndication->protocolIEs->UnavailableGUAMIList->[item]->gUAMI->aMFRegionID
+                    aMFSetID : (AMFSetID) ---- (PRIMITIVE) ---- [M] ----PATH: AMFStatusIndication->protocolIEs->UnavailableGUAMIList->[item]->gUAMI->aMFSetID
+                    aMFPointer : (AMFPointer) ---- (PRIMITIVE) ---- [M] ----PATH: AMFStatusIndication->protocolIEs->UnavailableGUAMIList->[item]->gUAMI->aMFPointer
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: AMFStatusIndication->protocolIEs->UnavailableGUAMIList->[item]->gUAMI->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: AMFStatusIndication->protocolIEs->UnavailableGUAMIList->[item]->gUAMI->iE-Extensions->...
+                timerApproachForGUAMIRemoval : (TimerApproachForGUAMIRemoval) ---- (ENUMERATED) ---- [O] ----PATH: AMFStatusIndication->protocolIEs->UnavailableGUAMIList->[item]->timerApproachForGUAMIRemoval
+                    apply-timer : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: AMFStatusIndication->protocolIEs->UnavailableGUAMIList->[item]->timerApproachForGUAMIRemoval->apply-timer
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: AMFStatusIndication->protocolIEs->UnavailableGUAMIList->[item]->timerApproachForGUAMIRemoval->...
+                backupAMFName : (AMFName) ---- (PRIMITIVE) ---- [O] ----PATH: AMFStatusIndication->protocolIEs->UnavailableGUAMIList->[item]->backupAMFName
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: AMFStatusIndication->protocolIEs->UnavailableGUAMIList->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: AMFStatusIndication->protocolIEs->UnavailableGUAMIList->[item]->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: AMFStatusIndication->protocolIEs->...

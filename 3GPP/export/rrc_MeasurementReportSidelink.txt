@@ -1,0 +1,11 @@
+MeasurementReportSidelink : (MeasurementReportSidelink) ---- (SEQUENCE) ---- [UNK] ----PATH: MeasurementReportSidelink
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: MeasurementReportSidelink->criticalExtensions
+        measurementReportSidelink-r16 : (MeasurementReportSidelink-IEs-r16) ---- (SEQUENCE) ---- [M] ----PATH: MeasurementReportSidelink->criticalExtensions->measurementReportSidelink-r16
+            sl-measResults-r16 : (SL-MeasResults-r16) ---- (SEQUENCE) ---- [M] ----PATH: MeasurementReportSidelink->criticalExtensions->measurementReportSidelink-r16->sl-measResults-r16
+                sl-MeasId-r16 : (SL-MeasId-r16) ---- (PRIMITIVE) ---- [M] ----PATH: MeasurementReportSidelink->criticalExtensions->measurementReportSidelink-r16->sl-measResults-r16->sl-MeasId-r16
+                sl-MeasResult-r16 : (SL-MeasResult-r16) ---- (SEQUENCE) ---- [M] ----PATH: MeasurementReportSidelink->criticalExtensions->measurementReportSidelink-r16->sl-measResults-r16->sl-MeasResult-r16
+                    sl-ResultDMRS-r16 : (SL-MeasQuantityResult-r16) ---- (SEQUENCE) ---- [O] ----PATH: MeasurementReportSidelink->criticalExtensions->measurementReportSidelink-r16->sl-measResults-r16->sl-MeasResult-r16->sl-ResultDMRS-r16
+                        sl-RSRP-r16 : (RSRP-Range) ---- (PRIMITIVE) ---- [O] ----PATH: MeasurementReportSidelink->criticalExtensions->measurementReportSidelink-r16->sl-measResults-r16->sl-MeasResult-r16->sl-ResultDMRS-r16->sl-RSRP-r16
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: MeasurementReportSidelink->criticalExtensions->measurementReportSidelink-r16->lateNonCriticalExtension
+            nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: MeasurementReportSidelink->criticalExtensions->measurementReportSidelink-r16->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: MeasurementReportSidelink->criticalExtensions->criticalExtensionsFuture

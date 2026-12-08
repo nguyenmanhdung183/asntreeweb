@@ -1,0 +1,12 @@
+RRCReestablishmentRequest : (RRCReestablishmentRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCReestablishmentRequest
+    rrcReestablishmentRequest : (RRCReestablishmentRequest-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCReestablishmentRequest->rrcReestablishmentRequest
+        ue-Identity : (ReestabUE-Identity) ---- (SEQUENCE) ---- [M] ----PATH: RRCReestablishmentRequest->rrcReestablishmentRequest->ue-Identity
+            c-RNTI : (RNTI-Value) ---- (PRIMITIVE) ---- [M] ----PATH: RRCReestablishmentRequest->rrcReestablishmentRequest->ue-Identity->c-RNTI
+            physCellId : (PhysCellId) ---- (PRIMITIVE) ---- [M] ----PATH: RRCReestablishmentRequest->rrcReestablishmentRequest->ue-Identity->physCellId
+            shortMAC-I : (ShortMAC-I) ---- (PRIMITIVE) ---- [M] ----PATH: RRCReestablishmentRequest->rrcReestablishmentRequest->ue-Identity->shortMAC-I
+        reestablishmentCause : (ReestablishmentCause) ---- (ENUMERATED) ---- [M] ----PATH: RRCReestablishmentRequest->rrcReestablishmentRequest->reestablishmentCause
+            reconfigurationFailure : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCReestablishmentRequest->rrcReestablishmentRequest->reestablishmentCause->reconfigurationFailure
+            handoverFailure : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCReestablishmentRequest->rrcReestablishmentRequest->reestablishmentCause->handoverFailure
+            otherFailure : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCReestablishmentRequest->rrcReestablishmentRequest->reestablishmentCause->otherFailure
+            spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCReestablishmentRequest->rrcReestablishmentRequest->reestablishmentCause->spare1
+        spare : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCReestablishmentRequest->rrcReestablishmentRequest->spare

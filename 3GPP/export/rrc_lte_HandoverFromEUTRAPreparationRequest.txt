@@ -1,0 +1,13 @@
+HandoverFromEUTRAPreparationRequest : (HandoverFromEUTRAPreparationRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: HandoverFromEUTRAPreparationRequest
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverFromEUTRAPreparationRequest->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: HandoverFromEUTRAPreparationRequest->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: HandoverFromEUTRAPreparationRequest->criticalExtensions->c1
+            handoverFromEUTRAPreparationRequest-r8 : (HandoverFromEUTRAPreparationRequest-r8-IEs) ---- (SEQUENCE) ---- [M] ----PATH: HandoverFromEUTRAPreparationRequest->criticalExtensions->c1->handoverFromEUTRAPreparationRequest-r8
+                cdma2000-Type : (CDMA2000-Type) ---- (ENUMERATED) ---- [M] ----PATH: HandoverFromEUTRAPreparationRequest->criticalExtensions->c1->handoverFromEUTRAPreparationRequest-r8->cdma2000-Type
+                    type1XRTT : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: HandoverFromEUTRAPreparationRequest->criticalExtensions->c1->handoverFromEUTRAPreparationRequest-r8->cdma2000-Type->type1XRTT
+                    typeHRPD : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: HandoverFromEUTRAPreparationRequest->criticalExtensions->c1->handoverFromEUTRAPreparationRequest-r8->cdma2000-Type->typeHRPD
+                rand : (RAND-CDMA2000) ---- (PRIMITIVE) ---- [O] ----PATH: HandoverFromEUTRAPreparationRequest->criticalExtensions->c1->handoverFromEUTRAPreparationRequest-r8->rand
+            spare3 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverFromEUTRAPreparationRequest->criticalExtensions->c1->spare3
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverFromEUTRAPreparationRequest->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverFromEUTRAPreparationRequest->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: HandoverFromEUTRAPreparationRequest->criticalExtensions->criticalExtensionsFuture

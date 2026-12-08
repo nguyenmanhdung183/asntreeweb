@@ -1,0 +1,15 @@
+DownlinkS1cdma2000tunnelling : (DownlinkS1cdma2000tunnelling) ---- (SEQUENCE) ---- [UNK] ----PATH: DownlinkS1cdma2000tunnelling
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: DownlinkS1cdma2000tunnelling->protocolIEs
+        MME-UE-S1AP-ID : (MME-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: DownlinkS1cdma2000tunnelling->protocolIEs->MME-UE-S1AP-ID
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: DownlinkS1cdma2000tunnelling->protocolIEs->ENB-UE-S1AP-ID
+        E-RABSubjecttoDataForwardingList : (E-RABSubjecttoDataForwardingList) ---- (PRIMITIVE) ---- [O] ----PATH: DownlinkS1cdma2000tunnelling->protocolIEs->E-RABSubjecttoDataForwardingList
+        Cdma2000HOStatus : (Cdma2000HOStatus) ---- (ENUMERATED) ---- [O] ----PATH: DownlinkS1cdma2000tunnelling->protocolIEs->Cdma2000HOStatus
+            hOSuccess : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: DownlinkS1cdma2000tunnelling->protocolIEs->Cdma2000HOStatus->hOSuccess
+            hOFailure : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: DownlinkS1cdma2000tunnelling->protocolIEs->Cdma2000HOStatus->hOFailure
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DownlinkS1cdma2000tunnelling->protocolIEs->Cdma2000HOStatus->...
+        Cdma2000RATType : (Cdma2000RATType) ---- (ENUMERATED) ---- [M] ----PATH: DownlinkS1cdma2000tunnelling->protocolIEs->Cdma2000RATType
+            hRPD : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: DownlinkS1cdma2000tunnelling->protocolIEs->Cdma2000RATType->hRPD
+            onexRTT : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: DownlinkS1cdma2000tunnelling->protocolIEs->Cdma2000RATType->onexRTT
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DownlinkS1cdma2000tunnelling->protocolIEs->Cdma2000RATType->...
+        Cdma2000PDU : (Cdma2000PDU) ---- (PRIMITIVE) ---- [M] ----PATH: DownlinkS1cdma2000tunnelling->protocolIEs->Cdma2000PDU
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DownlinkS1cdma2000tunnelling->protocolIEs->...

@@ -1,0 +1,22 @@
+TRPInformationRequest : (TRPInformationRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: TRPInformationRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: TRPInformationRequest->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: TRPInformationRequest->protocolIEs->TransactionID
+        TRPList : (TRPList) ---- (SEQUENCE-OF) ---- [O] ----PATH: TRPInformationRequest->protocolIEs->TRPList
+            [item] : (TRPListItem) ---- (SEQUENCE) ---- [UNK] ----PATH: TRPInformationRequest->protocolIEs->TRPList->[item]
+                tRPID : (TRPID) ---- (PRIMITIVE) ---- [M] ----PATH: TRPInformationRequest->protocolIEs->TRPList->[item]->tRPID
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: TRPInformationRequest->protocolIEs->TRPList->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: TRPInformationRequest->protocolIEs->TRPList->[item]->iE-Extensions->...
+        TRPInformationTypeListTRPReq : (TRPInformationTypeListTRPReq) ---- (SEQUENCE-OF) ---- [M] ----PATH: TRPInformationRequest->protocolIEs->TRPInformationTypeListTRPReq
+            [item] : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [UNK] ----PATH: TRPInformationRequest->protocolIEs->TRPInformationTypeListTRPReq->[item]
+                TRPInformationTypeItem : (TRPInformationTypeItem) ---- (ENUMERATED) ---- [M] ----PATH: TRPInformationRequest->protocolIEs->TRPInformationTypeListTRPReq->[item]->TRPInformationTypeItem
+                    nrPCI : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: TRPInformationRequest->protocolIEs->TRPInformationTypeListTRPReq->[item]->TRPInformationTypeItem->nrPCI
+                    nG-RAN-CGI : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: TRPInformationRequest->protocolIEs->TRPInformationTypeListTRPReq->[item]->TRPInformationTypeItem->nG-RAN-CGI
+                    arfcn : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: TRPInformationRequest->protocolIEs->TRPInformationTypeListTRPReq->[item]->TRPInformationTypeItem->arfcn
+                    pRSConfig : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: TRPInformationRequest->protocolIEs->TRPInformationTypeListTRPReq->[item]->TRPInformationTypeItem->pRSConfig
+                    sSBConfig : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: TRPInformationRequest->protocolIEs->TRPInformationTypeListTRPReq->[item]->TRPInformationTypeItem->sSBConfig
+                    sFNInitTime : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: TRPInformationRequest->protocolIEs->TRPInformationTypeListTRPReq->[item]->TRPInformationTypeItem->sFNInitTime
+                    spatialDirectInfo : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: TRPInformationRequest->protocolIEs->TRPInformationTypeListTRPReq->[item]->TRPInformationTypeItem->spatialDirectInfo
+                    geoCoord : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: TRPInformationRequest->protocolIEs->TRPInformationTypeListTRPReq->[item]->TRPInformationTypeItem->geoCoord
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: TRPInformationRequest->protocolIEs->TRPInformationTypeListTRPReq->[item]->TRPInformationTypeItem->...
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: TRPInformationRequest->protocolIEs->TRPInformationTypeListTRPReq->[item]->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: TRPInformationRequest->protocolIEs->...

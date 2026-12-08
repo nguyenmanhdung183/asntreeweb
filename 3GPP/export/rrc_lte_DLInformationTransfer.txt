@@ -1,0 +1,20 @@
+DLInformationTransfer : (DLInformationTransfer) ---- (SEQUENCE) ---- [UNK] ----PATH: DLInformationTransfer
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->c1
+            dlInformationTransfer-r8 : (DLInformationTransfer-r8-IEs) ---- (SEQUENCE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->c1->dlInformationTransfer-r8
+                dedicatedInfoType : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->c1->dlInformationTransfer-r8->dedicatedInfoType
+                    dedicatedInfoNAS : (DedicatedInfoNAS) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->c1->dlInformationTransfer-r8->dedicatedInfoType->dedicatedInfoNAS
+                    dedicatedInfoCDMA2000-1XRTT : (DedicatedInfoCDMA2000) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->c1->dlInformationTransfer-r8->dedicatedInfoType->dedicatedInfoCDMA2000-1XRTT
+                    dedicatedInfoCDMA2000-HRPD : (DedicatedInfoCDMA2000) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->c1->dlInformationTransfer-r8->dedicatedInfoType->dedicatedInfoCDMA2000-HRPD
+                nonCriticalExtension : (DLInformationTransfer-v8a0-IEs) ---- (SEQUENCE) ---- [O] ----PATH: DLInformationTransfer->criticalExtensions->c1->dlInformationTransfer-r8->nonCriticalExtension
+                    lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: DLInformationTransfer->criticalExtensions->c1->dlInformationTransfer-r8->nonCriticalExtension->lateNonCriticalExtension
+                    nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: DLInformationTransfer->criticalExtensions->c1->dlInformationTransfer-r8->nonCriticalExtension->nonCriticalExtension
+            dlInformationTransfer-r15 : (DLInformationTransfer-r15-IEs) ---- (SEQUENCE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->c1->dlInformationTransfer-r15
+                dedicatedInfoType-r15 : (CHOICE) ---- (CHOICE) ---- [O] ----PATH: DLInformationTransfer->criticalExtensions->c1->dlInformationTransfer-r15->dedicatedInfoType-r15
+                    dedicatedInfoNAS-r15 : (DedicatedInfoNAS) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->c1->dlInformationTransfer-r15->dedicatedInfoType-r15->dedicatedInfoNAS-r15
+                    dedicatedInfoCDMA2000-1XRTT-r15 : (DedicatedInfoCDMA2000) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->c1->dlInformationTransfer-r15->dedicatedInfoType-r15->dedicatedInfoCDMA2000-1XRTT-r15
+                    dedicatedInfoCDMA2000-HRPD-r15 : (DedicatedInfoCDMA2000) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->c1->dlInformationTransfer-r15->dedicatedInfoType-r15->dedicatedInfoCDMA2000-HRPD-r15
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->criticalExtensionsFuture

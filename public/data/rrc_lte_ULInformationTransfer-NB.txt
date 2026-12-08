@@ -1,0 +1,7 @@
+ULInformationTransfer-NB : (ULInformationTransfer-NB) ---- (SEQUENCE) ---- [UNK] ----PATH: ULInformationTransfer-NB
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: ULInformationTransfer-NB->criticalExtensions
+        ulInformationTransfer-r13 : (ULInformationTransfer-NB-r13-IEs) ---- (SEQUENCE) ---- [M] ----PATH: ULInformationTransfer-NB->criticalExtensions->ulInformationTransfer-r13
+            dedicatedInfoNAS-r13 : (DedicatedInfoNAS) ---- (PRIMITIVE) ---- [M] ----PATH: ULInformationTransfer-NB->criticalExtensions->ulInformationTransfer-r13->dedicatedInfoNAS-r13
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: ULInformationTransfer-NB->criticalExtensions->ulInformationTransfer-r13->lateNonCriticalExtension
+            nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: ULInformationTransfer-NB->criticalExtensions->ulInformationTransfer-r13->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: ULInformationTransfer-NB->criticalExtensions->criticalExtensionsFuture

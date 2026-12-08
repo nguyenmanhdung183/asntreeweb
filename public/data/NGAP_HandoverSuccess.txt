@@ -1,0 +1,5 @@
+HandoverSuccess : (HandoverSuccess) ---- (SEQUENCE) ---- [UNK] ----PATH: HandoverSuccess
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: HandoverSuccess->protocolIEs
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverSuccess->protocolIEs->AMF-UE-NGAP-ID
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverSuccess->protocolIEs->RAN-UE-NGAP-ID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: HandoverSuccess->protocolIEs->...

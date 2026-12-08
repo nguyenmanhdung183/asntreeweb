@@ -1,0 +1,42 @@
+PDUSessionResourceSetupResponse : (PDUSessionResourceSetupResponse) ---- (SEQUENCE) ---- [UNK] ----PATH: PDUSessionResourceSetupResponse
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->AMF-UE-NGAP-ID
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->RAN-UE-NGAP-ID
+        PDUSessionResourceSetupListSURes : (PDUSessionResourceSetupListSURes) ---- (SEQUENCE-OF) ---- [O] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->PDUSessionResourceSetupListSURes
+            [item] : (PDUSessionResourceSetupItemSURes) ---- (SEQUENCE) ---- [UNK] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->PDUSessionResourceSetupListSURes->[item]
+                pDUSessionID : (PDUSessionID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->PDUSessionResourceSetupListSURes->[item]->pDUSessionID
+                pDUSessionResourceSetupResponseTransfer : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->PDUSessionResourceSetupListSURes->[item]->pDUSessionResourceSetupResponseTransfer
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->PDUSessionResourceSetupListSURes->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->PDUSessionResourceSetupListSURes->[item]->iE-Extensions->...
+        PDUSessionResourceFailedToSetupListSURes : (PDUSessionResourceFailedToSetupListSURes) ---- (SEQUENCE-OF) ---- [O] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->PDUSessionResourceFailedToSetupListSURes
+            [item] : (PDUSessionResourceFailedToSetupItemSURes) ---- (SEQUENCE) ---- [UNK] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->PDUSessionResourceFailedToSetupListSURes->[item]
+                pDUSessionID : (PDUSessionID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->PDUSessionResourceFailedToSetupListSURes->[item]->pDUSessionID
+                pDUSessionResourceSetupUnsuccessfulTransfer : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->PDUSessionResourceFailedToSetupListSURes->[item]->pDUSessionResourceSetupUnsuccessfulTransfer
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->PDUSessionResourceFailedToSetupListSURes->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->PDUSessionResourceFailedToSetupListSURes->[item]->iE-Extensions->...
+        CriticalityDiagnostics : (CriticalityDiagnostics) ---- (SEQUENCE) ---- [O] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics
+            procedureCode : (ProcedureCode) ---- (PRIMITIVE) ---- [O] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->procedureCode
+            triggeringMessage : (TriggeringMessage) ---- (ENUMERATED) ---- [O] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->triggeringMessage
+                initiating-message : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->triggeringMessage->initiating-message
+                successful-outcome : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->triggeringMessage->successful-outcome
+                unsuccessfull-outcome : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->triggeringMessage->unsuccessfull-outcome
+            procedureCriticality : (Criticality) ---- (ENUMERATED) ---- [O] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->procedureCriticality
+                reject : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->procedureCriticality->reject
+                ignore : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->procedureCriticality->ignore
+                notify : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->procedureCriticality->notify
+            iEsCriticalityDiagnostics : (CriticalityDiagnostics-IE-List) ---- (SEQUENCE-OF) ---- [O] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics
+                [item] : (CriticalityDiagnostics-IE-Item) ---- (SEQUENCE) ---- [UNK] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]
+                    iECriticality : (Criticality) ---- (ENUMERATED) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iECriticality
+                        reject : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iECriticality->reject
+                        ignore : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iECriticality->ignore
+                        notify : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iECriticality->notify
+                    iE-ID : (ProtocolIE-ID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iE-ID
+                    typeOfError : (TypeOfError) ---- (ENUMERATED) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->typeOfError
+                        not-understood : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->typeOfError->not-understood
+                        missing : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->typeOfError->missing
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->typeOfError->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iE-Extensions->...
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->CriticalityDiagnostics->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceSetupResponse->protocolIEs->...

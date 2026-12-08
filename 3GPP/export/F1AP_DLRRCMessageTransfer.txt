@@ -1,0 +1,26 @@
+DLRRCMessageTransfer : (DLRRCMessageTransfer) ---- (SEQUENCE) ---- [UNK] ----PATH: DLRRCMessageTransfer
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: DLRRCMessageTransfer->protocolIEs
+        GNB-CU-UE-F1AP-ID : (GNB-CU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: DLRRCMessageTransfer->protocolIEs->GNB-CU-UE-F1AP-ID
+        GNB-DU-UE-F1AP-ID : (GNB-DU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: DLRRCMessageTransfer->protocolIEs->GNB-DU-UE-F1AP-ID
+        GNB-DU-UE-F1AP-ID : (GNB-DU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [O] ----PATH: DLRRCMessageTransfer->protocolIEs->GNB-DU-UE-F1AP-ID
+        SRBID : (SRBID) ---- (PRIMITIVE) ---- [M] ----PATH: DLRRCMessageTransfer->protocolIEs->SRBID
+        ExecuteDuplication : (ExecuteDuplication) ---- (ENUMERATED) ---- [O] ----PATH: DLRRCMessageTransfer->protocolIEs->ExecuteDuplication
+            true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: DLRRCMessageTransfer->protocolIEs->ExecuteDuplication->true
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DLRRCMessageTransfer->protocolIEs->ExecuteDuplication->...
+        RRCContainer : (RRCContainer) ---- (PRIMITIVE) ---- [M] ----PATH: DLRRCMessageTransfer->protocolIEs->RRCContainer
+        RAT-FrequencyPriorityInformation : (RAT-FrequencyPriorityInformation) ---- (CHOICE) ---- [O] ----PATH: DLRRCMessageTransfer->protocolIEs->RAT-FrequencyPriorityInformation
+            eNDC : (SubscriberProfileIDforRFP) ---- (PRIMITIVE) ---- [M] ----PATH: DLRRCMessageTransfer->protocolIEs->RAT-FrequencyPriorityInformation->eNDC
+            nGRAN : (RAT-FrequencySelectionPriority) ---- (PRIMITIVE) ---- [M] ----PATH: DLRRCMessageTransfer->protocolIEs->RAT-FrequencyPriorityInformation->nGRAN
+            choice-extension : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: DLRRCMessageTransfer->protocolIEs->RAT-FrequencyPriorityInformation->choice-extension
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DLRRCMessageTransfer->protocolIEs->RAT-FrequencyPriorityInformation->choice-extension->...
+        RRCDeliveryStatusRequest : (RRCDeliveryStatusRequest) ---- (ENUMERATED) ---- [O] ----PATH: DLRRCMessageTransfer->protocolIEs->RRCDeliveryStatusRequest
+            true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: DLRRCMessageTransfer->protocolIEs->RRCDeliveryStatusRequest->true
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DLRRCMessageTransfer->protocolIEs->RRCDeliveryStatusRequest->...
+        UEContextNotRetrievable : (UEContextNotRetrievable) ---- (ENUMERATED) ---- [O] ----PATH: DLRRCMessageTransfer->protocolIEs->UEContextNotRetrievable
+            true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: DLRRCMessageTransfer->protocolIEs->UEContextNotRetrievable->true
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DLRRCMessageTransfer->protocolIEs->UEContextNotRetrievable->...
+        OCTET STRING : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: DLRRCMessageTransfer->protocolIEs->OCTET STRING
+        PLMN-Identity : (PLMN-Identity) ---- (PRIMITIVE) ---- [O] ----PATH: DLRRCMessageTransfer->protocolIEs->PLMN-Identity
+        GNB-CU-UE-F1AP-ID : (GNB-CU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [O] ----PATH: DLRRCMessageTransfer->protocolIEs->GNB-CU-UE-F1AP-ID
+        AdditionalRRMPriorityIndex : (AdditionalRRMPriorityIndex) ---- (PRIMITIVE) ---- [O] ----PATH: DLRRCMessageTransfer->protocolIEs->AdditionalRRMPriorityIndex
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DLRRCMessageTransfer->protocolIEs->...

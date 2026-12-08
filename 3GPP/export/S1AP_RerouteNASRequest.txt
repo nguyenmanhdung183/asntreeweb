@@ -1,0 +1,18 @@
+RerouteNASRequest : (RerouteNASRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: RerouteNASRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: RerouteNASRequest->protocolIEs
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: RerouteNASRequest->protocolIEs->ENB-UE-S1AP-ID
+        MME-UE-S1AP-ID : (MME-UE-S1AP-ID) ---- (PRIMITIVE) ---- [O] ----PATH: RerouteNASRequest->protocolIEs->MME-UE-S1AP-ID
+        OCTET STRING : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RerouteNASRequest->protocolIEs->OCTET STRING
+        MME-Group-ID : (MME-Group-ID) ---- (PRIMITIVE) ---- [M] ----PATH: RerouteNASRequest->protocolIEs->MME-Group-ID
+        Additional-GUTI : (Additional-GUTI) ---- (SEQUENCE) ---- [O] ----PATH: RerouteNASRequest->protocolIEs->Additional-GUTI
+            gUMMEI : (GUMMEI) ---- (SEQUENCE) ---- [M] ----PATH: RerouteNASRequest->protocolIEs->Additional-GUTI->gUMMEI
+                pLMN-Identity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: RerouteNASRequest->protocolIEs->Additional-GUTI->gUMMEI->pLMN-Identity
+                mME-Group-ID : (MME-Group-ID) ---- (PRIMITIVE) ---- [M] ----PATH: RerouteNASRequest->protocolIEs->Additional-GUTI->gUMMEI->mME-Group-ID
+                mME-Code : (MME-Code) ---- (PRIMITIVE) ---- [M] ----PATH: RerouteNASRequest->protocolIEs->Additional-GUTI->gUMMEI->mME-Code
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: RerouteNASRequest->protocolIEs->Additional-GUTI->gUMMEI->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RerouteNASRequest->protocolIEs->Additional-GUTI->gUMMEI->iE-Extensions->...
+            m-TMSI : (M-TMSI) ---- (PRIMITIVE) ---- [M] ----PATH: RerouteNASRequest->protocolIEs->Additional-GUTI->m-TMSI
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: RerouteNASRequest->protocolIEs->Additional-GUTI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RerouteNASRequest->protocolIEs->Additional-GUTI->iE-Extensions->...
+        CRITICALITY : (CRITICALITY) ---- (PRIMITIVE) ---- [O] ----PATH: RerouteNASRequest->protocolIEs->CRITICALITY ignore   TYPE UE-Usage-Type
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RerouteNASRequest->protocolIEs->...

@@ -1,0 +1,61 @@
+PWSFailureIndication : (PWSFailureIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: PWSFailureIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: PWSFailureIndication->protocolIEs
+        PWSFailedCellIDList : (PWSFailedCellIDList) ---- (CHOICE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->PWSFailedCellIDList
+            eUTRA-CGI-PWSFailedList : (EUTRA-CGIList) ---- (SEQUENCE-OF) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->PWSFailedCellIDList->eUTRA-CGI-PWSFailedList
+                [item] : (EUTRA-CGI) ---- (SEQUENCE) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->PWSFailedCellIDList->eUTRA-CGI-PWSFailedList->[item]
+                    pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->PWSFailedCellIDList->eUTRA-CGI-PWSFailedList->[item]->pLMNIdentity
+                    eUTRACellIdentity : (EUTRACellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->PWSFailedCellIDList->eUTRA-CGI-PWSFailedList->[item]->eUTRACellIdentity
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSFailureIndication->protocolIEs->PWSFailedCellIDList->eUTRA-CGI-PWSFailedList->[item]->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->PWSFailedCellIDList->eUTRA-CGI-PWSFailedList->[item]->iE-Extensions->...
+            nR-CGI-PWSFailedList : (NR-CGIList) ---- (SEQUENCE-OF) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->PWSFailedCellIDList->nR-CGI-PWSFailedList
+                [item] : (NR-CGI) ---- (SEQUENCE) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->PWSFailedCellIDList->nR-CGI-PWSFailedList->[item]
+                    pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->PWSFailedCellIDList->nR-CGI-PWSFailedList->[item]->pLMNIdentity
+                    nRCellIdentity : (NRCellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->PWSFailedCellIDList->nR-CGI-PWSFailedList->[item]->nRCellIdentity
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSFailureIndication->protocolIEs->PWSFailedCellIDList->nR-CGI-PWSFailedList->[item]->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->PWSFailedCellIDList->nR-CGI-PWSFailedList->[item]->iE-Extensions->...
+            choice-Extensions : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->PWSFailedCellIDList->choice-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->PWSFailedCellIDList->choice-Extensions->...
+        GlobalRANNodeID : (GlobalRANNodeID) ---- (CHOICE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID
+            globalGNB-ID : (GlobalGNB-ID) ---- (SEQUENCE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->globalGNB-ID
+                pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->globalGNB-ID->pLMNIdentity
+                gNB-ID : (GNB-ID) ---- (CHOICE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->globalGNB-ID->gNB-ID
+                    gNB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->globalGNB-ID->gNB-ID->gNB-ID
+                    choice-Extensions : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->globalGNB-ID->gNB-ID->choice-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->globalGNB-ID->gNB-ID->choice-Extensions->...
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->globalGNB-ID->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->globalGNB-ID->iE-Extensions->...
+            globalN3IWF-ID : (GlobalN3IWF-ID) ---- (SEQUENCE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->globalN3IWF-ID
+                pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->globalN3IWF-ID->pLMNIdentity
+                n3IWF-ID : (N3IWF-ID) ---- (CHOICE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->globalN3IWF-ID->n3IWF-ID
+                    n3IWF-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->globalN3IWF-ID->n3IWF-ID->n3IWF-ID
+                    choice-Extensions : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->globalN3IWF-ID->n3IWF-ID->choice-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->globalN3IWF-ID->n3IWF-ID->choice-Extensions->...
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->globalN3IWF-ID->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->globalN3IWF-ID->iE-Extensions->...
+            choice-Extensions : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions
+                GlobalTNGF-ID : (GlobalTNGF-ID) ---- (SEQUENCE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTNGF-ID
+                    pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTNGF-ID->pLMNIdentity
+                    tNGF-ID : (TNGF-ID) ---- (CHOICE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTNGF-ID->tNGF-ID
+                        tNGF-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTNGF-ID->tNGF-ID->tNGF-ID
+                        choice-Extensions : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTNGF-ID->tNGF-ID->choice-Extensions
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTNGF-ID->tNGF-ID->choice-Extensions->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTNGF-ID->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTNGF-ID->iE-Extensions->...
+                GlobalTWIF-ID : (GlobalTWIF-ID) ---- (SEQUENCE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTWIF-ID
+                    pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTWIF-ID->pLMNIdentity
+                    tWIF-ID : (TWIF-ID) ---- (CHOICE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTWIF-ID->tWIF-ID
+                        tWIF-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTWIF-ID->tWIF-ID->tWIF-ID
+                        choice-Extensions : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTWIF-ID->tWIF-ID->choice-Extensions
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTWIF-ID->tWIF-ID->choice-Extensions->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTWIF-ID->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTWIF-ID->iE-Extensions->...
+                GlobalW-AGF-ID : (GlobalW-AGF-ID) ---- (SEQUENCE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalW-AGF-ID
+                    pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalW-AGF-ID->pLMNIdentity
+                    w-AGF-ID : (W-AGF-ID) ---- (CHOICE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalW-AGF-ID->w-AGF-ID
+                        w-AGF-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalW-AGF-ID->w-AGF-ID->w-AGF-ID
+                        choice-Extensions : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalW-AGF-ID->w-AGF-ID->choice-Extensions
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalW-AGF-ID->w-AGF-ID->choice-Extensions->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalW-AGF-ID->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalW-AGF-ID->iE-Extensions->...
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->...

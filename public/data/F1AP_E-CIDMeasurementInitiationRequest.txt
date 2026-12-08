@@ -1,0 +1,20 @@
+E-CIDMeasurementInitiationRequest : (E-CIDMeasurementInitiationRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: E-CIDMeasurementInitiationRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs
+        GNB-CU-UE-F1AP-ID : (GNB-CU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->GNB-CU-UE-F1AP-ID
+        GNB-DU-UE-F1AP-ID : (GNB-DU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->GNB-DU-UE-F1AP-ID
+        LMF-UE-MeasurementID : (LMF-UE-MeasurementID) ---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->LMF-UE-MeasurementID
+        RAN-UE-MeasurementID : (RAN-UE-MeasurementID) ---- (PRIMITIVE) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->RAN-UE-MeasurementID
+        E-CID-ReportCharacteristics : (E-CID-ReportCharacteristics) ---- (ENUMERATED) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->E-CID-ReportCharacteristics
+            onDemand : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->E-CID-ReportCharacteristics->onDemand
+            periodic : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->E-CID-ReportCharacteristics->periodic
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->E-CID-ReportCharacteristics->...
+        E-CID-MeasurementQuantities : (E-CID-MeasurementQuantities) ---- (SEQUENCE-OF) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->E-CID-MeasurementQuantities
+            [item] : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [UNK] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->E-CID-MeasurementQuantities->[item]
+                E-CID-MeasurementQuantities-Item : (E-CID-MeasurementQuantities-Item) ---- (SEQUENCE) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->E-CID-MeasurementQuantities->[item]->E-CID-MeasurementQuantities-Item
+                    e-CIDmeasurementQuantitiesValue : (E-CID-MeasurementQuantitiesValue) ---- (ENUMERATED) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->E-CID-MeasurementQuantities->[item]->E-CID-MeasurementQuantities-Item->e-CIDmeasurementQuantitiesValue
+                        cell-Portion : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->E-CID-MeasurementQuantities->[item]->E-CID-MeasurementQuantities-Item->e-CIDmeasurementQuantitiesValue->cell-Portion
+                        angleOfArrivalNR : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->E-CID-MeasurementQuantities->[item]->E-CID-MeasurementQuantities-Item->e-CIDmeasurementQuantitiesValue->angleOfArrivalNR
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->E-CID-MeasurementQuantities->[item]->E-CID-MeasurementQuantities-Item->e-CIDmeasurementQuantitiesValue->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->E-CID-MeasurementQuantities->[item]->E-CID-MeasurementQuantities-Item->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->E-CID-MeasurementQuantities->[item]->E-CID-MeasurementQuantities-Item->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: E-CIDMeasurementInitiationRequest->protocolIEs->...

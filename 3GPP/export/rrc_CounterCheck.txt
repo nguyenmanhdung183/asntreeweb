@@ -1,0 +1,12 @@
+CounterCheck : (CounterCheck) ---- (SEQUENCE) ---- [UNK] ----PATH: CounterCheck
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: CounterCheck->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: CounterCheck->criticalExtensions
+        counterCheck : (CounterCheck-IEs) ---- (SEQUENCE) ---- [M] ----PATH: CounterCheck->criticalExtensions->counterCheck
+            drb-CountMSB-InfoList : (DRB-CountMSB-InfoList) ---- (SEQUENCE-OF) ---- [M] ----PATH: CounterCheck->criticalExtensions->counterCheck->drb-CountMSB-InfoList
+                [item] : (DRB-CountMSB-Info) ---- (SEQUENCE) ---- [UNK] ----PATH: CounterCheck->criticalExtensions->counterCheck->drb-CountMSB-InfoList->[item]
+                    drb-Identity : (DRB-Identity) ---- (PRIMITIVE) ---- [M] ----PATH: CounterCheck->criticalExtensions->counterCheck->drb-CountMSB-InfoList->[item]->drb-Identity
+                    countMSB-Uplink : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: CounterCheck->criticalExtensions->counterCheck->drb-CountMSB-InfoList->[item]->countMSB-Uplink
+                    countMSB-Downlink : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: CounterCheck->criticalExtensions->counterCheck->drb-CountMSB-InfoList->[item]->countMSB-Downlink
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: CounterCheck->criticalExtensions->counterCheck->lateNonCriticalExtension
+            nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: CounterCheck->criticalExtensions->counterCheck->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: CounterCheck->criticalExtensions->criticalExtensionsFuture

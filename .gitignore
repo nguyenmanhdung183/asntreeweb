@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+3GPP/
+!3GPP/
+3GPP/*
+!3GPP/export/
+!3GPP/export/**

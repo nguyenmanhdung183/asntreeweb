@@ -1,0 +1,16 @@
+PWSFailureIndication : (PWSFailureIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: PWSFailureIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: PWSFailureIndication->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->TransactionID
+        PWS-Failed-NR-CGI-List : (PWS-Failed-NR-CGI-List) ---- (SEQUENCE-OF) ---- [O] ----PATH: PWSFailureIndication->protocolIEs->PWS-Failed-NR-CGI-List
+            [item] : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->PWS-Failed-NR-CGI-List->[item]
+                PWS-Failed-NR-CGI-Item : (PWS-Failed-NR-CGI-Item) ---- (SEQUENCE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->PWS-Failed-NR-CGI-List->[item]->PWS-Failed-NR-CGI-Item
+                    nRCGI : (NRCGI) ---- (SEQUENCE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->PWS-Failed-NR-CGI-List->[item]->PWS-Failed-NR-CGI-Item->nRCGI
+                        pLMN-Identity : (PLMN-Identity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->PWS-Failed-NR-CGI-List->[item]->PWS-Failed-NR-CGI-Item->nRCGI->pLMN-Identity
+                        nRCellIdentity : (NRCellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->PWS-Failed-NR-CGI-List->[item]->PWS-Failed-NR-CGI-Item->nRCGI->nRCellIdentity
+                        iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSFailureIndication->protocolIEs->PWS-Failed-NR-CGI-List->[item]->PWS-Failed-NR-CGI-Item->nRCGI->iE-Extensions
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->PWS-Failed-NR-CGI-List->[item]->PWS-Failed-NR-CGI-Item->nRCGI->iE-Extensions->...
+                    numberOfBroadcasts : (NumberOfBroadcasts) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->PWS-Failed-NR-CGI-List->[item]->PWS-Failed-NR-CGI-Item->numberOfBroadcasts
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSFailureIndication->protocolIEs->PWS-Failed-NR-CGI-List->[item]->PWS-Failed-NR-CGI-Item->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->PWS-Failed-NR-CGI-List->[item]->PWS-Failed-NR-CGI-Item->iE-Extensions->...
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->PWS-Failed-NR-CGI-List->[item]->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->...

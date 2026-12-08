@@ -1,0 +1,15 @@
+SystemInformationDeliveryCommand : (SystemInformationDeliveryCommand) ---- (SEQUENCE) ---- [UNK] ----PATH: SystemInformationDeliveryCommand
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: SystemInformationDeliveryCommand->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: SystemInformationDeliveryCommand->protocolIEs->TransactionID
+        NRCGI : (NRCGI) ---- (SEQUENCE) ---- [M] ----PATH: SystemInformationDeliveryCommand->protocolIEs->NRCGI
+            pLMN-Identity : (PLMN-Identity) ---- (PRIMITIVE) ---- [M] ----PATH: SystemInformationDeliveryCommand->protocolIEs->NRCGI->pLMN-Identity
+            nRCellIdentity : (NRCellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: SystemInformationDeliveryCommand->protocolIEs->NRCGI->nRCellIdentity
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: SystemInformationDeliveryCommand->protocolIEs->NRCGI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: SystemInformationDeliveryCommand->protocolIEs->NRCGI->iE-Extensions->...
+        SItype-List : (SItype-List) ---- (SEQUENCE-OF) ---- [M] ----PATH: SystemInformationDeliveryCommand->protocolIEs->SItype-List
+            [item] : (SItype-Item) ---- (SEQUENCE) ---- [UNK] ----PATH: SystemInformationDeliveryCommand->protocolIEs->SItype-List->[item]
+                sItype : (SItype) ---- (PRIMITIVE) ---- [M] ----PATH: SystemInformationDeliveryCommand->protocolIEs->SItype-List->[item]->sItype
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: SystemInformationDeliveryCommand->protocolIEs->SItype-List->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: SystemInformationDeliveryCommand->protocolIEs->SItype-List->[item]->iE-Extensions->...
+        GNB-DU-UE-F1AP-ID : (GNB-DU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: SystemInformationDeliveryCommand->protocolIEs->GNB-DU-UE-F1AP-ID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: SystemInformationDeliveryCommand->protocolIEs->...

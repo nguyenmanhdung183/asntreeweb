@@ -1,0 +1,16 @@
+AccessAndMobilityIndication : (AccessAndMobilityIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: AccessAndMobilityIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: AccessAndMobilityIndication->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: AccessAndMobilityIndication->protocolIEs->TransactionID
+        RACHReportInformationList : (RACHReportInformationList) ---- (SEQUENCE-OF) ---- [O] ----PATH: AccessAndMobilityIndication->protocolIEs->RACHReportInformationList
+            [item] : (RACHReportInformationItem) ---- (SEQUENCE) ---- [UNK] ----PATH: AccessAndMobilityIndication->protocolIEs->RACHReportInformationList->[item]
+                rACHReportContainer : (RACHReportContainer) ---- (PRIMITIVE) ---- [M] ----PATH: AccessAndMobilityIndication->protocolIEs->RACHReportInformationList->[item]->rACHReportContainer
+                uEAssitantIdentifier : (GNB-DU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [O] ----PATH: AccessAndMobilityIndication->protocolIEs->RACHReportInformationList->[item]->uEAssitantIdentifier
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: AccessAndMobilityIndication->protocolIEs->RACHReportInformationList->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: AccessAndMobilityIndication->protocolIEs->RACHReportInformationList->[item]->iE-Extensions->...
+        RLFReportInformationList : (RLFReportInformationList) ---- (SEQUENCE-OF) ---- [O] ----PATH: AccessAndMobilityIndication->protocolIEs->RLFReportInformationList
+            [item] : (RLFReportInformationItem) ---- (SEQUENCE) ---- [UNK] ----PATH: AccessAndMobilityIndication->protocolIEs->RLFReportInformationList->[item]
+                nRUERLFReportContainer : (NRUERLFReportContainer) ---- (PRIMITIVE) ---- [M] ----PATH: AccessAndMobilityIndication->protocolIEs->RLFReportInformationList->[item]->nRUERLFReportContainer
+                uEAssitantIdentifier : (GNB-DU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [O] ----PATH: AccessAndMobilityIndication->protocolIEs->RLFReportInformationList->[item]->uEAssitantIdentifier
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: AccessAndMobilityIndication->protocolIEs->RLFReportInformationList->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: AccessAndMobilityIndication->protocolIEs->RLFReportInformationList->[item]->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: AccessAndMobilityIndication->protocolIEs->...

@@ -1,0 +1,14 @@
+FailureInformation-r15 : (FailureInformation-r15) ---- (SEQUENCE) ---- [UNK] ----PATH: FailureInformation-r15
+    failedLogicalChannelInfo-r15 : (FailedLogicalChannelInfo-r15) ---- (SEQUENCE) ---- [O] ----PATH: FailureInformation-r15->failedLogicalChannelInfo-r15
+        failedLogicalChannelIdentity-r15 : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: FailureInformation-r15->failedLogicalChannelInfo-r15->failedLogicalChannelIdentity-r15
+            cellGroupIndication-r15 : (ENUMERATED) ---- (ENUMERATED) ---- [M] ----PATH: FailureInformation-r15->failedLogicalChannelInfo-r15->failedLogicalChannelIdentity-r15->cellGroupIndication-r15
+                mn : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: FailureInformation-r15->failedLogicalChannelInfo-r15->failedLogicalChannelIdentity-r15->cellGroupIndication-r15->mn
+                sn : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: FailureInformation-r15->failedLogicalChannelInfo-r15->failedLogicalChannelIdentity-r15->cellGroupIndication-r15->sn
+            logicalChannelIdentity-r15 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: FailureInformation-r15->failedLogicalChannelInfo-r15->failedLogicalChannelIdentity-r15->logicalChannelIdentity-r15
+            logicalChannelIdentityExt-r15 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: FailureInformation-r15->failedLogicalChannelInfo-r15->failedLogicalChannelIdentity-r15->logicalChannelIdentityExt-r15
+        failureType : (ENUMERATED) ---- (ENUMERATED) ---- [M] ----PATH: FailureInformation-r15->failedLogicalChannelInfo-r15->failureType
+            duplication : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: FailureInformation-r15->failedLogicalChannelInfo-r15->failureType->duplication
+            spare3 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: FailureInformation-r15->failedLogicalChannelInfo-r15->failureType->spare3
+            spare2 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: FailureInformation-r15->failedLogicalChannelInfo-r15->failureType->spare2
+            spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: FailureInformation-r15->failedLogicalChannelInfo-r15->failureType->spare1
+    nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: FailureInformation-r15->nonCriticalExtension

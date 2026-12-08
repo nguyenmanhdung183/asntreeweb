@@ -1,0 +1,28 @@
+SystemInformationBlockType1-NB : (SystemInformationBlockType1-NB) ---- (SEQUENCE) ---- [UNK] ----PATH: SystemInformationBlockType1-NB
+    hyperSFN-MSB-r13 : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: SystemInformationBlockType1-NB->hyperSFN-MSB-r13
+    cellAccessRelatedInfo-r13 : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13
+        plmn-IdentityList-r13 : (PLMN-IdentityList-NB-r13) ---- (SEQUENCE-OF) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->plmn-IdentityList-r13
+            [item] : (PLMN-IdentityInfo-NB-r13) ---- (SEQUENCE) ---- [UNK] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->plmn-IdentityList-r13->[item]
+                plmn-Identity-r13 : (PLMN-Identity) ---- (SEQUENCE) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->plmn-IdentityList-r13->[item]->plmn-Identity-r13
+                    mcc : (MCC) ---- (SEQUENCE-OF) ---- [O] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->plmn-IdentityList-r13->[item]->plmn-Identity-r13->mcc
+                        [item] : (MCC-MNC-Digit) ---- (PRIMITIVE) ---- [UNK] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->plmn-IdentityList-r13->[item]->plmn-Identity-r13->mcc->[item]
+                cellReservedForOperatorUse-r13 : (ENUMERATED) ---- (ENUMERATED) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->plmn-IdentityList-r13->[item]->cellReservedForOperatorUse-r13
+                    reserved : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->plmn-IdentityList-r13->[item]->cellReservedForOperatorUse-r13->reserved
+                    notReserved : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->plmn-IdentityList-r13->[item]->cellReservedForOperatorUse-r13->notReserved
+                attachWithoutPDN-Connectivity-r13 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->plmn-IdentityList-r13->[item]->attachWithoutPDN-Connectivity-r13
+                    true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->plmn-IdentityList-r13->[item]->attachWithoutPDN-Connectivity-r13->true
+        trackingAreaCode-r13 : (TrackingAreaCode) ---- (PRIMITIVE) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->trackingAreaCode-r13
+        cellIdentity-r13 : (CellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->cellIdentity-r13
+        cellBarred-r13 : (ENUMERATED) ---- (ENUMERATED) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->cellBarred-r13
+            barred : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->cellBarred-r13->barred
+            notBarred : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->cellBarred-r13->notBarred
+        intraFreqReselection-r13 : (ENUMERATED) ---- (ENUMERATED) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->intraFreqReselection-r13
+            allowed : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->intraFreqReselection-r13->allowed
+            notAllowed : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellAccessRelatedInfo-r13->intraFreqReselection-r13->notAllowed
+    cellSelectionInfo-r13 : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellSelectionInfo-r13
+        q-RxLevMin-r13 : (Q-RxLevMin) ---- (PRIMITIVE) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellSelectionInfo-r13->q-RxLevMin-r13
+        q-QualMin-r13 : (Q-QualMin-r9) ---- (PRIMITIVE) ---- [M] ----PATH: SystemInformationBlockType1-NB->cellSelectionInfo-r13->q-QualMin-r13
+    p-Max-r13 : (P-Max) ---- (PRIMITIVE) ---- [O] ----PATH: SystemInformationBlockType1-NB->p-Max-r13
+    freqBandInfo-r13 : (NS-PmaxList-NB-r13) ---- (SEQUENCE-OF) ---- [O] ----PATH: SystemInformationBlockType1-NB->freqBandInfo-r13
+        [item] : (NS-PmaxValue-NB-r13) ---- (SEQUENCE) ---- [UNK] ----PATH: SystemInformationBlockType1-NB->freqBandInfo-r13->[item]
+            additionalPmax-r13 : (P-Max) ---- (PRIMITIVE) ---- [O] ----PATH: SystemInformationBlockType1-NB->freqBandInfo-r13->[item]->additionalPmax-r13

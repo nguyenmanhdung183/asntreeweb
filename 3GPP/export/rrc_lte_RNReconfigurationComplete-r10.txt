@@ -1,0 +1,11 @@
+RNReconfigurationComplete-r10 : (RNReconfigurationComplete-r10) ---- (SEQUENCE) ---- [UNK] ----PATH: RNReconfigurationComplete-r10
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: RNReconfigurationComplete-r10->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RNReconfigurationComplete-r10->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RNReconfigurationComplete-r10->criticalExtensions->c1
+            rnReconfigurationComplete-r10 : (RNReconfigurationComplete-r10-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RNReconfigurationComplete-r10->criticalExtensions->c1->rnReconfigurationComplete-r10
+                lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: RNReconfigurationComplete-r10->criticalExtensions->c1->rnReconfigurationComplete-r10->lateNonCriticalExtension
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: RNReconfigurationComplete-r10->criticalExtensions->c1->rnReconfigurationComplete-r10->nonCriticalExtension
+            spare3 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: RNReconfigurationComplete-r10->criticalExtensions->c1->spare3
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: RNReconfigurationComplete-r10->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: RNReconfigurationComplete-r10->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RNReconfigurationComplete-r10->criticalExtensions->criticalExtensionsFuture

@@ -1,0 +1,1 @@
+SidelinkUEInformation-r12 : (SidelinkUEInformation-r12) ---- (SEQUENCE) ---- [UNK] ----PATH: SidelinkUEInformation-r12

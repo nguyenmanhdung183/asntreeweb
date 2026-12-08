@@ -1,0 +1,10 @@
+DLInformationTransfer-NB : (DLInformationTransfer-NB) ---- (SEQUENCE) ---- [UNK] ----PATH: DLInformationTransfer-NB
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer-NB->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: DLInformationTransfer-NB->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: DLInformationTransfer-NB->criticalExtensions->c1
+            dlInformationTransfer-r13 : (DLInformationTransfer-NB-r13-IEs) ---- (SEQUENCE) ---- [M] ----PATH: DLInformationTransfer-NB->criticalExtensions->c1->dlInformationTransfer-r13
+                dedicatedInfoNAS-r13 : (DedicatedInfoNAS) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer-NB->criticalExtensions->c1->dlInformationTransfer-r13->dedicatedInfoNAS-r13
+                lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: DLInformationTransfer-NB->criticalExtensions->c1->dlInformationTransfer-r13->lateNonCriticalExtension
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: DLInformationTransfer-NB->criticalExtensions->c1->dlInformationTransfer-r13->nonCriticalExtension
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer-NB->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: DLInformationTransfer-NB->criticalExtensions->criticalExtensionsFuture

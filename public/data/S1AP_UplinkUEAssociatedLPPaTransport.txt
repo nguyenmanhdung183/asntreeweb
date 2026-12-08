@@ -1,0 +1,7 @@
+UplinkUEAssociatedLPPaTransport : (UplinkUEAssociatedLPPaTransport) ---- (SEQUENCE) ---- [UNK] ----PATH: UplinkUEAssociatedLPPaTransport
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: UplinkUEAssociatedLPPaTransport->protocolIEs
+        MME-UE-S1AP-ID : (MME-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkUEAssociatedLPPaTransport->protocolIEs->MME-UE-S1AP-ID
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkUEAssociatedLPPaTransport->protocolIEs->ENB-UE-S1AP-ID
+        Routing-ID : (Routing-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkUEAssociatedLPPaTransport->protocolIEs->Routing-ID
+        LPPa-PDU : (LPPa-PDU) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkUEAssociatedLPPaTransport->protocolIEs->LPPa-PDU
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UplinkUEAssociatedLPPaTransport->protocolIEs->...

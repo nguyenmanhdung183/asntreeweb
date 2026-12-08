@@ -1,0 +1,48 @@
+Paging : (Paging) ---- (SEQUENCE) ---- [UNK] ----PATH: Paging
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: Paging->protocolIEs
+        UEIdentityIndexValue : (UEIdentityIndexValue) ---- (CHOICE) ---- [M] ----PATH: Paging->protocolIEs->UEIdentityIndexValue
+            indexLength10 : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: Paging->protocolIEs->UEIdentityIndexValue->indexLength10
+            choice-extension : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: Paging->protocolIEs->UEIdentityIndexValue->choice-extension
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: Paging->protocolIEs->UEIdentityIndexValue->choice-extension->...
+        PagingIdentity : (PagingIdentity) ---- (CHOICE) ---- [M] ----PATH: Paging->protocolIEs->PagingIdentity
+            rANUEPagingIdentity : (RANUEPagingIdentity) ---- (SEQUENCE) ---- [M] ----PATH: Paging->protocolIEs->PagingIdentity->rANUEPagingIdentity
+                iRNTI : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: Paging->protocolIEs->PagingIdentity->rANUEPagingIdentity->iRNTI
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: Paging->protocolIEs->PagingIdentity->rANUEPagingIdentity->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: Paging->protocolIEs->PagingIdentity->rANUEPagingIdentity->iE-Extensions->...
+            cNUEPagingIdentity : (CNUEPagingIdentity) ---- (CHOICE) ---- [M] ----PATH: Paging->protocolIEs->PagingIdentity->cNUEPagingIdentity
+                fiveG-S-TMSI : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: Paging->protocolIEs->PagingIdentity->cNUEPagingIdentity->fiveG-S-TMSI
+                choice-extension : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: Paging->protocolIEs->PagingIdentity->cNUEPagingIdentity->choice-extension
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: Paging->protocolIEs->PagingIdentity->cNUEPagingIdentity->choice-extension->...
+            choice-extension : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: Paging->protocolIEs->PagingIdentity->choice-extension
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: Paging->protocolIEs->PagingIdentity->choice-extension->...
+        PagingDRX : (PagingDRX) ---- (ENUMERATED) ---- [O] ----PATH: Paging->protocolIEs->PagingDRX
+            v32 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->protocolIEs->PagingDRX->v32
+            v64 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->protocolIEs->PagingDRX->v64
+            v128 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->protocolIEs->PagingDRX->v128
+            v256 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->protocolIEs->PagingDRX->v256
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: Paging->protocolIEs->PagingDRX->...
+        PagingPriority : (PagingPriority) ---- (ENUMERATED) ---- [O] ----PATH: Paging->protocolIEs->PagingPriority
+            priolevel1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->protocolIEs->PagingPriority->priolevel1
+            priolevel2 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->protocolIEs->PagingPriority->priolevel2
+            priolevel3 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->protocolIEs->PagingPriority->priolevel3
+            priolevel4 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->protocolIEs->PagingPriority->priolevel4
+            priolevel5 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->protocolIEs->PagingPriority->priolevel5
+            priolevel6 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->protocolIEs->PagingPriority->priolevel6
+            priolevel7 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->protocolIEs->PagingPriority->priolevel7
+            priolevel8 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->protocolIEs->PagingPriority->priolevel8
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: Paging->protocolIEs->PagingPriority->...
+        PagingCell-list : (PagingCell-list) ---- (SEQUENCE-OF) ---- [M] ----PATH: Paging->protocolIEs->PagingCell-list
+            [item] : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [UNK] ----PATH: Paging->protocolIEs->PagingCell-list->[item]
+                PagingCell-Item : (PagingCell-Item) ---- (SEQUENCE) ---- [M] ----PATH: Paging->protocolIEs->PagingCell-list->[item]->PagingCell-Item
+                    nRCGI : (NRCGI) ---- (SEQUENCE) ---- [M] ----PATH: Paging->protocolIEs->PagingCell-list->[item]->PagingCell-Item->nRCGI
+                        pLMN-Identity : (PLMN-Identity) ---- (PRIMITIVE) ---- [M] ----PATH: Paging->protocolIEs->PagingCell-list->[item]->PagingCell-Item->nRCGI->pLMN-Identity
+                        nRCellIdentity : (NRCellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: Paging->protocolIEs->PagingCell-list->[item]->PagingCell-Item->nRCGI->nRCellIdentity
+                        iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: Paging->protocolIEs->PagingCell-list->[item]->PagingCell-Item->nRCGI->iE-Extensions
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: Paging->protocolIEs->PagingCell-list->[item]->PagingCell-Item->nRCGI->iE-Extensions->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: Paging->protocolIEs->PagingCell-list->[item]->PagingCell-Item->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: Paging->protocolIEs->PagingCell-list->[item]->PagingCell-Item->iE-Extensions->...
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: Paging->protocolIEs->PagingCell-list->[item]->...
+        PagingOrigin : (PagingOrigin) ---- (ENUMERATED) ---- [O] ----PATH: Paging->protocolIEs->PagingOrigin
+            non-3gpp : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->protocolIEs->PagingOrigin->non-3gpp
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: Paging->protocolIEs->PagingOrigin->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: Paging->protocolIEs->...

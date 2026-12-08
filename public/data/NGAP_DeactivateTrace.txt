@@ -1,0 +1,6 @@
+DeactivateTrace : (DeactivateTrace) ---- (SEQUENCE) ---- [UNK] ----PATH: DeactivateTrace
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: DeactivateTrace->protocolIEs
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: DeactivateTrace->protocolIEs->AMF-UE-NGAP-ID
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: DeactivateTrace->protocolIEs->RAN-UE-NGAP-ID
+        NGRANTraceID : (NGRANTraceID) ---- (PRIMITIVE) ---- [M] ----PATH: DeactivateTrace->protocolIEs->NGRANTraceID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DeactivateTrace->protocolIEs->...

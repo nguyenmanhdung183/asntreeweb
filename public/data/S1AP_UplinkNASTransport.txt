@@ -1,0 +1,19 @@
+UplinkNASTransport : (UplinkNASTransport) ---- (SEQUENCE) ---- [UNK] ----PATH: UplinkNASTransport
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: UplinkNASTransport->protocolIEs
+        MME-UE-S1AP-ID : (MME-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkNASTransport->protocolIEs->MME-UE-S1AP-ID
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkNASTransport->protocolIEs->ENB-UE-S1AP-ID
+        NAS-PDU : (NAS-PDU) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkNASTransport->protocolIEs->NAS-PDU
+        EUTRAN-CGI : (EUTRAN-CGI) ---- (SEQUENCE) ---- [M] ----PATH: UplinkNASTransport->protocolIEs->EUTRAN-CGI
+            pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkNASTransport->protocolIEs->EUTRAN-CGI->pLMNidentity
+            cell-ID : (CellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkNASTransport->protocolIEs->EUTRAN-CGI->cell-ID
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: UplinkNASTransport->protocolIEs->EUTRAN-CGI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UplinkNASTransport->protocolIEs->EUTRAN-CGI->iE-Extensions->...
+        TAI : (TAI) ---- (SEQUENCE) ---- [M] ----PATH: UplinkNASTransport->protocolIEs->TAI
+            pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkNASTransport->protocolIEs->TAI->pLMNidentity
+            tAC : (TAC) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkNASTransport->protocolIEs->TAI->tAC
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: UplinkNASTransport->protocolIEs->TAI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UplinkNASTransport->protocolIEs->TAI->iE-Extensions->...
+        TransportLayerAddress : (TransportLayerAddress) ---- (PRIMITIVE) ---- [O] ----PATH: UplinkNASTransport->protocolIEs->TransportLayerAddress
+        TransportLayerAddress : (TransportLayerAddress) ---- (PRIMITIVE) ---- [O] ----PATH: UplinkNASTransport->protocolIEs->TransportLayerAddress
+        LHN-ID : (LHN-ID) ---- (PRIMITIVE) ---- [O] ----PATH: UplinkNASTransport->protocolIEs->LHN-ID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UplinkNASTransport->protocolIEs->...

@@ -1,0 +1,15 @@
+MeasReportAppLayer-r15 : (MeasReportAppLayer-r15) ---- (SEQUENCE) ---- [UNK] ----PATH: MeasReportAppLayer-r15
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: MeasReportAppLayer-r15->criticalExtensions
+        measReportAppLayer-r15 : (MeasReportAppLayer-r15-IEs) ---- (SEQUENCE) ---- [M] ----PATH: MeasReportAppLayer-r15->criticalExtensions->measReportAppLayer-r15
+            measReportAppLayerContainer-r15 : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: MeasReportAppLayer-r15->criticalExtensions->measReportAppLayer-r15->measReportAppLayerContainer-r15
+            serviceType : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: MeasReportAppLayer-r15->criticalExtensions->measReportAppLayer-r15->serviceType
+                qoe : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MeasReportAppLayer-r15->criticalExtensions->measReportAppLayer-r15->serviceType->qoe
+                qoemtsi : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MeasReportAppLayer-r15->criticalExtensions->measReportAppLayer-r15->serviceType->qoemtsi
+                spare6 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MeasReportAppLayer-r15->criticalExtensions->measReportAppLayer-r15->serviceType->spare6
+                spare5 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MeasReportAppLayer-r15->criticalExtensions->measReportAppLayer-r15->serviceType->spare5
+                spare4 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MeasReportAppLayer-r15->criticalExtensions->measReportAppLayer-r15->serviceType->spare4
+                spare3 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MeasReportAppLayer-r15->criticalExtensions->measReportAppLayer-r15->serviceType->spare3
+                spare2 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MeasReportAppLayer-r15->criticalExtensions->measReportAppLayer-r15->serviceType->spare2
+                spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MeasReportAppLayer-r15->criticalExtensions->measReportAppLayer-r15->serviceType->spare1
+            nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: MeasReportAppLayer-r15->criticalExtensions->measReportAppLayer-r15->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: MeasReportAppLayer-r15->criticalExtensions->criticalExtensionsFuture

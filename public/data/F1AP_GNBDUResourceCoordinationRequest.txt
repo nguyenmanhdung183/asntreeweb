@@ -1,0 +1,12 @@
+GNBDUResourceCoordinationRequest : (GNBDUResourceCoordinationRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: GNBDUResourceCoordinationRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: GNBDUResourceCoordinationRequest->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: GNBDUResourceCoordinationRequest->protocolIEs->TransactionID
+        RequestType : (RequestType) ---- (ENUMERATED) ---- [M] ----PATH: GNBDUResourceCoordinationRequest->protocolIEs->RequestType
+            offer : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: GNBDUResourceCoordinationRequest->protocolIEs->RequestType->offer
+            execution : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: GNBDUResourceCoordinationRequest->protocolIEs->RequestType->execution
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: GNBDUResourceCoordinationRequest->protocolIEs->RequestType->...
+        EUTRA-NR-CellResourceCoordinationReq-Container : (EUTRA-NR-CellResourceCoordinationReq-Container) ---- (PRIMITIVE) ---- [M] ----PATH: GNBDUResourceCoordinationRequest->protocolIEs->EUTRA-NR-CellResourceCoordinationReq-Container
+        IgnoreResourceCoordinationContainer : (IgnoreResourceCoordinationContainer) ---- (ENUMERATED) ---- [O] ----PATH: GNBDUResourceCoordinationRequest->protocolIEs->IgnoreResourceCoordinationContainer
+            yes : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: GNBDUResourceCoordinationRequest->protocolIEs->IgnoreResourceCoordinationContainer->yes
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: GNBDUResourceCoordinationRequest->protocolIEs->IgnoreResourceCoordinationContainer->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: GNBDUResourceCoordinationRequest->protocolIEs->...

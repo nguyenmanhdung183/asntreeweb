@@ -1,0 +1,18 @@
+PWSFailureIndication : (PWSFailureIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: PWSFailureIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: PWSFailureIndication->protocolIEs
+        PWSfailedECGIList : (PWSfailedECGIList) ---- (SEQUENCE-OF) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->PWSfailedECGIList
+            [item] : (EUTRAN-CGI) ---- (SEQUENCE) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->PWSfailedECGIList->[item]
+                pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->PWSfailedECGIList->[item]->pLMNidentity
+                cell-ID : (CellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->PWSfailedECGIList->[item]->cell-ID
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSFailureIndication->protocolIEs->PWSfailedECGIList->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->PWSfailedECGIList->[item]->iE-Extensions->...
+        Global-ENB-ID : (Global-ENB-ID) ---- (SEQUENCE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->Global-ENB-ID
+            pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->Global-ENB-ID->pLMNidentity
+            eNB-ID : (ENB-ID) ---- (CHOICE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->Global-ENB-ID->eNB-ID
+                macroENB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->Global-ENB-ID->eNB-ID->macroENB-ID
+                homeENB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->Global-ENB-ID->eNB-ID->homeENB-ID
+                short-macroENB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->Global-ENB-ID->eNB-ID->short-macroENB-ID
+                long-macroENB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSFailureIndication->protocolIEs->Global-ENB-ID->eNB-ID->long-macroENB-ID
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSFailureIndication->protocolIEs->Global-ENB-ID->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->Global-ENB-ID->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSFailureIndication->protocolIEs->...

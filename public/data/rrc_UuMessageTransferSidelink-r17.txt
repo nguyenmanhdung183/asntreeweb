@@ -1,0 +1,6 @@
+UuMessageTransferSidelink-r17 : (UuMessageTransferSidelink-r17) ---- (SEQUENCE) ---- [UNK] ----PATH: UuMessageTransferSidelink-r17
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UuMessageTransferSidelink-r17->criticalExtensions
+        uuMessageTransferSidelink-r17 : (UuMessageTransferSidelink-r17-IEs) ---- (SEQUENCE) ---- [M] ----PATH: UuMessageTransferSidelink-r17->criticalExtensions->uuMessageTransferSidelink-r17
+            sl-PagingDelivery-r17 : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: UuMessageTransferSidelink-r17->criticalExtensions->uuMessageTransferSidelink-r17->sl-PagingDelivery-r17
+            nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: UuMessageTransferSidelink-r17->criticalExtensions->uuMessageTransferSidelink-r17->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: UuMessageTransferSidelink-r17->criticalExtensions->criticalExtensionsFuture

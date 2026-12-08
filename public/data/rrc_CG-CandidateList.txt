@@ -1,0 +1,19 @@
+CG-CandidateList : (CG-CandidateList) ---- (SEQUENCE) ---- [UNK] ----PATH: CG-CandidateList
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: CG-CandidateList->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: CG-CandidateList->criticalExtensions->c1
+            cg-CandidateList : (CG-CandidateList-IEs) ---- (SEQUENCE) ---- [M] ----PATH: CG-CandidateList->criticalExtensions->c1->cg-CandidateList
+                cg-CandidateToAddModList-r17 : (SEQUENCE) ---- (SEQUENCE-OF) ---- [O] ----PATH: CG-CandidateList->criticalExtensions->c1->cg-CandidateList->cg-CandidateToAddModList-r17
+                    [item] : (CG-CandidateInfo-r17) ---- (SEQUENCE) ---- [UNK] ----PATH: CG-CandidateList->criticalExtensions->c1->cg-CandidateList->cg-CandidateToAddModList-r17->[item]
+                        cg-CandidateInfoId-r17 : (CG-CandidateInfoId-r17) ---- (SEQUENCE) ---- [M] ----PATH: CG-CandidateList->criticalExtensions->c1->cg-CandidateList->cg-CandidateToAddModList-r17->[item]->cg-CandidateInfoId-r17
+                            ssbFrequency-r17 : (ARFCN-ValueNR) ---- (PRIMITIVE) ---- [M] ----PATH: CG-CandidateList->criticalExtensions->c1->cg-CandidateList->cg-CandidateToAddModList-r17->[item]->cg-CandidateInfoId-r17->ssbFrequency-r17
+                            physCellId-r17 : (PhysCellId) ---- (PRIMITIVE) ---- [M] ----PATH: CG-CandidateList->criticalExtensions->c1->cg-CandidateList->cg-CandidateToAddModList-r17->[item]->cg-CandidateInfoId-r17->physCellId-r17
+                        candidateCG-Config-r17 : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: CG-CandidateList->criticalExtensions->c1->cg-CandidateList->cg-CandidateToAddModList-r17->[item]->candidateCG-Config-r17
+                cg-CandidateToReleaseList-r17 : (SEQUENCE) ---- (SEQUENCE-OF) ---- [O] ----PATH: CG-CandidateList->criticalExtensions->c1->cg-CandidateList->cg-CandidateToReleaseList-r17
+                    [item] : (CG-CandidateInfoId-r17) ---- (SEQUENCE) ---- [UNK] ----PATH: CG-CandidateList->criticalExtensions->c1->cg-CandidateList->cg-CandidateToReleaseList-r17->[item]
+                        ssbFrequency-r17 : (ARFCN-ValueNR) ---- (PRIMITIVE) ---- [M] ----PATH: CG-CandidateList->criticalExtensions->c1->cg-CandidateList->cg-CandidateToReleaseList-r17->[item]->ssbFrequency-r17
+                        physCellId-r17 : (PhysCellId) ---- (PRIMITIVE) ---- [M] ----PATH: CG-CandidateList->criticalExtensions->c1->cg-CandidateList->cg-CandidateToReleaseList-r17->[item]->physCellId-r17
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: CG-CandidateList->criticalExtensions->c1->cg-CandidateList->nonCriticalExtension
+            spare3 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: CG-CandidateList->criticalExtensions->c1->spare3
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: CG-CandidateList->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: CG-CandidateList->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: CG-CandidateList->criticalExtensions->criticalExtensionsFuture

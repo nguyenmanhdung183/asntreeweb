@@ -1,0 +1,7 @@
+DownlinkUEAssociatedNRPPaTransport : (DownlinkUEAssociatedNRPPaTransport) ---- (SEQUENCE) ---- [UNK] ----PATH: DownlinkUEAssociatedNRPPaTransport
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: DownlinkUEAssociatedNRPPaTransport->protocolIEs
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: DownlinkUEAssociatedNRPPaTransport->protocolIEs->AMF-UE-NGAP-ID
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: DownlinkUEAssociatedNRPPaTransport->protocolIEs->RAN-UE-NGAP-ID
+        RoutingID : (RoutingID) ---- (PRIMITIVE) ---- [M] ----PATH: DownlinkUEAssociatedNRPPaTransport->protocolIEs->RoutingID
+        NRPPa-PDU : (NRPPa-PDU) ---- (PRIMITIVE) ---- [M] ----PATH: DownlinkUEAssociatedNRPPaTransport->protocolIEs->NRPPa-PDU
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DownlinkUEAssociatedNRPPaTransport->protocolIEs->...

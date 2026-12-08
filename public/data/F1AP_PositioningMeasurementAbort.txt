@@ -1,0 +1,6 @@
+PositioningMeasurementAbort : (PositioningMeasurementAbort) ---- (SEQUENCE) ---- [UNK] ----PATH: PositioningMeasurementAbort
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: PositioningMeasurementAbort->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: PositioningMeasurementAbort->protocolIEs->TransactionID
+        LMF-MeasurementID : (LMF-MeasurementID) ---- (PRIMITIVE) ---- [M] ----PATH: PositioningMeasurementAbort->protocolIEs->LMF-MeasurementID
+        RAN-MeasurementID : (RAN-MeasurementID) ---- (PRIMITIVE) ---- [M] ----PATH: PositioningMeasurementAbort->protocolIEs->RAN-MeasurementID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PositioningMeasurementAbort->protocolIEs->...

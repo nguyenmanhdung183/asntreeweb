@@ -1,0 +1,36 @@
+UECapabilityInformation : (UECapabilityInformation) ---- (SEQUENCE) ---- [UNK] ----PATH: UECapabilityInformation
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityInformation->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1
+            ueCapabilityInformation-r8 : (UECapabilityInformation-r8-IEs) ---- (SEQUENCE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8
+                ue-CapabilityRAT-ContainerList : (UE-CapabilityRAT-ContainerList) ---- (SEQUENCE-OF) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->ue-CapabilityRAT-ContainerList
+                    [item] : (UE-CapabilityRAT-Container) ---- (SEQUENCE) ---- [UNK] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->ue-CapabilityRAT-ContainerList->[item]
+                        rat-Type : (RAT-Type) ---- (ENUMERATED) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->ue-CapabilityRAT-ContainerList->[item]->rat-Type
+                            eutra : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->ue-CapabilityRAT-ContainerList->[item]->rat-Type->eutra
+                            utra : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->ue-CapabilityRAT-ContainerList->[item]->rat-Type->utra
+                            geran-cs : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->ue-CapabilityRAT-ContainerList->[item]->rat-Type->geran-cs
+                            geran-ps : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->ue-CapabilityRAT-ContainerList->[item]->rat-Type->geran-ps
+                            cdma2000-1XRTT : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->ue-CapabilityRAT-ContainerList->[item]->rat-Type->cdma2000-1XRTT
+                            nr : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->ue-CapabilityRAT-ContainerList->[item]->rat-Type->nr
+                            eutra-nr : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->ue-CapabilityRAT-ContainerList->[item]->rat-Type->eutra-nr
+                            spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->ue-CapabilityRAT-ContainerList->[item]->rat-Type->spare1
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->ue-CapabilityRAT-ContainerList->[item]->rat-Type->...
+                        ueCapabilityRAT-Container : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->ue-CapabilityRAT-ContainerList->[item]->ueCapabilityRAT-Container
+                nonCriticalExtension : (UECapabilityInformation-v8a0-IEs) ---- (SEQUENCE) ---- [O] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->nonCriticalExtension
+                    lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->nonCriticalExtension->lateNonCriticalExtension
+                    nonCriticalExtension : (UECapabilityInformation-v1250-IEs) ---- (SEQUENCE) ---- [O] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->nonCriticalExtension->nonCriticalExtension
+                        ue-RadioPagingInfo-r12 : (UE-RadioPagingInfo-r12) ---- (SEQUENCE) ---- [O] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->nonCriticalExtension->nonCriticalExtension->ue-RadioPagingInfo-r12
+                            ue-Category-v1250 : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->nonCriticalExtension->nonCriticalExtension->ue-RadioPagingInfo-r12->ue-Category-v1250
+                            ue-CategoryDL-v1310 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->nonCriticalExtension->nonCriticalExtension->ue-RadioPagingInfo-r12->ue-CategoryDL-v1310
+                                m1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->nonCriticalExtension->nonCriticalExtension->ue-RadioPagingInfo-r12->ue-CategoryDL-v1310->m1
+                            wakeUpSignal-r15 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->nonCriticalExtension->nonCriticalExtension->ue-RadioPagingInfo-r12->wakeUpSignal-r15
+                                true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->nonCriticalExtension->nonCriticalExtension->ue-RadioPagingInfo-r12->wakeUpSignal-r15->true
+                        nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: UECapabilityInformation->criticalExtensions->c1->ueCapabilityInformation-r8->nonCriticalExtension->nonCriticalExtension->nonCriticalExtension
+            spare7 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->spare7
+            spare6 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->spare6
+            spare5 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->spare5
+            spare4 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->spare4
+            spare3 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->spare3
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->criticalExtensionsFuture

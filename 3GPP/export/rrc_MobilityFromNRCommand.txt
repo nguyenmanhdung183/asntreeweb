@@ -1,0 +1,16 @@
+MobilityFromNRCommand : (MobilityFromNRCommand) ---- (SEQUENCE) ---- [UNK] ----PATH: MobilityFromNRCommand
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: MobilityFromNRCommand->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: MobilityFromNRCommand->criticalExtensions
+        mobilityFromNRCommand : (MobilityFromNRCommand-IEs) ---- (SEQUENCE) ---- [M] ----PATH: MobilityFromNRCommand->criticalExtensions->mobilityFromNRCommand
+            targetRAT-Type : (ENUMERATED) ---- (ENUMERATED) ---- [M] ----PATH: MobilityFromNRCommand->criticalExtensions->mobilityFromNRCommand->targetRAT-Type
+                eutra : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MobilityFromNRCommand->criticalExtensions->mobilityFromNRCommand->targetRAT-Type->eutra
+                utra-fdd-v1610 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MobilityFromNRCommand->criticalExtensions->mobilityFromNRCommand->targetRAT-Type->utra-fdd-v1610
+                spare2 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MobilityFromNRCommand->criticalExtensions->mobilityFromNRCommand->targetRAT-Type->spare2
+                spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MobilityFromNRCommand->criticalExtensions->mobilityFromNRCommand->targetRAT-Type->spare1
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: MobilityFromNRCommand->criticalExtensions->mobilityFromNRCommand->targetRAT-Type->...
+            targetRAT-MessageContainer : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: MobilityFromNRCommand->criticalExtensions->mobilityFromNRCommand->targetRAT-MessageContainer
+            nas-SecurityParamFromNR : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: MobilityFromNRCommand->criticalExtensions->mobilityFromNRCommand->nas-SecurityParamFromNR
+            nonCriticalExtension : (MobilityFromNRCommand-v1610-IEs) ---- (SEQUENCE) ---- [O] ----PATH: MobilityFromNRCommand->criticalExtensions->mobilityFromNRCommand->nonCriticalExtension
+                voiceFallbackIndication-r16 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: MobilityFromNRCommand->criticalExtensions->mobilityFromNRCommand->nonCriticalExtension->voiceFallbackIndication-r16
+                    true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MobilityFromNRCommand->criticalExtensions->mobilityFromNRCommand->nonCriticalExtension->voiceFallbackIndication-r16->true
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: MobilityFromNRCommand->criticalExtensions->criticalExtensionsFuture

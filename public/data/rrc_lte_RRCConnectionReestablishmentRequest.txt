@@ -1,0 +1,14 @@
+RRCConnectionReestablishmentRequest : (RRCConnectionReestablishmentRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCConnectionReestablishmentRequest
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCConnectionReestablishmentRequest->criticalExtensions
+        rrcConnectionReestablishmentRequest-r8 : (RRCConnectionReestablishmentRequest-r8-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionReestablishmentRequest->criticalExtensions->rrcConnectionReestablishmentRequest-r8
+            ue-Identity : (ReestabUE-Identity) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionReestablishmentRequest->criticalExtensions->rrcConnectionReestablishmentRequest-r8->ue-Identity
+                c-RNTI : (C-RNTI) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionReestablishmentRequest->criticalExtensions->rrcConnectionReestablishmentRequest-r8->ue-Identity->c-RNTI
+                physCellId : (PhysCellId) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionReestablishmentRequest->criticalExtensions->rrcConnectionReestablishmentRequest-r8->ue-Identity->physCellId
+                shortMAC-I : (ShortMAC-I) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionReestablishmentRequest->criticalExtensions->rrcConnectionReestablishmentRequest-r8->ue-Identity->shortMAC-I
+            reestablishmentCause : (ReestablishmentCause) ---- (ENUMERATED) ---- [M] ----PATH: RRCConnectionReestablishmentRequest->criticalExtensions->rrcConnectionReestablishmentRequest-r8->reestablishmentCause
+                reconfigurationFailure : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionReestablishmentRequest->criticalExtensions->rrcConnectionReestablishmentRequest-r8->reestablishmentCause->reconfigurationFailure
+                handoverFailure : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionReestablishmentRequest->criticalExtensions->rrcConnectionReestablishmentRequest-r8->reestablishmentCause->handoverFailure
+                otherFailure : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionReestablishmentRequest->criticalExtensions->rrcConnectionReestablishmentRequest-r8->reestablishmentCause->otherFailure
+                spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionReestablishmentRequest->criticalExtensions->rrcConnectionReestablishmentRequest-r8->reestablishmentCause->spare1
+            spare : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionReestablishmentRequest->criticalExtensions->rrcConnectionReestablishmentRequest-r8->spare
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionReestablishmentRequest->criticalExtensions->criticalExtensionsFuture

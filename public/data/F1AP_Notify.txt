@@ -1,0 +1,16 @@
+Notify : (Notify) ---- (SEQUENCE) ---- [UNK] ----PATH: Notify
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: Notify->protocolIEs
+        GNB-CU-UE-F1AP-ID : (GNB-CU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: Notify->protocolIEs->GNB-CU-UE-F1AP-ID
+        GNB-DU-UE-F1AP-ID : (GNB-DU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: Notify->protocolIEs->GNB-DU-UE-F1AP-ID
+        DRB-Notify-List : (DRB-Notify-List) ---- (SEQUENCE-OF) ---- [M] ----PATH: Notify->protocolIEs->DRB-Notify-List
+            [item] : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [UNK] ----PATH: Notify->protocolIEs->DRB-Notify-List->[item]
+                DRB-Notify-Item : (DRB-Notify-Item) ---- (SEQUENCE) ---- [M] ----PATH: Notify->protocolIEs->DRB-Notify-List->[item]->DRB-Notify-Item
+                    dRBID : (DRBID) ---- (PRIMITIVE) ---- [M] ----PATH: Notify->protocolIEs->DRB-Notify-List->[item]->DRB-Notify-Item->dRBID
+                    notification-Cause : (Notification-Cause) ---- (ENUMERATED) ---- [M] ----PATH: Notify->protocolIEs->DRB-Notify-List->[item]->DRB-Notify-Item->notification-Cause
+                        fulfilled : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Notify->protocolIEs->DRB-Notify-List->[item]->DRB-Notify-Item->notification-Cause->fulfilled
+                        not-fulfilled : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Notify->protocolIEs->DRB-Notify-List->[item]->DRB-Notify-Item->notification-Cause->not-fulfilled
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: Notify->protocolIEs->DRB-Notify-List->[item]->DRB-Notify-Item->notification-Cause->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: Notify->protocolIEs->DRB-Notify-List->[item]->DRB-Notify-Item->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: Notify->protocolIEs->DRB-Notify-List->[item]->DRB-Notify-Item->iE-Extensions->...
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: Notify->protocolIEs->DRB-Notify-List->[item]->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: Notify->protocolIEs->...

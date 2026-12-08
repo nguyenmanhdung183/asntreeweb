@@ -1,0 +1,23 @@
+RRCSetupRequest : (RRCSetupRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCSetupRequest
+    rrcSetupRequest : (RRCSetupRequest-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest
+        ue-Identity : (InitialUE-Identity) ---- (CHOICE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->ue-Identity
+            ng-5G-S-TMSI-Part1 : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->ue-Identity->ng-5G-S-TMSI-Part1
+            randomValue : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->ue-Identity->randomValue
+        establishmentCause : (EstablishmentCause) ---- (ENUMERATED) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause
+            emergency : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause->emergency
+            highPriorityAccess : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause->highPriorityAccess
+            mt-Access : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause->mt-Access
+            mo-Signalling : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause->mo-Signalling
+            mo-Data : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause->mo-Data
+            mo-VoiceCall : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause->mo-VoiceCall
+            mo-VideoCall : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause->mo-VideoCall
+            mo-SMS : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause->mo-SMS
+            mps-PriorityAccess : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause->mps-PriorityAccess
+            mcs-PriorityAccess : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause->mcs-PriorityAccess
+            spare6 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause->spare6
+            spare5 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause->spare5
+            spare4 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause->spare4
+            spare3 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause->spare3
+            spare2 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause->spare2
+            spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->establishmentCause->spare1
+        spare : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCSetupRequest->rrcSetupRequest->spare

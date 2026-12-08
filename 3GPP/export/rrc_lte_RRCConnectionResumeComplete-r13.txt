@@ -1,0 +1,33 @@
+RRCConnectionResumeComplete-r13 : (RRCConnectionResumeComplete-r13) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCConnectionResumeComplete-r13
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions
+        rrcConnectionResumeComplete-r13 : (RRCConnectionResumeComplete-r13-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13
+            selectedPLMN-Identity-r13 : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->selectedPLMN-Identity-r13
+            dedicatedInfoNAS-r13 : (DedicatedInfoNAS) ---- (PRIMITIVE) ---- [O] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->dedicatedInfoNAS-r13
+            rlf-InfoAvailable-r13 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->rlf-InfoAvailable-r13
+                true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->rlf-InfoAvailable-r13->true
+            logMeasAvailable-r13 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->logMeasAvailable-r13
+                true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->logMeasAvailable-r13->true
+            connEstFailInfoAvailable-r13 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->connEstFailInfoAvailable-r13
+                true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->connEstFailInfoAvailable-r13->true
+            mobilityState-r13 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->mobilityState-r13
+                normal : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->mobilityState-r13->normal
+                medium : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->mobilityState-r13->medium
+                high : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->mobilityState-r13->high
+                spare : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->mobilityState-r13->spare
+            mobilityHistoryAvail-r13 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->mobilityHistoryAvail-r13
+                true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->mobilityHistoryAvail-r13->true
+            logMeasAvailableMBSFN-r13 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->logMeasAvailableMBSFN-r13
+                true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->logMeasAvailableMBSFN-r13->true
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->lateNonCriticalExtension
+            nonCriticalExtension : (RRCConnectionResumeComplete-v1530-IEs) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->nonCriticalExtension
+                logMeasAvailableBT-r15 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->nonCriticalExtension->logMeasAvailableBT-r15
+                    true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->nonCriticalExtension->logMeasAvailableBT-r15->true
+                logMeasAvailableWLAN-r15 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->nonCriticalExtension->logMeasAvailableWLAN-r15
+                    true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->nonCriticalExtension->logMeasAvailableWLAN-r15->true
+                idleMeasAvailable-r15 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->nonCriticalExtension->idleMeasAvailable-r15
+                    true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->nonCriticalExtension->idleMeasAvailable-r15->true
+                flightPathInfoAvailable-r15 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->nonCriticalExtension->flightPathInfoAvailable-r15
+                    true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->nonCriticalExtension->flightPathInfoAvailable-r15->true
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->rrcConnectionResumeComplete-r13->nonCriticalExtension->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionResumeComplete-r13->criticalExtensions->criticalExtensionsFuture

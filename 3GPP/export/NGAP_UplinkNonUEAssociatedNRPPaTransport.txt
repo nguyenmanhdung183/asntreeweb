@@ -1,0 +1,5 @@
+UplinkNonUEAssociatedNRPPaTransport : (UplinkNonUEAssociatedNRPPaTransport) ---- (SEQUENCE) ---- [UNK] ----PATH: UplinkNonUEAssociatedNRPPaTransport
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: UplinkNonUEAssociatedNRPPaTransport->protocolIEs
+        RoutingID : (RoutingID) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkNonUEAssociatedNRPPaTransport->protocolIEs->RoutingID
+        NRPPa-PDU : (NRPPa-PDU) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkNonUEAssociatedNRPPaTransport->protocolIEs->NRPPa-PDU
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UplinkNonUEAssociatedNRPPaTransport->protocolIEs->...

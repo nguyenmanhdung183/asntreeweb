@@ -1,0 +1,5 @@
+MMECPRelocationIndication : (MMECPRelocationIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: MMECPRelocationIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: MMECPRelocationIndication->protocolIEs
+        MME-UE-S1AP-ID : (MME-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: MMECPRelocationIndication->protocolIEs->MME-UE-S1AP-ID
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: MMECPRelocationIndication->protocolIEs->ENB-UE-S1AP-ID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: MMECPRelocationIndication->protocolIEs->...

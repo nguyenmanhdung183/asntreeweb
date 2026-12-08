@@ -1,0 +1,11 @@
+NotificationMessageSidelink-r17 : (NotificationMessageSidelink-r17) ---- (SEQUENCE) ---- [UNK] ----PATH: NotificationMessageSidelink-r17
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: NotificationMessageSidelink-r17->criticalExtensions
+        notificationMessageSidelink-r17 : (NotificationMessageSidelink-r17-IEs) ---- (SEQUENCE) ---- [M] ----PATH: NotificationMessageSidelink-r17->criticalExtensions->notificationMessageSidelink-r17
+            indicationType-r17 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: NotificationMessageSidelink-r17->criticalExtensions->notificationMessageSidelink-r17->indicationType-r17
+                relayUE-UuRLF-r17 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: NotificationMessageSidelink-r17->criticalExtensions->notificationMessageSidelink-r17->indicationType-r17->relayUE-UuRLF-r17
+                relayUE-HO-r17 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: NotificationMessageSidelink-r17->criticalExtensions->notificationMessageSidelink-r17->indicationType-r17->relayUE-HO-r17
+                relayUE-CellReselection-r17 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: NotificationMessageSidelink-r17->criticalExtensions->notificationMessageSidelink-r17->indicationType-r17->relayUE-CellReselection-r17
+                relayUE-UuRRCFailure-r17 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: NotificationMessageSidelink-r17->criticalExtensions->notificationMessageSidelink-r17->indicationType-r17->relayUE-UuRRCFailure-r17
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: NotificationMessageSidelink-r17->criticalExtensions->notificationMessageSidelink-r17->lateNonCriticalExtension
+            nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: NotificationMessageSidelink-r17->criticalExtensions->notificationMessageSidelink-r17->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: NotificationMessageSidelink-r17->criticalExtensions->criticalExtensionsFuture

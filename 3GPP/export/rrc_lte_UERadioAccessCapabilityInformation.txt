@@ -1,0 +1,14 @@
+UERadioAccessCapabilityInformation : (UERadioAccessCapabilityInformation) ---- (SEQUENCE) ---- [UNK] ----PATH: UERadioAccessCapabilityInformation
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1
+            ueRadioAccessCapabilityInformation-r8 : (UERadioAccessCapabilityInformation-r8-IEs) ---- (SEQUENCE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->ueRadioAccessCapabilityInformation-r8
+                ue-RadioAccessCapabilityInfo : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->ueRadioAccessCapabilityInformation-r8->ue-RadioAccessCapabilityInfo
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->ueRadioAccessCapabilityInformation-r8->nonCriticalExtension
+            spare7 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->spare7
+            spare6 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->spare6
+            spare5 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->spare5
+            spare4 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->spare4
+            spare3 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->spare3
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: UERadioAccessCapabilityInformation->criticalExtensions->criticalExtensionsFuture

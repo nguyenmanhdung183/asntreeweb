@@ -1,0 +1,4 @@
+F1RemovalRequest : (F1RemovalRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: F1RemovalRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: F1RemovalRequest->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: F1RemovalRequest->protocolIEs->TransactionID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: F1RemovalRequest->protocolIEs->...

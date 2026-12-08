@@ -1,0 +1,22 @@
+RRCResumeRequest1 : (RRCResumeRequest1) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCResumeRequest1
+    rrcResumeRequest1 : (RRCResumeRequest1-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1
+        resumeIdentity : (I-RNTI-Value) ---- (PRIMITIVE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeIdentity
+        resumeMAC-I : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeMAC-I
+        resumeCause : (ResumeCause) ---- (ENUMERATED) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause
+            emergency : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause->emergency
+            highPriorityAccess : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause->highPriorityAccess
+            mt-Access : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause->mt-Access
+            mo-Signalling : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause->mo-Signalling
+            mo-Data : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause->mo-Data
+            mo-VoiceCall : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause->mo-VoiceCall
+            mo-VideoCall : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause->mo-VideoCall
+            mo-SMS : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause->mo-SMS
+            rna-Update : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause->rna-Update
+            mps-PriorityAccess : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause->mps-PriorityAccess
+            mcs-PriorityAccess : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause->mcs-PriorityAccess
+            spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause->spare1
+            spare2 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause->spare2
+            spare3 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause->spare3
+            spare4 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause->spare4
+            spare5 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->resumeCause->spare5
+        spare : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCResumeRequest1->rrcResumeRequest1->spare

@@ -1,0 +1,19 @@
+RRCConnectionRequest : (RRCConnectionRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCConnectionRequest
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions
+        rrcConnectionRequest-r8 : (RRCConnectionRequest-r8-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->rrcConnectionRequest-r8
+            ue-Identity : (InitialUE-Identity) ---- (CHOICE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->rrcConnectionRequest-r8->ue-Identity
+                s-TMSI : (S-TMSI) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->rrcConnectionRequest-r8->ue-Identity->s-TMSI
+                    mmec : (MMEC) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->rrcConnectionRequest-r8->ue-Identity->s-TMSI->mmec
+                    m-TMSI : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->rrcConnectionRequest-r8->ue-Identity->s-TMSI->m-TMSI
+                randomValue : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->rrcConnectionRequest-r8->ue-Identity->randomValue
+            establishmentCause : (EstablishmentCause) ---- (ENUMERATED) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->rrcConnectionRequest-r8->establishmentCause
+                emergency : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->rrcConnectionRequest-r8->establishmentCause->emergency
+                highPriorityAccess : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->rrcConnectionRequest-r8->establishmentCause->highPriorityAccess
+                mt-Access : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->rrcConnectionRequest-r8->establishmentCause->mt-Access
+                mo-Signalling : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->rrcConnectionRequest-r8->establishmentCause->mo-Signalling
+                mo-Data : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->rrcConnectionRequest-r8->establishmentCause->mo-Data
+                delayTolerantAccess-v1020 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->rrcConnectionRequest-r8->establishmentCause->delayTolerantAccess-v1020
+                mo-VoiceCall-v1280 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->rrcConnectionRequest-r8->establishmentCause->mo-VoiceCall-v1280
+                spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->rrcConnectionRequest-r8->establishmentCause->spare1
+            spare : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->rrcConnectionRequest-r8->spare
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionRequest->criticalExtensions->criticalExtensionsFuture

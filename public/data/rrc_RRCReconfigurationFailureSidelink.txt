@@ -1,0 +1,7 @@
+RRCReconfigurationFailureSidelink : (RRCReconfigurationFailureSidelink) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCReconfigurationFailureSidelink
+    rrc-TransactionIdentifier-r16 : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: RRCReconfigurationFailureSidelink->rrc-TransactionIdentifier-r16
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCReconfigurationFailureSidelink->criticalExtensions
+        rrcReconfigurationFailureSidelink-r16 : (RRCReconfigurationFailureSidelink-IEs-r16) ---- (SEQUENCE) ---- [M] ----PATH: RRCReconfigurationFailureSidelink->criticalExtensions->rrcReconfigurationFailureSidelink-r16
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: RRCReconfigurationFailureSidelink->criticalExtensions->rrcReconfigurationFailureSidelink-r16->lateNonCriticalExtension
+            nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: RRCReconfigurationFailureSidelink->criticalExtensions->rrcReconfigurationFailureSidelink-r16->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCReconfigurationFailureSidelink->criticalExtensions->criticalExtensionsFuture

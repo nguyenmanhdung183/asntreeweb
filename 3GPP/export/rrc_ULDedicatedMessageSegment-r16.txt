@@ -1,0 +1,11 @@
+ULDedicatedMessageSegment-r16 : (ULDedicatedMessageSegment-r16) ---- (SEQUENCE) ---- [UNK] ----PATH: ULDedicatedMessageSegment-r16
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: ULDedicatedMessageSegment-r16->criticalExtensions
+        ulDedicatedMessageSegment-r16 : (ULDedicatedMessageSegment-r16-IEs) ---- (SEQUENCE) ---- [M] ----PATH: ULDedicatedMessageSegment-r16->criticalExtensions->ulDedicatedMessageSegment-r16
+            segmentNumber-r16 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: ULDedicatedMessageSegment-r16->criticalExtensions->ulDedicatedMessageSegment-r16->segmentNumber-r16
+            rrc-MessageSegmentContainer-r16 : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: ULDedicatedMessageSegment-r16->criticalExtensions->ulDedicatedMessageSegment-r16->rrc-MessageSegmentContainer-r16
+            rrc-MessageSegmentType-r16 : (ENUMERATED) ---- (ENUMERATED) ---- [M] ----PATH: ULDedicatedMessageSegment-r16->criticalExtensions->ulDedicatedMessageSegment-r16->rrc-MessageSegmentType-r16
+                notLastSegment : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ULDedicatedMessageSegment-r16->criticalExtensions->ulDedicatedMessageSegment-r16->rrc-MessageSegmentType-r16->notLastSegment
+                lastSegment : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ULDedicatedMessageSegment-r16->criticalExtensions->ulDedicatedMessageSegment-r16->rrc-MessageSegmentType-r16->lastSegment
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: ULDedicatedMessageSegment-r16->criticalExtensions->ulDedicatedMessageSegment-r16->lateNonCriticalExtension
+            nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: ULDedicatedMessageSegment-r16->criticalExtensions->ulDedicatedMessageSegment-r16->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: ULDedicatedMessageSegment-r16->criticalExtensions->criticalExtensionsFuture

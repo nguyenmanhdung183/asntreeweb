@@ -1,0 +1,9 @@
+RRCReestablishment : (RRCReestablishment) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCReestablishment
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: RRCReestablishment->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCReestablishment->criticalExtensions
+        rrcReestablishment : (RRCReestablishment-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCReestablishment->criticalExtensions->rrcReestablishment
+            nextHopChainingCount : (NextHopChainingCount) ---- (PRIMITIVE) ---- [M] ----PATH: RRCReestablishment->criticalExtensions->rrcReestablishment->nextHopChainingCount
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: RRCReestablishment->criticalExtensions->rrcReestablishment->lateNonCriticalExtension
+            nonCriticalExtension : (RRCReestablishment-v1700-IEs) ---- (SEQUENCE) ---- [O] ----PATH: RRCReestablishment->criticalExtensions->rrcReestablishment->nonCriticalExtension
+                sl-ConfigDedicatedNR-r17 : (SetupRelease) ---- (PRIMITIVE) ---- [O] ----PATH: RRCReestablishment->criticalExtensions->rrcReestablishment->nonCriticalExtension->sl-ConfigDedicatedNR-r17
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCReestablishment->criticalExtensions->criticalExtensionsFuture

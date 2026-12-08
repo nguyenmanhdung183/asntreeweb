@@ -1,0 +1,12 @@
+UEPagingCoverageInformation : (UEPagingCoverageInformation) ---- (SEQUENCE) ---- [UNK] ----PATH: UEPagingCoverageInformation
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UEPagingCoverageInformation->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UEPagingCoverageInformation->criticalExtensions->c1
+            ETS : (I) ---- (PRIMITIVE) ---- [M] ----PATH: UEPagingCoverageInformation->criticalExtensions->c1->ETS
+            spare7 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UEPagingCoverageInformation->criticalExtensions->c1->spare7
+            spare6 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UEPagingCoverageInformation->criticalExtensions->c1->spare6
+            spare5 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UEPagingCoverageInformation->criticalExtensions->c1->spare5
+            spare4 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UEPagingCoverageInformation->criticalExtensions->c1->spare4
+            spare3 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UEPagingCoverageInformation->criticalExtensions->c1->spare3
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UEPagingCoverageInformation->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UEPagingCoverageInformation->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: UEPagingCoverageInformation->criticalExtensions->criticalExtensionsFuture

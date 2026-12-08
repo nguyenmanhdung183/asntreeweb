@@ -1,0 +1,11 @@
+ULInformationTransferIRAT-r16 : (ULInformationTransferIRAT-r16) ---- (SEQUENCE) ---- [UNK] ----PATH: ULInformationTransferIRAT-r16
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: ULInformationTransferIRAT-r16->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: ULInformationTransferIRAT-r16->criticalExtensions->c1
+            ulInformationTransferIRAT-r16 : (ULInformationTransferIRAT-r16-IEs) ---- (SEQUENCE) ---- [M] ----PATH: ULInformationTransferIRAT-r16->criticalExtensions->c1->ulInformationTransferIRAT-r16
+                ul-DCCH-MessageEUTRA-r16 : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: ULInformationTransferIRAT-r16->criticalExtensions->c1->ulInformationTransferIRAT-r16->ul-DCCH-MessageEUTRA-r16
+                lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: ULInformationTransferIRAT-r16->criticalExtensions->c1->ulInformationTransferIRAT-r16->lateNonCriticalExtension
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: ULInformationTransferIRAT-r16->criticalExtensions->c1->ulInformationTransferIRAT-r16->nonCriticalExtension
+            spare3 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: ULInformationTransferIRAT-r16->criticalExtensions->c1->spare3
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: ULInformationTransferIRAT-r16->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: ULInformationTransferIRAT-r16->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: ULInformationTransferIRAT-r16->criticalExtensions->criticalExtensionsFuture

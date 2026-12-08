@@ -1,0 +1,18 @@
+MeasurementReportAppLayer-r17 : (MeasurementReportAppLayer-r17) ---- (SEQUENCE) ---- [UNK] ----PATH: MeasurementReportAppLayer-r17
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions
+        measurementReportAppLayerList-r17 : (SEQUENCE) ---- (SEQUENCE-OF) ---- [M] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions->measurementReportAppLayerList-r17
+            [item] : (MeasurementReportAppLayer-r17-IEs) ---- (SEQUENCE) ---- [UNK] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions->measurementReportAppLayerList-r17->[item]
+                measConfigAppLayerId-r17 : (MeasConfigAppLayerId-r17) ---- (PRIMITIVE) ---- [M] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions->measurementReportAppLayerList-r17->[item]->measConfigAppLayerId-r17
+                measReportAppLayerContainer-r17 : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions->measurementReportAppLayerList-r17->[item]->measReportAppLayerContainer-r17
+                appLayerSessionStatus-r17 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions->measurementReportAppLayerList-r17->[item]->appLayerSessionStatus-r17
+                    started : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions->measurementReportAppLayerList-r17->[item]->appLayerSessionStatus-r17->started
+                    stopped : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions->measurementReportAppLayerList-r17->[item]->appLayerSessionStatus-r17->stopped
+                ran-VisibleMeasurements-r17 : (RAN-VisibleMeasurements-r17) ---- (SEQUENCE) ---- [O] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions->measurementReportAppLayerList-r17->[item]->ran-VisibleMeasurements-r17
+                    appLayerBufferLevelList-r17 : (SEQUENCE) ---- (SEQUENCE-OF) ---- [O] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions->measurementReportAppLayerList-r17->[item]->ran-VisibleMeasurements-r17->appLayerBufferLevelList-r17
+                        [item] : (AppLayerBufferLevel-r17) ---- (PRIMITIVE) ---- [UNK] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions->measurementReportAppLayerList-r17->[item]->ran-VisibleMeasurements-r17->appLayerBufferLevelList-r17->[item]
+                    initialPlayoutDelay-r17 : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions->measurementReportAppLayerList-r17->[item]->ran-VisibleMeasurements-r17->initialPlayoutDelay-r17
+                    pdu-SessionIdList-r17 : (SEQUENCE) ---- (SEQUENCE-OF) ---- [O] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions->measurementReportAppLayerList-r17->[item]->ran-VisibleMeasurements-r17->pdu-SessionIdList-r17
+                        [item] : (PDU-SessionID) ---- (PRIMITIVE) ---- [UNK] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions->measurementReportAppLayerList-r17->[item]->ran-VisibleMeasurements-r17->pdu-SessionIdList-r17->[item]
+                lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions->measurementReportAppLayerList-r17->[item]->lateNonCriticalExtension
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions->measurementReportAppLayerList-r17->[item]->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: MeasurementReportAppLayer-r17->criticalExtensions->criticalExtensionsFuture

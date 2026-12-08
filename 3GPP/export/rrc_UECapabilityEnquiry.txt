@@ -1,0 +1,16 @@
+UECapabilityEnquiry : (UECapabilityEnquiry) ---- (SEQUENCE) ---- [UNK] ----PATH: UECapabilityEnquiry
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityEnquiry->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions
+        ueCapabilityEnquiry : (UECapabilityEnquiry-IEs) ---- (SEQUENCE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->ueCapabilityEnquiry
+            ue-CapabilityRAT-RequestList : (UE-CapabilityRAT-RequestList) ---- (SEQUENCE-OF) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->ueCapabilityEnquiry->ue-CapabilityRAT-RequestList
+                [item] : (UE-CapabilityRAT-Request) ---- (SEQUENCE) ---- [UNK] ----PATH: UECapabilityEnquiry->criticalExtensions->ueCapabilityEnquiry->ue-CapabilityRAT-RequestList->[item]
+                    rat-Type : (RAT-Type) ---- (ENUMERATED) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->ueCapabilityEnquiry->ue-CapabilityRAT-RequestList->[item]->rat-Type
+                        nr : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->ueCapabilityEnquiry->ue-CapabilityRAT-RequestList->[item]->rat-Type->nr
+                        eutra-nr : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->ueCapabilityEnquiry->ue-CapabilityRAT-RequestList->[item]->rat-Type->eutra-nr
+                        eutra : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->ueCapabilityEnquiry->ue-CapabilityRAT-RequestList->[item]->rat-Type->eutra
+                        utra-fdd-v1610 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->ueCapabilityEnquiry->ue-CapabilityRAT-RequestList->[item]->rat-Type->utra-fdd-v1610
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UECapabilityEnquiry->criticalExtensions->ueCapabilityEnquiry->ue-CapabilityRAT-RequestList->[item]->rat-Type->...
+                    capabilityRequestFilter : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: UECapabilityEnquiry->criticalExtensions->ueCapabilityEnquiry->ue-CapabilityRAT-RequestList->[item]->capabilityRequestFilter
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: UECapabilityEnquiry->criticalExtensions->ueCapabilityEnquiry->lateNonCriticalExtension
+            ue-CapabilityEnquiryExt : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: UECapabilityEnquiry->criticalExtensions->ueCapabilityEnquiry->ue-CapabilityEnquiryExt
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: UECapabilityEnquiry->criticalExtensions->criticalExtensionsFuture

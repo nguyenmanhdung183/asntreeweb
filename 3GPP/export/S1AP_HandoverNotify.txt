@@ -1,0 +1,21 @@
+HandoverNotify : (HandoverNotify) ---- (SEQUENCE) ---- [UNK] ----PATH: HandoverNotify
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: HandoverNotify->protocolIEs
+        MME-UE-S1AP-ID : (MME-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverNotify->protocolIEs->MME-UE-S1AP-ID
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverNotify->protocolIEs->ENB-UE-S1AP-ID
+        EUTRAN-CGI : (EUTRAN-CGI) ---- (SEQUENCE) ---- [M] ----PATH: HandoverNotify->protocolIEs->EUTRAN-CGI
+            pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverNotify->protocolIEs->EUTRAN-CGI->pLMNidentity
+            cell-ID : (CellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverNotify->protocolIEs->EUTRAN-CGI->cell-ID
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: HandoverNotify->protocolIEs->EUTRAN-CGI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: HandoverNotify->protocolIEs->EUTRAN-CGI->iE-Extensions->...
+        TAI : (TAI) ---- (SEQUENCE) ---- [M] ----PATH: HandoverNotify->protocolIEs->TAI
+            pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverNotify->protocolIEs->TAI->pLMNidentity
+            tAC : (TAC) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverNotify->protocolIEs->TAI->tAC
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: HandoverNotify->protocolIEs->TAI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: HandoverNotify->protocolIEs->TAI->iE-Extensions->...
+        TunnelInformation : (TunnelInformation) ---- (SEQUENCE) ---- [O] ----PATH: HandoverNotify->protocolIEs->TunnelInformation
+            transportLayerAddress : (TransportLayerAddress) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverNotify->protocolIEs->TunnelInformation->transportLayerAddress
+            uDP-Port-Number : (Port-Number) ---- (PRIMITIVE) ---- [O] ----PATH: HandoverNotify->protocolIEs->TunnelInformation->uDP-Port-Number
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: HandoverNotify->protocolIEs->TunnelInformation->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: HandoverNotify->protocolIEs->TunnelInformation->iE-Extensions->...
+        LHN-ID : (LHN-ID) ---- (PRIMITIVE) ---- [O] ----PATH: HandoverNotify->protocolIEs->LHN-ID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: HandoverNotify->protocolIEs->...

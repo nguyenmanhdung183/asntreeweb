@@ -1,0 +1,7 @@
+CSFBParametersRequestCDMA2000 : (CSFBParametersRequestCDMA2000) ---- (SEQUENCE) ---- [UNK] ----PATH: CSFBParametersRequestCDMA2000
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: CSFBParametersRequestCDMA2000->criticalExtensions
+        csfbParametersRequestCDMA2000-r8 : (CSFBParametersRequestCDMA2000-r8-IEs) ---- (SEQUENCE) ---- [M] ----PATH: CSFBParametersRequestCDMA2000->criticalExtensions->csfbParametersRequestCDMA2000-r8
+            nonCriticalExtension : (CSFBParametersRequestCDMA2000-v8a0-IEs) ---- (SEQUENCE) ---- [O] ----PATH: CSFBParametersRequestCDMA2000->criticalExtensions->csfbParametersRequestCDMA2000-r8->nonCriticalExtension
+                lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: CSFBParametersRequestCDMA2000->criticalExtensions->csfbParametersRequestCDMA2000-r8->nonCriticalExtension->lateNonCriticalExtension
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: CSFBParametersRequestCDMA2000->criticalExtensions->csfbParametersRequestCDMA2000-r8->nonCriticalExtension->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: CSFBParametersRequestCDMA2000->criticalExtensions->criticalExtensionsFuture

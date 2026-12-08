@@ -1,0 +1,5 @@
+DownlinkNonUEAssociatedLPPaTransport : (DownlinkNonUEAssociatedLPPaTransport) ---- (SEQUENCE) ---- [UNK] ----PATH: DownlinkNonUEAssociatedLPPaTransport
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: DownlinkNonUEAssociatedLPPaTransport->protocolIEs
+        Routing-ID : (Routing-ID) ---- (PRIMITIVE) ---- [M] ----PATH: DownlinkNonUEAssociatedLPPaTransport->protocolIEs->Routing-ID
+        LPPa-PDU : (LPPa-PDU) ---- (PRIMITIVE) ---- [M] ----PATH: DownlinkNonUEAssociatedLPPaTransport->protocolIEs->LPPa-PDU
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DownlinkNonUEAssociatedLPPaTransport->protocolIEs->...

@@ -1,0 +1,19 @@
+AMFCPRelocationIndication : (AMFCPRelocationIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: AMFCPRelocationIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: AMFCPRelocationIndication->protocolIEs
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: AMFCPRelocationIndication->protocolIEs->AMF-UE-NGAP-ID
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: AMFCPRelocationIndication->protocolIEs->RAN-UE-NGAP-ID
+        S-NSSAI : (S-NSSAI) ---- (SEQUENCE) ---- [O] ----PATH: AMFCPRelocationIndication->protocolIEs->S-NSSAI
+            sST : (SST) ---- (PRIMITIVE) ---- [M] ----PATH: AMFCPRelocationIndication->protocolIEs->S-NSSAI->sST
+            sD : (SD) ---- (PRIMITIVE) ---- [O] ----PATH: AMFCPRelocationIndication->protocolIEs->S-NSSAI->sD
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: AMFCPRelocationIndication->protocolIEs->S-NSSAI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: AMFCPRelocationIndication->protocolIEs->S-NSSAI->iE-Extensions->...
+        AllowedNSSAI : (AllowedNSSAI) ---- (SEQUENCE-OF) ---- [O] ----PATH: AMFCPRelocationIndication->protocolIEs->AllowedNSSAI
+            [item] : (AllowedNSSAI-Item) ---- (SEQUENCE) ---- [UNK] ----PATH: AMFCPRelocationIndication->protocolIEs->AllowedNSSAI->[item]
+                s-NSSAI : (S-NSSAI) ---- (SEQUENCE) ---- [M] ----PATH: AMFCPRelocationIndication->protocolIEs->AllowedNSSAI->[item]->s-NSSAI
+                    sST : (SST) ---- (PRIMITIVE) ---- [M] ----PATH: AMFCPRelocationIndication->protocolIEs->AllowedNSSAI->[item]->s-NSSAI->sST
+                    sD : (SD) ---- (PRIMITIVE) ---- [O] ----PATH: AMFCPRelocationIndication->protocolIEs->AllowedNSSAI->[item]->s-NSSAI->sD
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: AMFCPRelocationIndication->protocolIEs->AllowedNSSAI->[item]->s-NSSAI->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: AMFCPRelocationIndication->protocolIEs->AllowedNSSAI->[item]->s-NSSAI->iE-Extensions->...
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: AMFCPRelocationIndication->protocolIEs->AllowedNSSAI->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: AMFCPRelocationIndication->protocolIEs->AllowedNSSAI->[item]->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: AMFCPRelocationIndication->protocolIEs->...

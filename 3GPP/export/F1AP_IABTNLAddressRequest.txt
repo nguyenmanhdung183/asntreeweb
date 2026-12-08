@@ -1,0 +1,43 @@
+IABTNLAddressRequest : (IABTNLAddressRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: IABTNLAddressRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: IABTNLAddressRequest->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: IABTNLAddressRequest->protocolIEs->TransactionID
+        IABv4AddressesRequested : (IABv4AddressesRequested) ---- (SEQUENCE) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABv4AddressesRequested
+            iABv4AddressesRequested : (IABTNLAddressesRequested) ---- (SEQUENCE) ---- [M] ----PATH: IABTNLAddressRequest->protocolIEs->IABv4AddressesRequested->iABv4AddressesRequested
+                tNLAddressesOrPrefixesRequestedAllTraffic : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABv4AddressesRequested->iABv4AddressesRequested->tNLAddressesOrPrefixesRequestedAllTraffic
+                tNLAddressesOrPrefixesRequestedF1-C : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABv4AddressesRequested->iABv4AddressesRequested->tNLAddressesOrPrefixesRequestedF1-C
+                tNLAddressesOrPrefixesRequestedF1-U : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABv4AddressesRequested->iABv4AddressesRequested->tNLAddressesOrPrefixesRequestedF1-U
+                tNLAddressesOrPrefixesRequestedNoNF1 : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABv4AddressesRequested->iABv4AddressesRequested->tNLAddressesOrPrefixesRequestedNoNF1
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABv4AddressesRequested->iABv4AddressesRequested->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: IABTNLAddressRequest->protocolIEs->IABv4AddressesRequested->iABv4AddressesRequested->iE-Extensions->...
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABv4AddressesRequested->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: IABTNLAddressRequest->protocolIEs->IABv4AddressesRequested->iE-Extensions->...
+        IABIPv6RequestType : (IABIPv6RequestType) ---- (CHOICE) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType
+            iPv6Address : (IABTNLAddressesRequested) ---- (SEQUENCE) ---- [M] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType->iPv6Address
+                tNLAddressesOrPrefixesRequestedAllTraffic : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType->iPv6Address->tNLAddressesOrPrefixesRequestedAllTraffic
+                tNLAddressesOrPrefixesRequestedF1-C : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType->iPv6Address->tNLAddressesOrPrefixesRequestedF1-C
+                tNLAddressesOrPrefixesRequestedF1-U : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType->iPv6Address->tNLAddressesOrPrefixesRequestedF1-U
+                tNLAddressesOrPrefixesRequestedNoNF1 : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType->iPv6Address->tNLAddressesOrPrefixesRequestedNoNF1
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType->iPv6Address->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType->iPv6Address->iE-Extensions->...
+            iPv6Prefix : (IABTNLAddressesRequested) ---- (SEQUENCE) ---- [M] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType->iPv6Prefix
+                tNLAddressesOrPrefixesRequestedAllTraffic : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType->iPv6Prefix->tNLAddressesOrPrefixesRequestedAllTraffic
+                tNLAddressesOrPrefixesRequestedF1-C : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType->iPv6Prefix->tNLAddressesOrPrefixesRequestedF1-C
+                tNLAddressesOrPrefixesRequestedF1-U : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType->iPv6Prefix->tNLAddressesOrPrefixesRequestedF1-U
+                tNLAddressesOrPrefixesRequestedNoNF1 : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType->iPv6Prefix->tNLAddressesOrPrefixesRequestedNoNF1
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType->iPv6Prefix->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType->iPv6Prefix->iE-Extensions->...
+            choice-extension : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType->choice-extension
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: IABTNLAddressRequest->protocolIEs->IABIPv6RequestType->choice-extension->...
+        IAB-TNL-Addresses-To-Remove-List : (IAB-TNL-Addresses-To-Remove-List) ---- (SEQUENCE-OF) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IAB-TNL-Addresses-To-Remove-List
+            [item] : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [UNK] ----PATH: IABTNLAddressRequest->protocolIEs->IAB-TNL-Addresses-To-Remove-List->[item]
+                IAB-TNL-Addresses-To-Remove-Item : (IAB-TNL-Addresses-To-Remove-Item) ---- (SEQUENCE) ---- [M] ----PATH: IABTNLAddressRequest->protocolIEs->IAB-TNL-Addresses-To-Remove-List->[item]->IAB-TNL-Addresses-To-Remove-Item
+                    iABTNLAddress : (IABTNLAddress) ---- (CHOICE) ---- [M] ----PATH: IABTNLAddressRequest->protocolIEs->IAB-TNL-Addresses-To-Remove-List->[item]->IAB-TNL-Addresses-To-Remove-Item->iABTNLAddress
+                        iPv4Address : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: IABTNLAddressRequest->protocolIEs->IAB-TNL-Addresses-To-Remove-List->[item]->IAB-TNL-Addresses-To-Remove-Item->iABTNLAddress->iPv4Address
+                        ease : (16 iPv6Address   BIT STRING (SIZE(128))) ---- (PRIMITIVE) ---- [M] ----PATH: IABTNLAddressRequest->protocolIEs->IAB-TNL-Addresses-To-Remove-List->[item]->IAB-TNL-Addresses-To-Remove-Item->iABTNLAddress->ease
+                        iPv6Prefix : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: IABTNLAddressRequest->protocolIEs->IAB-TNL-Addresses-To-Remove-List->[item]->IAB-TNL-Addresses-To-Remove-Item->iABTNLAddress->iPv6Prefix
+                        choice-extension : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: IABTNLAddressRequest->protocolIEs->IAB-TNL-Addresses-To-Remove-List->[item]->IAB-TNL-Addresses-To-Remove-Item->iABTNLAddress->choice-extension
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: IABTNLAddressRequest->protocolIEs->IAB-TNL-Addresses-To-Remove-List->[item]->IAB-TNL-Addresses-To-Remove-Item->iABTNLAddress->choice-extension->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: IABTNLAddressRequest->protocolIEs->IAB-TNL-Addresses-To-Remove-List->[item]->IAB-TNL-Addresses-To-Remove-Item->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: IABTNLAddressRequest->protocolIEs->IAB-TNL-Addresses-To-Remove-List->[item]->IAB-TNL-Addresses-To-Remove-Item->iE-Extensions->...
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: IABTNLAddressRequest->protocolIEs->IAB-TNL-Addresses-To-Remove-List->[item]->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: IABTNLAddressRequest->protocolIEs->...

@@ -1,0 +1,5 @@
+UETNLABindingReleaseRequest : (UETNLABindingReleaseRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: UETNLABindingReleaseRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: UETNLABindingReleaseRequest->protocolIEs
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UETNLABindingReleaseRequest->protocolIEs->AMF-UE-NGAP-ID
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UETNLABindingReleaseRequest->protocolIEs->RAN-UE-NGAP-ID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UETNLABindingReleaseRequest->protocolIEs->...

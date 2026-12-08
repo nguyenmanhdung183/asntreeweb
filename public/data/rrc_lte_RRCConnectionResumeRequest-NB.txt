@@ -1,0 +1,31 @@
+RRCConnectionResumeRequest-NB : (RRCConnectionResumeRequest-NB) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCConnectionResumeRequest-NB
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions
+        rrcConnectionResumeRequest-r13 : (RRCConnectionResumeRequest-NB-r13-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13
+            resumeID-r13 : (ResumeIdentity-r13) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->resumeID-r13
+            shortResumeMAC-I-r13 : (ShortMAC-I) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->shortResumeMAC-I-r13
+            resumeCause-r13 : (EstablishmentCause-NB-r13) ---- (ENUMERATED) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13
+                mt-Access : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13->mt-Access
+                mo-Signalling : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13->mo-Signalling
+                mo-Data : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13->mo-Data
+                mo-ExceptionData : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13->mo-ExceptionData
+                delayTolerantAccess-v1330 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13->delayTolerantAccess-v1330
+                spare3 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13->spare3
+                spare2 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13->spare2
+                spare1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->resumeCause-r13->spare1
+            earlyContentionResolution-r14 : (BOOLEAN) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->earlyContentionResolution-r14
+            cqi-NPDCCH-r14 : (CQI-NPDCCH-NB-r14) ---- (ENUMERATED) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->cqi-NPDCCH-r14
+                noMeasurements : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->cqi-NPDCCH-r14->noMeasurements
+                candidateRep-A : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->cqi-NPDCCH-r14->candidateRep-A
+                candidateRep-B : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->cqi-NPDCCH-r14->candidateRep-B
+                candidateRep-C : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->cqi-NPDCCH-r14->candidateRep-C
+                candidateRep-D : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->cqi-NPDCCH-r14->candidateRep-D
+                candidateRep-E : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->cqi-NPDCCH-r14->candidateRep-E
+                candidateRep-F : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->cqi-NPDCCH-r14->candidateRep-F
+                candidateRep-G : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->cqi-NPDCCH-r14->candidateRep-G
+                candidateRep-H : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->cqi-NPDCCH-r14->candidateRep-H
+                candidateRep-I : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->cqi-NPDCCH-r14->candidateRep-I
+                candidateRep-J : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->cqi-NPDCCH-r14->candidateRep-J
+                candidateRep-K : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->cqi-NPDCCH-r14->candidateRep-K
+                candidateRep-L : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->cqi-NPDCCH-r14->candidateRep-L
+            spare : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->rrcConnectionResumeRequest-r13->spare
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionResumeRequest-NB->criticalExtensions->criticalExtensionsFuture

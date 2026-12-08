@@ -1,0 +1,14 @@
+DLInformationTransfer : (DLInformationTransfer) ---- (SEQUENCE) ---- [UNK] ----PATH: DLInformationTransfer
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions
+        dlInformationTransfer : (DLInformationTransfer-IEs) ---- (SEQUENCE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->dlInformationTransfer
+            dedicatedNAS-Message : (DedicatedNAS-Message) ---- (PRIMITIVE) ---- [O] ----PATH: DLInformationTransfer->criticalExtensions->dlInformationTransfer->dedicatedNAS-Message
+            nonCriticalExtension : (DLInformationTransfer-v1610-IEs) ---- (SEQUENCE) ---- [O] ----PATH: DLInformationTransfer->criticalExtensions->dlInformationTransfer->nonCriticalExtension
+                referenceTimeInfo-r16 : (ReferenceTimeInfo-r16) ---- (SEQUENCE) ---- [O] ----PATH: DLInformationTransfer->criticalExtensions->dlInformationTransfer->nonCriticalExtension->referenceTimeInfo-r16
+                    time-r16 : (ReferenceTime-r16) ---- (SEQUENCE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->dlInformationTransfer->nonCriticalExtension->referenceTimeInfo-r16->time-r16
+                        refDays-r16 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->dlInformationTransfer->nonCriticalExtension->referenceTimeInfo-r16->time-r16->refDays-r16
+                        refSeconds-r16 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->dlInformationTransfer->nonCriticalExtension->referenceTimeInfo-r16->time-r16->refSeconds-r16
+                        refMilliSeconds-r16 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->dlInformationTransfer->nonCriticalExtension->referenceTimeInfo-r16->time-r16->refMilliSeconds-r16
+                        refTenNanoSeconds-r16 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->dlInformationTransfer->nonCriticalExtension->referenceTimeInfo-r16->time-r16->refTenNanoSeconds-r16
+                    uncertainty-r16 : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: DLInformationTransfer->criticalExtensions->dlInformationTransfer->nonCriticalExtension->referenceTimeInfo-r16->uncertainty-r16
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: DLInformationTransfer->criticalExtensions->criticalExtensionsFuture

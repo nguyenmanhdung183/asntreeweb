@@ -1,0 +1,6 @@
+UERadioCapabilityMatchRequest : (UERadioCapabilityMatchRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: UERadioCapabilityMatchRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: UERadioCapabilityMatchRequest->protocolIEs
+        MME-UE-S1AP-ID : (MME-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioCapabilityMatchRequest->protocolIEs->MME-UE-S1AP-ID
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioCapabilityMatchRequest->protocolIEs->ENB-UE-S1AP-ID
+        UERadioCapability : (UERadioCapability) ---- (PRIMITIVE) ---- [O] ----PATH: UERadioCapabilityMatchRequest->protocolIEs->UERadioCapability
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UERadioCapabilityMatchRequest->protocolIEs->...

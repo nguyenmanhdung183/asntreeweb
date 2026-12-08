@@ -5,6 +5,11 @@
   "type": "module",
   "scripts": {
     "generate-manifest": "node scripts/generate-data-manifest.js",
+    "generate-rrc-exports": "node 3GPP/export/generate-rrc-exports.js",
+    "generate-lte-rrc-exports": "node 3GPP/export/generate-rrc-exports.js 3GPP/PDF/lte_rrc_ts_136331v150300p.pdf",
+    "generate-s1ap-exports": "node 3GPP/export/generate-rrc-exports.js 3GPP/PDF/s1ap_ts_136413v150300p.pdf",
+    "generate-ngap-exports": "node 3GPP/export/generate-rrc-exports.js 3GPP/PDF/ngap_ts_138413v160200p.pdf",
+    "generate-f1ap-exports": "node 3GPP/export/generate-rrc-exports.js 3GPP/PDF/f1ap_ts_138473v160301p.pdf",
     "predev": "npm run generate-manifest",
     "dev": "vite",
     "build": "vite build",

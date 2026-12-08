@@ -1,0 +1,16 @@
+UECapabilityInformation : (UECapabilityInformation) ---- (SEQUENCE) ---- [UNK] ----PATH: UECapabilityInformation
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityInformation->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions
+        ueCapabilityInformation : (UECapabilityInformation-IEs) ---- (SEQUENCE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->ueCapabilityInformation
+            ue-CapabilityRAT-ContainerList : (UE-CapabilityRAT-ContainerList) ---- (SEQUENCE-OF) ---- [O] ----PATH: UECapabilityInformation->criticalExtensions->ueCapabilityInformation->ue-CapabilityRAT-ContainerList
+                [item] : (UE-CapabilityRAT-Container) ---- (SEQUENCE) ---- [UNK] ----PATH: UECapabilityInformation->criticalExtensions->ueCapabilityInformation->ue-CapabilityRAT-ContainerList->[item]
+                    rat-Type : (RAT-Type) ---- (ENUMERATED) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->ueCapabilityInformation->ue-CapabilityRAT-ContainerList->[item]->rat-Type
+                        nr : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->ueCapabilityInformation->ue-CapabilityRAT-ContainerList->[item]->rat-Type->nr
+                        eutra-nr : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->ueCapabilityInformation->ue-CapabilityRAT-ContainerList->[item]->rat-Type->eutra-nr
+                        eutra : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->ueCapabilityInformation->ue-CapabilityRAT-ContainerList->[item]->rat-Type->eutra
+                        utra-fdd-v1610 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->ueCapabilityInformation->ue-CapabilityRAT-ContainerList->[item]->rat-Type->utra-fdd-v1610
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UECapabilityInformation->criticalExtensions->ueCapabilityInformation->ue-CapabilityRAT-ContainerList->[item]->rat-Type->...
+                    ue-CapabilityRAT-Container : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->ueCapabilityInformation->ue-CapabilityRAT-ContainerList->[item]->ue-CapabilityRAT-Container
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: UECapabilityInformation->criticalExtensions->ueCapabilityInformation->lateNonCriticalExtension
+            nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: UECapabilityInformation->criticalExtensions->ueCapabilityInformation->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: UECapabilityInformation->criticalExtensions->criticalExtensionsFuture

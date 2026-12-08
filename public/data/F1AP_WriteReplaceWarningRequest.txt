@@ -1,0 +1,22 @@
+WriteReplaceWarningRequest : (WriteReplaceWarningRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: WriteReplaceWarningRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: WriteReplaceWarningRequest->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: WriteReplaceWarningRequest->protocolIEs->TransactionID
+        PWSSystemInformation : (PWSSystemInformation) ---- (SEQUENCE) ---- [M] ----PATH: WriteReplaceWarningRequest->protocolIEs->PWSSystemInformation
+            sIBtype : (SIBType-PWS) ---- (PRIMITIVE) ---- [M] ----PATH: WriteReplaceWarningRequest->protocolIEs->PWSSystemInformation->sIBtype
+            sIBmessage : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: WriteReplaceWarningRequest->protocolIEs->PWSSystemInformation->sIBmessage
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: WriteReplaceWarningRequest->protocolIEs->PWSSystemInformation->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: WriteReplaceWarningRequest->protocolIEs->PWSSystemInformation->iE-Extensions->...
+        RepetitionPeriod : (RepetitionPeriod) ---- (PRIMITIVE) ---- [M] ----PATH: WriteReplaceWarningRequest->protocolIEs->RepetitionPeriod
+        NumberofBroadcastRequest : (NumberofBroadcastRequest) ---- (PRIMITIVE) ---- [M] ----PATH: WriteReplaceWarningRequest->protocolIEs->NumberofBroadcastRequest
+        Cells-To-Be-Broadcast-List : (Cells-To-Be-Broadcast-List) ---- (SEQUENCE-OF) ---- [O] ----PATH: WriteReplaceWarningRequest->protocolIEs->Cells-To-Be-Broadcast-List
+            [item] : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [UNK] ----PATH: WriteReplaceWarningRequest->protocolIEs->Cells-To-Be-Broadcast-List->[item]
+                Cells-To-Be-Broadcast-Item : (Cells-To-Be-Broadcast-Item) ---- (SEQUENCE) ---- [M] ----PATH: WriteReplaceWarningRequest->protocolIEs->Cells-To-Be-Broadcast-List->[item]->Cells-To-Be-Broadcast-Item
+                    nRCGI : (NRCGI) ---- (SEQUENCE) ---- [M] ----PATH: WriteReplaceWarningRequest->protocolIEs->Cells-To-Be-Broadcast-List->[item]->Cells-To-Be-Broadcast-Item->nRCGI
+                        pLMN-Identity : (PLMN-Identity) ---- (PRIMITIVE) ---- [M] ----PATH: WriteReplaceWarningRequest->protocolIEs->Cells-To-Be-Broadcast-List->[item]->Cells-To-Be-Broadcast-Item->nRCGI->pLMN-Identity
+                        nRCellIdentity : (NRCellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: WriteReplaceWarningRequest->protocolIEs->Cells-To-Be-Broadcast-List->[item]->Cells-To-Be-Broadcast-Item->nRCGI->nRCellIdentity
+                        iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: WriteReplaceWarningRequest->protocolIEs->Cells-To-Be-Broadcast-List->[item]->Cells-To-Be-Broadcast-Item->nRCGI->iE-Extensions
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: WriteReplaceWarningRequest->protocolIEs->Cells-To-Be-Broadcast-List->[item]->Cells-To-Be-Broadcast-Item->nRCGI->iE-Extensions->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: WriteReplaceWarningRequest->protocolIEs->Cells-To-Be-Broadcast-List->[item]->Cells-To-Be-Broadcast-Item->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: WriteReplaceWarningRequest->protocolIEs->Cells-To-Be-Broadcast-List->[item]->Cells-To-Be-Broadcast-Item->iE-Extensions->...
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: WriteReplaceWarningRequest->protocolIEs->Cells-To-Be-Broadcast-List->[item]->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: WriteReplaceWarningRequest->protocolIEs->...

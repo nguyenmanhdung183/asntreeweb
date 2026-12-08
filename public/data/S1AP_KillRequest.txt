@@ -1,0 +1,22 @@
+KillRequest : (KillRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: KillRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: KillRequest->protocolIEs
+        MessageIdentifier : (MessageIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: KillRequest->protocolIEs->MessageIdentifier
+        SerialNumber : (SerialNumber) ---- (PRIMITIVE) ---- [M] ----PATH: KillRequest->protocolIEs->SerialNumber
+        WarningAreaList : (WarningAreaList) ---- (CHOICE) ---- [O] ----PATH: KillRequest->protocolIEs->WarningAreaList
+            cellIDList : (ECGIList) ---- (SEQUENCE-OF) ---- [M] ----PATH: KillRequest->protocolIEs->WarningAreaList->cellIDList
+                [item] : (EUTRAN-CGI) ---- (SEQUENCE) ---- [UNK] ----PATH: KillRequest->protocolIEs->WarningAreaList->cellIDList->[item]
+                    pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: KillRequest->protocolIEs->WarningAreaList->cellIDList->[item]->pLMNidentity
+                    cell-ID : (CellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: KillRequest->protocolIEs->WarningAreaList->cellIDList->[item]->cell-ID
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: KillRequest->protocolIEs->WarningAreaList->cellIDList->[item]->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: KillRequest->protocolIEs->WarningAreaList->cellIDList->[item]->iE-Extensions->...
+            trackingAreaListforWarning : (TAIListforWarning) ---- (SEQUENCE-OF) ---- [M] ----PATH: KillRequest->protocolIEs->WarningAreaList->trackingAreaListforWarning
+                [item] : (TAI) ---- (SEQUENCE) ---- [UNK] ----PATH: KillRequest->protocolIEs->WarningAreaList->trackingAreaListforWarning->[item]
+                    pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: KillRequest->protocolIEs->WarningAreaList->trackingAreaListforWarning->[item]->pLMNidentity
+                    tAC : (TAC) ---- (PRIMITIVE) ---- [M] ----PATH: KillRequest->protocolIEs->WarningAreaList->trackingAreaListforWarning->[item]->tAC
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: KillRequest->protocolIEs->WarningAreaList->trackingAreaListforWarning->[item]->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: KillRequest->protocolIEs->WarningAreaList->trackingAreaListforWarning->[item]->iE-Extensions->...
+            emergencyAreaIDList : (EmergencyAreaIDList) ---- (SEQUENCE-OF) ---- [M] ----PATH: KillRequest->protocolIEs->WarningAreaList->emergencyAreaIDList
+                [item] : (EmergencyAreaID) ---- (PRIMITIVE) ---- [UNK] ----PATH: KillRequest->protocolIEs->WarningAreaList->emergencyAreaIDList->[item]
+        KillAllWarningMessages : (KillAllWarningMessages) ---- (ENUMERATED) ---- [O] ----PATH: KillRequest->protocolIEs->KillAllWarningMessages
+            true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: KillRequest->protocolIEs->KillAllWarningMessages->true
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: KillRequest->protocolIEs->...

@@ -1,0 +1,5 @@
+RRCConnectionReconfigurationComplete : (RRCConnectionReconfigurationComplete) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCConnectionReconfigurationComplete
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionReconfigurationComplete->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCConnectionReconfigurationComplete->criticalExtensions
+        rrcConnectionReconfigurationComplete-r8 : (RRCConnectionReconfigurationComplete-r8-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionReconfigurationComplete->criticalExtensions->rrcConnectionReconfigurationComplete-r8
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionReconfigurationComplete->criticalExtensions->criticalExtensionsFuture

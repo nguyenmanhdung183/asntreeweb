@@ -1,0 +1,7 @@
+GNBDUStatusIndication : (GNBDUStatusIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: GNBDUStatusIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: GNBDUStatusIndication->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: GNBDUStatusIndication->protocolIEs->TransactionID
+        GNBDUOverloadInformation : (GNBDUOverloadInformation) ---- (ENUMERATED) ---- [M] ----PATH: GNBDUStatusIndication->protocolIEs->GNBDUOverloadInformation
+            overloaded : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: GNBDUStatusIndication->protocolIEs->GNBDUOverloadInformation->overloaded
+            not-overloaded : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: GNBDUStatusIndication->protocolIEs->GNBDUOverloadInformation->not-overloaded
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: GNBDUStatusIndication->protocolIEs->...

@@ -1,0 +1,12 @@
+UERadioCapabilityInfoIndication : (UERadioCapabilityInfoIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: UERadioCapabilityInfoIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: UERadioCapabilityInfoIndication->protocolIEs
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioCapabilityInfoIndication->protocolIEs->AMF-UE-NGAP-ID
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioCapabilityInfoIndication->protocolIEs->RAN-UE-NGAP-ID
+        UERadioCapability : (UERadioCapability) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioCapabilityInfoIndication->protocolIEs->UERadioCapability
+        UERadioCapabilityForPaging : (UERadioCapabilityForPaging) ---- (SEQUENCE) ---- [O] ----PATH: UERadioCapabilityInfoIndication->protocolIEs->UERadioCapabilityForPaging
+            TS : (13 8 413 V16.2.0   uERadioCapabilityForPagingOfNR   UERadioCapabilityForPagingOfNR) ---- (PRIMITIVE) ---- [O] ----PATH: UERadioCapabilityInfoIndication->protocolIEs->UERadioCapabilityForPaging->TS
+            uERadioCapabilityForPagingOfEUTRA : (UERadioCapabilityForPagingOfEUTRA) ---- (PRIMITIVE) ---- [O] ----PATH: UERadioCapabilityInfoIndication->protocolIEs->UERadioCapabilityForPaging->uERadioCapabilityForPagingOfEUTRA
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: UERadioCapabilityInfoIndication->protocolIEs->UERadioCapabilityForPaging->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UERadioCapabilityInfoIndication->protocolIEs->UERadioCapabilityForPaging->iE-Extensions->...
+        UERadioCapability : (UERadioCapability) ---- (PRIMITIVE) ---- [O] ----PATH: UERadioCapabilityInfoIndication->protocolIEs->UERadioCapability
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UERadioCapabilityInfoIndication->protocolIEs->...

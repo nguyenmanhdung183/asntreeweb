@@ -1,0 +1,22 @@
+UplinkS1cdma2000tunnelling : (UplinkS1cdma2000tunnelling) ---- (SEQUENCE) ---- [UNK] ----PATH: UplinkS1cdma2000tunnelling
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs
+        MME-UE-S1AP-ID : (MME-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->MME-UE-S1AP-ID
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->ENB-UE-S1AP-ID
+        Cdma2000RATType : (Cdma2000RATType) ---- (ENUMERATED) ---- [M] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->Cdma2000RATType
+            hRPD : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->Cdma2000RATType->hRPD
+            onexRTT : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->Cdma2000RATType->onexRTT
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->Cdma2000RATType->...
+        Cdma2000SectorID : (Cdma2000SectorID) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->Cdma2000SectorID
+        Cdma2000HORequiredIndication : (Cdma2000HORequiredIndication) ---- (ENUMERATED) ---- [O] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->Cdma2000HORequiredIndication
+            true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->Cdma2000HORequiredIndication->true
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->Cdma2000HORequiredIndication->...
+        Cdma2000OneXSRVCCInfo : (Cdma2000OneXSRVCCInfo) ---- (SEQUENCE) ---- [O] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->Cdma2000OneXSRVCCInfo
+            cdma2000OneXMEID : (Cdma2000OneXMEID) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->Cdma2000OneXSRVCCInfo->cdma2000OneXMEID
+            cdma2000OneXMSI : (Cdma2000OneXMSI) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->Cdma2000OneXSRVCCInfo->cdma2000OneXMSI
+            cdma2000OneXPilot : (Cdma2000OneXPilot) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->Cdma2000OneXSRVCCInfo->cdma2000OneXPilot
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->Cdma2000OneXSRVCCInfo->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->Cdma2000OneXSRVCCInfo->iE-Extensions->...
+        Cdma2000OneXRAND : (Cdma2000OneXRAND) ---- (PRIMITIVE) ---- [O] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->Cdma2000OneXRAND
+        Cdma2000PDU : (Cdma2000PDU) ---- (PRIMITIVE) ---- [M] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->Cdma2000PDU
+        EUTRANRoundTripDelayEstimationInfo : (EUTRANRoundTripDelayEstimationInfo) ---- (PRIMITIVE) ---- [O] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->EUTRANRoundTripDelayEstimationInfo
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UplinkS1cdma2000tunnelling->protocolIEs->...

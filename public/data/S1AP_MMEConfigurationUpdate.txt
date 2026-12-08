@@ -1,0 +1,21 @@
+MMEConfigurationUpdate : (MMEConfigurationUpdate) ---- (SEQUENCE) ---- [UNK] ----PATH: MMEConfigurationUpdate
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: MMEConfigurationUpdate->protocolIEs
+        MMEname : (MMEname) ---- (PRIMITIVE) ---- [O] ----PATH: MMEConfigurationUpdate->protocolIEs->MMEname
+        ServedGUMMEIs : (ServedGUMMEIs) ---- (SEQUENCE-OF) ---- [O] ----PATH: MMEConfigurationUpdate->protocolIEs->ServedGUMMEIs
+            [item] : (ServedGUMMEIsItem) ---- (SEQUENCE) ---- [UNK] ----PATH: MMEConfigurationUpdate->protocolIEs->ServedGUMMEIs->[item]
+                servedPLMNs : (ServedPLMNs) ---- (SEQUENCE-OF) ---- [M] ----PATH: MMEConfigurationUpdate->protocolIEs->ServedGUMMEIs->[item]->servedPLMNs
+                    [item] : (PLMNidentity) ---- (PRIMITIVE) ---- [UNK] ----PATH: MMEConfigurationUpdate->protocolIEs->ServedGUMMEIs->[item]->servedPLMNs->[item]
+                servedGroupIDs : (ServedGroupIDs) ---- (SEQUENCE-OF) ---- [M] ----PATH: MMEConfigurationUpdate->protocolIEs->ServedGUMMEIs->[item]->servedGroupIDs
+                    [item] : (MME-Group-ID) ---- (PRIMITIVE) ---- [UNK] ----PATH: MMEConfigurationUpdate->protocolIEs->ServedGUMMEIs->[item]->servedGroupIDs->[item]
+                servedMMECs : (ServedMMECs) ---- (SEQUENCE-OF) ---- [M] ----PATH: MMEConfigurationUpdate->protocolIEs->ServedGUMMEIs->[item]->servedMMECs
+                    [item] : (MME-Code) ---- (PRIMITIVE) ---- [UNK] ----PATH: MMEConfigurationUpdate->protocolIEs->ServedGUMMEIs->[item]->servedMMECs->[item]
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: MMEConfigurationUpdate->protocolIEs->ServedGUMMEIs->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: MMEConfigurationUpdate->protocolIEs->ServedGUMMEIs->[item]->iE-Extensions->...
+        RelativeMMECapacity : (RelativeMMECapacity) ---- (PRIMITIVE) ---- [O] ----PATH: MMEConfigurationUpdate->protocolIEs->RelativeMMECapacity
+        ServedDCNs : (ServedDCNs) ---- (SEQUENCE-OF) ---- [O] ----PATH: MMEConfigurationUpdate->protocolIEs->ServedDCNs
+            [item] : (ServedDCNsItem) ---- (SEQUENCE) ---- [UNK] ----PATH: MMEConfigurationUpdate->protocolIEs->ServedDCNs->[item]
+                dCN-ID : (DCN-ID) ---- (PRIMITIVE) ---- [M] ----PATH: MMEConfigurationUpdate->protocolIEs->ServedDCNs->[item]->dCN-ID
+                relativeDCNCapacity : (RelativeMMECapacity) ---- (PRIMITIVE) ---- [M] ----PATH: MMEConfigurationUpdate->protocolIEs->ServedDCNs->[item]->relativeDCNCapacity
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: MMEConfigurationUpdate->protocolIEs->ServedDCNs->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: MMEConfigurationUpdate->protocolIEs->ServedDCNs->[item]->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: MMEConfigurationUpdate->protocolIEs->...

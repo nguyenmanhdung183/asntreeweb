@@ -1,0 +1,13 @@
+RRCConnectionResumeComplete-NB : (RRCConnectionResumeComplete-NB) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCConnectionResumeComplete-NB
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionResumeComplete-NB->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCConnectionResumeComplete-NB->criticalExtensions
+        rrcConnectionResumeComplete-r13 : (RRCConnectionResumeComplete-NB-r13-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionResumeComplete-NB->criticalExtensions->rrcConnectionResumeComplete-r13
+            selectedPLMN-Identity-r13 : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: RRCConnectionResumeComplete-NB->criticalExtensions->rrcConnectionResumeComplete-r13->selectedPLMN-Identity-r13
+            dedicatedInfoNAS-r13 : (DedicatedInfoNAS) ---- (PRIMITIVE) ---- [O] ----PATH: RRCConnectionResumeComplete-NB->criticalExtensions->rrcConnectionResumeComplete-r13->dedicatedInfoNAS-r13
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: RRCConnectionResumeComplete-NB->criticalExtensions->rrcConnectionResumeComplete-r13->lateNonCriticalExtension
+            nonCriticalExtension : (RRCConnectionResumeComplete-NB-v1470-IEs) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionResumeComplete-NB->criticalExtensions->rrcConnectionResumeComplete-r13->nonCriticalExtension
+                measResultServCell-r14 : (MeasResultServCell-NB-r14) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionResumeComplete-NB->criticalExtensions->rrcConnectionResumeComplete-r13->nonCriticalExtension->measResultServCell-r14
+                    nrsrpResult-r14 : (NRSRP-Range-NB-r14) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionResumeComplete-NB->criticalExtensions->rrcConnectionResumeComplete-r13->nonCriticalExtension->measResultServCell-r14->nrsrpResult-r14
+                    nrsrqResult-r14 : (NRSRQ-Range-NB-r14) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionResumeComplete-NB->criticalExtensions->rrcConnectionResumeComplete-r13->nonCriticalExtension->measResultServCell-r14->nrsrqResult-r14
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionResumeComplete-NB->criticalExtensions->rrcConnectionResumeComplete-r13->nonCriticalExtension->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionResumeComplete-NB->criticalExtensions->criticalExtensionsFuture

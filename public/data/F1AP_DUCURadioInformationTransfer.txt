@@ -1,0 +1,24 @@
+DUCURadioInformationTransfer : (DUCURadioInformationTransfer) ---- (SEQUENCE) ---- [UNK] ----PATH: DUCURadioInformationTransfer
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: DUCURadioInformationTransfer->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: DUCURadioInformationTransfer->protocolIEs->TransactionID
+        DUCURadioInformationType : (DUCURadioInformationType) ---- (CHOICE) ---- [M] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType
+            rIM : (DUCURIMInformation) ---- (SEQUENCE) ---- [M] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM
+                victimgNBSetID : (GNBSetID) ---- (PRIMITIVE) ---- [M] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM->victimgNBSetID
+                rIMRSDetectionStatus : (RIMRSDetectionStatus) ---- (ENUMERATED) ---- [M] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM->rIMRSDetectionStatus
+                    rs-detected : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM->rIMRSDetectionStatus->rs-detected
+                    rs-disappeared : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM->rIMRSDetectionStatus->rs-disappeared
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM->rIMRSDetectionStatus->...
+                aggressorCellList : (AggressorCellList) ---- (SEQUENCE-OF) ---- [M] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM->aggressorCellList
+                    [item] : (AggressorCellList-Item) ---- (SEQUENCE) ---- [UNK] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM->aggressorCellList->[item]
+                        aggressorCell-ID : (NRCGI) ---- (SEQUENCE) ---- [M] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM->aggressorCellList->[item]->aggressorCell-ID
+                            pLMN-Identity : (PLMN-Identity) ---- (PRIMITIVE) ---- [M] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM->aggressorCellList->[item]->aggressorCell-ID->pLMN-Identity
+                            nRCellIdentity : (NRCellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM->aggressorCellList->[item]->aggressorCell-ID->nRCellIdentity
+                            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM->aggressorCellList->[item]->aggressorCell-ID->iE-Extensions
+                                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM->aggressorCellList->[item]->aggressorCell-ID->iE-Extensions->...
+                        iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM->aggressorCellList->[item]->iE-Extensions
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM->aggressorCellList->[item]->iE-Extensions->...
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->rIM->iE-Extensions->...
+            choice-extension : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->choice-extension
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DUCURadioInformationTransfer->protocolIEs->DUCURadioInformationType->choice-extension->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: DUCURadioInformationTransfer->protocolIEs->...

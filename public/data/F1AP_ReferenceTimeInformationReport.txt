@@ -1,0 +1,12 @@
+ReferenceTimeInformationReport : (ReferenceTimeInformationReport) ---- (SEQUENCE) ---- [UNK] ----PATH: ReferenceTimeInformationReport
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: ReferenceTimeInformationReport->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: ReferenceTimeInformationReport->protocolIEs->TransactionID
+        TimeReferenceInformation : (TimeReferenceInformation) ---- (SEQUENCE) ---- [M] ----PATH: ReferenceTimeInformationReport->protocolIEs->TimeReferenceInformation
+            referenceTime : (ReferenceTime) ---- (PRIMITIVE) ---- [M] ----PATH: ReferenceTimeInformationReport->protocolIEs->TimeReferenceInformation->referenceTime
+            referenceSFN : (ReferenceSFN) ---- (PRIMITIVE) ---- [M] ----PATH: ReferenceTimeInformationReport->protocolIEs->TimeReferenceInformation->referenceSFN
+            uncertainty : (Uncertainty) ---- (PRIMITIVE) ---- [M] ----PATH: ReferenceTimeInformationReport->protocolIEs->TimeReferenceInformation->uncertainty
+            timeInformationType : (TimeInformationType) ---- (ENUMERATED) ---- [M] ----PATH: ReferenceTimeInformationReport->protocolIEs->TimeReferenceInformation->timeInformationType
+                localClock : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ReferenceTimeInformationReport->protocolIEs->TimeReferenceInformation->timeInformationType->localClock
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ReferenceTimeInformationReport->protocolIEs->TimeReferenceInformation->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ReferenceTimeInformationReport->protocolIEs->TimeReferenceInformation->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ReferenceTimeInformationReport->protocolIEs->...

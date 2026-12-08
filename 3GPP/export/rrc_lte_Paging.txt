@@ -1,0 +1,14 @@
+Paging : (Paging) ---- (SEQUENCE) ---- [UNK] ----PATH: Paging
+    pagingRecordList : (PagingRecordList) ---- (SEQUENCE-OF) ---- [O] ----PATH: Paging->pagingRecordList
+        [item] : (PagingRecord) ---- (SEQUENCE) ---- [UNK] ----PATH: Paging->pagingRecordList->[item]
+            ue-Identity : (PagingUE-Identity) ---- (CHOICE) ---- [M] ----PATH: Paging->pagingRecordList->[item]->ue-Identity
+                s-TMSI : (S-TMSI) ---- (SEQUENCE) ---- [M] ----PATH: Paging->pagingRecordList->[item]->ue-Identity->s-TMSI
+                    mmec : (MMEC) ---- (PRIMITIVE) ---- [M] ----PATH: Paging->pagingRecordList->[item]->ue-Identity->s-TMSI->mmec
+                    m-TMSI : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: Paging->pagingRecordList->[item]->ue-Identity->s-TMSI->m-TMSI
+                imsi : (IMSI) ---- (SEQUENCE-OF) ---- [M] ----PATH: Paging->pagingRecordList->[item]->ue-Identity->imsi
+                    [item] : (IMSI-Digit) ---- (PRIMITIVE) ---- [UNK] ----PATH: Paging->pagingRecordList->[item]->ue-Identity->imsi->[item]
+                ng-5G-S-TMSI-r15 : (NG-5G-S-TMSI-r15) ---- (PRIMITIVE) ---- [M] ----PATH: Paging->pagingRecordList->[item]->ue-Identity->ng-5G-S-TMSI-r15
+                i-RNTI-r15 : (I-RNTI-r15) ---- (PRIMITIVE) ---- [M] ----PATH: Paging->pagingRecordList->[item]->ue-Identity->i-RNTI-r15
+            cn-Domain : (ENUMERATED) ---- (ENUMERATED) ---- [M] ----PATH: Paging->pagingRecordList->[item]->cn-Domain
+                ps : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->pagingRecordList->[item]->cn-Domain->ps
+                cs : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: Paging->pagingRecordList->[item]->cn-Domain->cs

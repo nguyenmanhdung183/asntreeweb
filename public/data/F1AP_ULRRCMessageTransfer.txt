@@ -1,0 +1,9 @@
+ULRRCMessageTransfer : (ULRRCMessageTransfer) ---- (SEQUENCE) ---- [UNK] ----PATH: ULRRCMessageTransfer
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: ULRRCMessageTransfer->protocolIEs
+        GNB-CU-UE-F1AP-ID : (GNB-CU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: ULRRCMessageTransfer->protocolIEs->GNB-CU-UE-F1AP-ID
+        GNB-DU-UE-F1AP-ID : (GNB-DU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: ULRRCMessageTransfer->protocolIEs->GNB-DU-UE-F1AP-ID
+        SRBID : (SRBID) ---- (PRIMITIVE) ---- [M] ----PATH: ULRRCMessageTransfer->protocolIEs->SRBID
+        RRCContainer : (RRCContainer) ---- (PRIMITIVE) ---- [M] ----PATH: ULRRCMessageTransfer->protocolIEs->RRCContainer
+        PLMN-Identity : (PLMN-Identity) ---- (PRIMITIVE) ---- [O] ----PATH: ULRRCMessageTransfer->protocolIEs->PLMN-Identity
+        GNB-DU-UE-F1AP-ID : (GNB-DU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [O] ----PATH: ULRRCMessageTransfer->protocolIEs->GNB-DU-UE-F1AP-ID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ULRRCMessageTransfer->protocolIEs->...

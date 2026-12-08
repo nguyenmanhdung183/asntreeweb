@@ -1,0 +1,12 @@
+MBMSCountingRequest-r10 : (MBMSCountingRequest-r10) ---- (SEQUENCE) ---- [UNK] ----PATH: MBMSCountingRequest-r10
+    countingRequestList-r10 : (CountingRequestList-r10) ---- (SEQUENCE-OF) ---- [M] ----PATH: MBMSCountingRequest-r10->countingRequestList-r10
+        [item] : (CountingRequestInfo-r10) ---- (SEQUENCE) ---- [UNK] ----PATH: MBMSCountingRequest-r10->countingRequestList-r10->[item]
+            tmgi-r10 : (TMGI-r9) ---- (SEQUENCE) ---- [M] ----PATH: MBMSCountingRequest-r10->countingRequestList-r10->[item]->tmgi-r10
+                plmn-Id-r9 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: MBMSCountingRequest-r10->countingRequestList-r10->[item]->tmgi-r10->plmn-Id-r9
+                    plmn-Index-r9 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: MBMSCountingRequest-r10->countingRequestList-r10->[item]->tmgi-r10->plmn-Id-r9->plmn-Index-r9
+                    explicitValue-r9 : (PLMN-Identity) ---- (SEQUENCE) ---- [M] ----PATH: MBMSCountingRequest-r10->countingRequestList-r10->[item]->tmgi-r10->plmn-Id-r9->explicitValue-r9
+                        mcc : (MCC) ---- (SEQUENCE-OF) ---- [O] ----PATH: MBMSCountingRequest-r10->countingRequestList-r10->[item]->tmgi-r10->plmn-Id-r9->explicitValue-r9->mcc
+                            [item] : (MCC-MNC-Digit) ---- (PRIMITIVE) ---- [UNK] ----PATH: MBMSCountingRequest-r10->countingRequestList-r10->[item]->tmgi-r10->plmn-Id-r9->explicitValue-r9->mcc->[item]
+                serviceId-r9 : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: MBMSCountingRequest-r10->countingRequestList-r10->[item]->tmgi-r10->serviceId-r9
+    lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: MBMSCountingRequest-r10->lateNonCriticalExtension
+    nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: MBMSCountingRequest-r10->nonCriticalExtension

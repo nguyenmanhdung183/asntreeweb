@@ -1,0 +1,10 @@
+PositioningDeactivation : (PositioningDeactivation) ---- (SEQUENCE) ---- [UNK] ----PATH: PositioningDeactivation
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: PositioningDeactivation->protocolIEs
+        GNB-CU-UE-F1AP-ID : (GNB-CU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: PositioningDeactivation->protocolIEs->GNB-CU-UE-F1AP-ID
+        GNB-DU-UE-F1AP-ID : (GNB-DU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: PositioningDeactivation->protocolIEs->GNB-DU-UE-F1AP-ID
+        AbortTransmission : (AbortTransmission) ---- (CHOICE) ---- [M] ----PATH: PositioningDeactivation->protocolIEs->AbortTransmission
+            sRSResourceSetID : (SRSResourceSetID) ---- (PRIMITIVE) ---- [M] ----PATH: PositioningDeactivation->protocolIEs->AbortTransmission->sRSResourceSetID
+            releaseALL : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: PositioningDeactivation->protocolIEs->AbortTransmission->releaseALL
+            choice-extension : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: PositioningDeactivation->protocolIEs->AbortTransmission->choice-extension
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PositioningDeactivation->protocolIEs->AbortTransmission->choice-extension->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PositioningDeactivation->protocolIEs->...

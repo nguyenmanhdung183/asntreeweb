@@ -1,0 +1,7 @@
+SecurityModeFailure : (SecurityModeFailure) ---- (SEQUENCE) ---- [UNK] ----PATH: SecurityModeFailure
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: SecurityModeFailure->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: SecurityModeFailure->criticalExtensions
+        securityModeFailure : (SecurityModeFailure-IEs) ---- (SEQUENCE) ---- [M] ----PATH: SecurityModeFailure->criticalExtensions->securityModeFailure
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: SecurityModeFailure->criticalExtensions->securityModeFailure->lateNonCriticalExtension
+            nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: SecurityModeFailure->criticalExtensions->securityModeFailure->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: SecurityModeFailure->criticalExtensions->criticalExtensionsFuture

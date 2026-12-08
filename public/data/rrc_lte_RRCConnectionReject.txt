@@ -1,0 +1,13 @@
+RRCConnectionReject : (RRCConnectionReject) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCConnectionReject
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCConnectionReject->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCConnectionReject->criticalExtensions->c1
+            rrcConnectionReject-r8 : (RRCConnectionReject-r8-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionReject->criticalExtensions->c1->rrcConnectionReject-r8
+                waitTime : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionReject->criticalExtensions->c1->rrcConnectionReject-r8->waitTime
+                nonCriticalExtension : (RRCConnectionReject-v8a0-IEs) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionReject->criticalExtensions->c1->rrcConnectionReject-r8->nonCriticalExtension
+                    lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: RRCConnectionReject->criticalExtensions->c1->rrcConnectionReject-r8->nonCriticalExtension->lateNonCriticalExtension
+                    nonCriticalExtension : (RRCConnectionReject-v1020-IEs) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionReject->criticalExtensions->c1->rrcConnectionReject-r8->nonCriticalExtension->nonCriticalExtension
+                        extendedWaitTime-r10 : (INTEGER) ---- (PRIMITIVE) ---- [O] ----PATH: RRCConnectionReject->criticalExtensions->c1->rrcConnectionReject-r8->nonCriticalExtension->nonCriticalExtension->extendedWaitTime-r10
+            spare3 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionReject->criticalExtensions->c1->spare3
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionReject->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionReject->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionReject->criticalExtensions->criticalExtensionsFuture

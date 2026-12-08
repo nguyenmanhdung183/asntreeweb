@@ -1,0 +1,5 @@
+RRCEarlyDataComplete-r15 : (RRCEarlyDataComplete-r15) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCEarlyDataComplete-r15
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCEarlyDataComplete-r15->criticalExtensions
+        rrcEarlyDataComplete-r15 : (RRCEarlyDataComplete-r15-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCEarlyDataComplete-r15->criticalExtensions->rrcEarlyDataComplete-r15
+            dedicatedInfoNAS-r15 : (DedicatedInfoNAS) ---- (PRIMITIVE) ---- [O] ----PATH: RRCEarlyDataComplete-r15->criticalExtensions->rrcEarlyDataComplete-r15->dedicatedInfoNAS-r15
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCEarlyDataComplete-r15->criticalExtensions->criticalExtensionsFuture

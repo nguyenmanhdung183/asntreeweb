@@ -1,0 +1,9 @@
+RetrieveUEInformation : (RetrieveUEInformation) ---- (SEQUENCE) ---- [UNK] ----PATH: RetrieveUEInformation
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: RetrieveUEInformation->protocolIEs
+        FiveG-S-TMSI : (FiveG-S-TMSI) ---- (SEQUENCE) ---- [M] ----PATH: RetrieveUEInformation->protocolIEs->FiveG-S-TMSI
+            aMFSetID : (AMFSetID) ---- (PRIMITIVE) ---- [M] ----PATH: RetrieveUEInformation->protocolIEs->FiveG-S-TMSI->aMFSetID
+            aMFPointer : (AMFPointer) ---- (PRIMITIVE) ---- [M] ----PATH: RetrieveUEInformation->protocolIEs->FiveG-S-TMSI->aMFPointer
+            fiveG-TMSI : (FiveG-TMSI) ---- (PRIMITIVE) ---- [M] ----PATH: RetrieveUEInformation->protocolIEs->FiveG-S-TMSI->fiveG-TMSI
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: RetrieveUEInformation->protocolIEs->FiveG-S-TMSI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RetrieveUEInformation->protocolIEs->FiveG-S-TMSI->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RetrieveUEInformation->protocolIEs->...

@@ -1,0 +1,15 @@
+CUDURadioInformationTransfer : (CUDURadioInformationTransfer) ---- (SEQUENCE) ---- [UNK] ----PATH: CUDURadioInformationTransfer
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: CUDURadioInformationTransfer->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: CUDURadioInformationTransfer->protocolIEs->TransactionID
+        CUDURadioInformationType : (CUDURadioInformationType) ---- (CHOICE) ---- [M] ----PATH: CUDURadioInformationTransfer->protocolIEs->CUDURadioInformationType
+            rIM : (CUDURIMInformation) ---- (SEQUENCE) ---- [M] ----PATH: CUDURadioInformationTransfer->protocolIEs->CUDURadioInformationType->rIM
+                victimgNBSetID : (GNBSetID) ---- (PRIMITIVE) ---- [M] ----PATH: CUDURadioInformationTransfer->protocolIEs->CUDURadioInformationType->rIM->victimgNBSetID
+                rIMRSDetectionStatus : (RIMRSDetectionStatus) ---- (ENUMERATED) ---- [M] ----PATH: CUDURadioInformationTransfer->protocolIEs->CUDURadioInformationType->rIM->rIMRSDetectionStatus
+                    rs-detected : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: CUDURadioInformationTransfer->protocolIEs->CUDURadioInformationType->rIM->rIMRSDetectionStatus->rs-detected
+                    rs-disappeared : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: CUDURadioInformationTransfer->protocolIEs->CUDURadioInformationType->rIM->rIMRSDetectionStatus->rs-disappeared
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: CUDURadioInformationTransfer->protocolIEs->CUDURadioInformationType->rIM->rIMRSDetectionStatus->...
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: CUDURadioInformationTransfer->protocolIEs->CUDURadioInformationType->rIM->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: CUDURadioInformationTransfer->protocolIEs->CUDURadioInformationType->rIM->iE-Extensions->...
+            choice-extension : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: CUDURadioInformationTransfer->protocolIEs->CUDURadioInformationType->choice-extension
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: CUDURadioInformationTransfer->protocolIEs->CUDURadioInformationType->choice-extension->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: CUDURadioInformationTransfer->protocolIEs->...

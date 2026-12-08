@@ -1,0 +1,69 @@
+PWSRestartIndication : (PWSRestartIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: PWSRestartIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: PWSRestartIndication->protocolIEs
+        CellIDListForRestart : (CellIDListForRestart) ---- (CHOICE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->CellIDListForRestart
+            eUTRA-CGIListforRestart : (EUTRA-CGIList) ---- (SEQUENCE-OF) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->CellIDListForRestart->eUTRA-CGIListforRestart
+                [item] : (EUTRA-CGI) ---- (SEQUENCE) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->CellIDListForRestart->eUTRA-CGIListforRestart->[item]
+                    pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->CellIDListForRestart->eUTRA-CGIListforRestart->[item]->pLMNIdentity
+                    eUTRACellIdentity : (EUTRACellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->CellIDListForRestart->eUTRA-CGIListforRestart->[item]->eUTRACellIdentity
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSRestartIndication->protocolIEs->CellIDListForRestart->eUTRA-CGIListforRestart->[item]->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->CellIDListForRestart->eUTRA-CGIListforRestart->[item]->iE-Extensions->...
+            nR-CGIListforRestart : (NR-CGIList) ---- (SEQUENCE-OF) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->CellIDListForRestart->nR-CGIListforRestart
+                [item] : (NR-CGI) ---- (SEQUENCE) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->CellIDListForRestart->nR-CGIListforRestart->[item]
+                    pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->CellIDListForRestart->nR-CGIListforRestart->[item]->pLMNIdentity
+                    nRCellIdentity : (NRCellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->CellIDListForRestart->nR-CGIListforRestart->[item]->nRCellIdentity
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSRestartIndication->protocolIEs->CellIDListForRestart->nR-CGIListforRestart->[item]->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->CellIDListForRestart->nR-CGIListforRestart->[item]->iE-Extensions->...
+            choice-Extensions : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->CellIDListForRestart->choice-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->CellIDListForRestart->choice-Extensions->...
+        GlobalRANNodeID : (GlobalRANNodeID) ---- (CHOICE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID
+            globalGNB-ID : (GlobalGNB-ID) ---- (SEQUENCE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->globalGNB-ID
+                pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->globalGNB-ID->pLMNIdentity
+                gNB-ID : (GNB-ID) ---- (CHOICE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->globalGNB-ID->gNB-ID
+                    gNB-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->globalGNB-ID->gNB-ID->gNB-ID
+                    choice-Extensions : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->globalGNB-ID->gNB-ID->choice-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->globalGNB-ID->gNB-ID->choice-Extensions->...
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->globalGNB-ID->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->globalGNB-ID->iE-Extensions->...
+            globalN3IWF-ID : (GlobalN3IWF-ID) ---- (SEQUENCE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->globalN3IWF-ID
+                pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->globalN3IWF-ID->pLMNIdentity
+                n3IWF-ID : (N3IWF-ID) ---- (CHOICE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->globalN3IWF-ID->n3IWF-ID
+                    n3IWF-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->globalN3IWF-ID->n3IWF-ID->n3IWF-ID
+                    choice-Extensions : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->globalN3IWF-ID->n3IWF-ID->choice-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->globalN3IWF-ID->n3IWF-ID->choice-Extensions->...
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->globalN3IWF-ID->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->globalN3IWF-ID->iE-Extensions->...
+            choice-Extensions : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions
+                GlobalTNGF-ID : (GlobalTNGF-ID) ---- (SEQUENCE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTNGF-ID
+                    pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTNGF-ID->pLMNIdentity
+                    tNGF-ID : (TNGF-ID) ---- (CHOICE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTNGF-ID->tNGF-ID
+                        tNGF-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTNGF-ID->tNGF-ID->tNGF-ID
+                        choice-Extensions : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTNGF-ID->tNGF-ID->choice-Extensions
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTNGF-ID->tNGF-ID->choice-Extensions->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTNGF-ID->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTNGF-ID->iE-Extensions->...
+                GlobalTWIF-ID : (GlobalTWIF-ID) ---- (SEQUENCE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTWIF-ID
+                    pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTWIF-ID->pLMNIdentity
+                    tWIF-ID : (TWIF-ID) ---- (CHOICE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTWIF-ID->tWIF-ID
+                        tWIF-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTWIF-ID->tWIF-ID->tWIF-ID
+                        choice-Extensions : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTWIF-ID->tWIF-ID->choice-Extensions
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTWIF-ID->tWIF-ID->choice-Extensions->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTWIF-ID->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalTWIF-ID->iE-Extensions->...
+                GlobalW-AGF-ID : (GlobalW-AGF-ID) ---- (SEQUENCE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalW-AGF-ID
+                    pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalW-AGF-ID->pLMNIdentity
+                    w-AGF-ID : (W-AGF-ID) ---- (CHOICE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalW-AGF-ID->w-AGF-ID
+                        w-AGF-ID : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalW-AGF-ID->w-AGF-ID->w-AGF-ID
+                        choice-Extensions : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalW-AGF-ID->w-AGF-ID->choice-Extensions
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalW-AGF-ID->w-AGF-ID->choice-Extensions->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalW-AGF-ID->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->GlobalW-AGF-ID->iE-Extensions->...
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->GlobalRANNodeID->choice-Extensions->...
+        TAIListForRestart : (TAIListForRestart) ---- (SEQUENCE-OF) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->TAIListForRestart
+            [item] : (TAI) ---- (SEQUENCE) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->TAIListForRestart->[item]
+                pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->TAIListForRestart->[item]->pLMNIdentity
+                tAC : (TAC) ---- (PRIMITIVE) ---- [M] ----PATH: PWSRestartIndication->protocolIEs->TAIListForRestart->[item]->tAC
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PWSRestartIndication->protocolIEs->TAIListForRestart->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->TAIListForRestart->[item]->iE-Extensions->...
+        EmergencyAreaIDListForRestart : (EmergencyAreaIDListForRestart) ---- (SEQUENCE-OF) ---- [O] ----PATH: PWSRestartIndication->protocolIEs->EmergencyAreaIDListForRestart
+            [item] : (EmergencyAreaID) ---- (PRIMITIVE) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->EmergencyAreaIDListForRestart->[item]
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PWSRestartIndication->protocolIEs->...

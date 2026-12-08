@@ -1,0 +1,11 @@
+UECapabilityInfoIndication : (UECapabilityInfoIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: UECapabilityInfoIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: UECapabilityInfoIndication->protocolIEs
+        MME-UE-S1AP-ID : (MME-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityInfoIndication->protocolIEs->MME-UE-S1AP-ID
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityInfoIndication->protocolIEs->ENB-UE-S1AP-ID
+        UERadioCapability : (UERadioCapability) ---- (PRIMITIVE) ---- [M] ----PATH: UECapabilityInfoIndication->protocolIEs->UERadioCapability
+        UERadioCapabilityForPaging : (UERadioCapabilityForPaging) ---- (PRIMITIVE) ---- [O] ----PATH: UECapabilityInfoIndication->protocolIEs->UERadioCapabilityForPaging
+        UE-Application-Layer-Measurement-Capability : (UE-Application-Layer-Measurement-Capability) ---- (PRIMITIVE) ---- [O] ----PATH: UECapabilityInfoIndication->protocolIEs->UE-Application-Layer-Measurement-Capability
+        LTE-M-Indication : (LTE-M-Indication) ---- (ENUMERATED) ---- [O] ----PATH: UECapabilityInfoIndication->protocolIEs->LTE-M-Indication
+            lte-m : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UECapabilityInfoIndication->protocolIEs->LTE-M-Indication->lte-m
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UECapabilityInfoIndication->protocolIEs->LTE-M-Indication->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UECapabilityInfoIndication->protocolIEs->...

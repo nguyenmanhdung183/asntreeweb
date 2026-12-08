@@ -1,0 +1,17 @@
+UERadioPagingInformation : (UERadioPagingInformation) ---- (SEQUENCE) ---- [UNK] ----PATH: UERadioPagingInformation
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UERadioPagingInformation->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UERadioPagingInformation->criticalExtensions->c1
+            ueRadioPagingInformation-r12 : (UERadioPagingInformation-r12-IEs) ---- (SEQUENCE) ---- [M] ----PATH: UERadioPagingInformation->criticalExtensions->c1->ueRadioPagingInformation-r12
+                ue-RadioPagingInfo-r12 : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioPagingInformation->criticalExtensions->c1->ueRadioPagingInformation-r12->ue-RadioPagingInfo-r12
+                nonCriticalExtension : (UERadioPagingInformation-v1310-IEs) ---- (SEQUENCE) ---- [O] ----PATH: UERadioPagingInformation->criticalExtensions->c1->ueRadioPagingInformation-r12->nonCriticalExtension
+                    supportedBandListEUTRAForPaging-r13 : (SEQUENCE) ---- (SEQUENCE-OF) ---- [O] ----PATH: UERadioPagingInformation->criticalExtensions->c1->ueRadioPagingInformation-r12->nonCriticalExtension->supportedBandListEUTRAForPaging-r13
+                        [item] : (FreqBandIndicator-r11) ---- (PRIMITIVE) ---- [UNK] ----PATH: UERadioPagingInformation->criticalExtensions->c1->ueRadioPagingInformation-r12->nonCriticalExtension->supportedBandListEUTRAForPaging-r13->[item]
+                    nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: UERadioPagingInformation->criticalExtensions->c1->ueRadioPagingInformation-r12->nonCriticalExtension->nonCriticalExtension
+            spare7 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioPagingInformation->criticalExtensions->c1->spare7
+            spare6 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioPagingInformation->criticalExtensions->c1->spare6
+            spare5 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioPagingInformation->criticalExtensions->c1->spare5
+            spare4 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioPagingInformation->criticalExtensions->c1->spare4
+            spare3 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioPagingInformation->criticalExtensions->c1->spare3
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioPagingInformation->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioPagingInformation->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: UERadioPagingInformation->criticalExtensions->criticalExtensionsFuture

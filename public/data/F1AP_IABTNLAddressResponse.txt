@@ -1,0 +1,21 @@
+IABTNLAddressResponse : (IABTNLAddressResponse) ---- (SEQUENCE) ---- [UNK] ----PATH: IABTNLAddressResponse
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: IABTNLAddressResponse->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: IABTNLAddressResponse->protocolIEs->TransactionID
+        IAB-Allocated-TNL-Address-List : (IAB-Allocated-TNL-Address-List) ---- (SEQUENCE-OF) ---- [M] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List
+            [item] : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [UNK] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List->[item]
+                IAB-Allocated-TNL-Address-Item : (IAB-Allocated-TNL-Address-Item) ---- (SEQUENCE) ---- [M] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List->[item]->IAB-Allocated-TNL-Address-Item
+                    iABTNLAddress : (IABTNLAddress) ---- (CHOICE) ---- [M] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List->[item]->IAB-Allocated-TNL-Address-Item->iABTNLAddress
+                        iPv4Address : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List->[item]->IAB-Allocated-TNL-Address-Item->iABTNLAddress->iPv4Address
+                        ease : (16 iPv6Address   BIT STRING (SIZE(128))) ---- (PRIMITIVE) ---- [M] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List->[item]->IAB-Allocated-TNL-Address-Item->iABTNLAddress->ease
+                        iPv6Prefix : (BIT STRING) ---- (PRIMITIVE) ---- [M] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List->[item]->IAB-Allocated-TNL-Address-Item->iABTNLAddress->iPv6Prefix
+                        choice-extension : (ProtocolIE-SingleContainer) ---- (IE-LIST) ---- [M] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List->[item]->IAB-Allocated-TNL-Address-Item->iABTNLAddress->choice-extension
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List->[item]->IAB-Allocated-TNL-Address-Item->iABTNLAddress->choice-extension->...
+                    iABTNLAddressUsage : (IABTNLAddressUsage) ---- (ENUMERATED) ---- [O] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List->[item]->IAB-Allocated-TNL-Address-Item->iABTNLAddressUsage
+                        f1-c : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List->[item]->IAB-Allocated-TNL-Address-Item->iABTNLAddressUsage->f1-c
+                        f1-u : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List->[item]->IAB-Allocated-TNL-Address-Item->iABTNLAddressUsage->f1-u
+                        non-f1 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List->[item]->IAB-Allocated-TNL-Address-Item->iABTNLAddressUsage->non-f1
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List->[item]->IAB-Allocated-TNL-Address-Item->iABTNLAddressUsage->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List->[item]->IAB-Allocated-TNL-Address-Item->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List->[item]->IAB-Allocated-TNL-Address-Item->iE-Extensions->...
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: IABTNLAddressResponse->protocolIEs->IAB-Allocated-TNL-Address-List->[item]->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: IABTNLAddressResponse->protocolIEs->...

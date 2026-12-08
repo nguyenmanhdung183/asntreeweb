@@ -1,0 +1,11 @@
+ReferenceTimeInformationReportingControl : (ReferenceTimeInformationReportingControl) ---- (SEQUENCE) ---- [UNK] ----PATH: ReferenceTimeInformationReportingControl
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: ReferenceTimeInformationReportingControl->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: ReferenceTimeInformationReportingControl->protocolIEs->TransactionID
+        ReportingRequestType : (ReportingRequestType) ---- (SEQUENCE) ---- [M] ----PATH: ReferenceTimeInformationReportingControl->protocolIEs->ReportingRequestType
+            eventType : (EventType) ---- (ENUMERATED) ---- [M] ----PATH: ReferenceTimeInformationReportingControl->protocolIEs->ReportingRequestType->eventType
+                on-demand : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ReferenceTimeInformationReportingControl->protocolIEs->ReportingRequestType->eventType->on-demand
+                periodic : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ReferenceTimeInformationReportingControl->protocolIEs->ReportingRequestType->eventType->periodic
+                stop : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ReferenceTimeInformationReportingControl->protocolIEs->ReportingRequestType->eventType->stop
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ReferenceTimeInformationReportingControl->protocolIEs->ReportingRequestType->eventType->...
+            reportingPeriodicityValue : (ReportingPeriodicityValue) ---- (PRIMITIVE) ---- [O] ----PATH: ReferenceTimeInformationReportingControl->protocolIEs->ReportingRequestType->reportingPeriodicityValue
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ReferenceTimeInformationReportingControl->protocolIEs->...

@@ -1,0 +1,11 @@
+RRCResume : (RRCResume) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCResume
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: RRCResume->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCResume->criticalExtensions
+        rrcResume : (RRCResume-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCResume->criticalExtensions->rrcResume
+            radioBearerConfig : (RadioBearerConfig) ---- (SEQUENCE) ---- [O] ----PATH: RRCResume->criticalExtensions->rrcResume->radioBearerConfig
+                srb-ToAddModList : (SRB-ToAddModList) ---- (SEQUENCE-OF) ---- [O] ----PATH: RRCResume->criticalExtensions->rrcResume->radioBearerConfig->srb-ToAddModList
+                    [item] : (SRB-ToAddMod) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCResume->criticalExtensions->rrcResume->radioBearerConfig->srb-ToAddModList->[item]
+                        srb-Identity : (SRB-Identity) ---- (PRIMITIVE) ---- [M] ----PATH: RRCResume->criticalExtensions->rrcResume->radioBearerConfig->srb-ToAddModList->[item]->srb-Identity
+                        reestablishPDCP : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: RRCResume->criticalExtensions->rrcResume->radioBearerConfig->srb-ToAddModList->[item]->reestablishPDCP
+                            true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: RRCResume->criticalExtensions->rrcResume->radioBearerConfig->srb-ToAddModList->[item]->reestablishPDCP->true
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCResume->criticalExtensions->criticalExtensionsFuture

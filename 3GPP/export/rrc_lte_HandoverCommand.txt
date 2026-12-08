@@ -1,0 +1,14 @@
+HandoverCommand : (HandoverCommand) ---- (SEQUENCE) ---- [UNK] ----PATH: HandoverCommand
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: HandoverCommand->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1
+            handoverCommand-r8 : (HandoverCommand-r8-IEs) ---- (SEQUENCE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1->handoverCommand-r8
+                handoverCommandMessage : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1->handoverCommand-r8->handoverCommandMessage
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: HandoverCommand->criticalExtensions->c1->handoverCommand-r8->nonCriticalExtension
+            spare7 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1->spare7
+            spare6 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1->spare6
+            spare5 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1->spare5
+            spare4 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1->spare4
+            spare3 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1->spare3
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: HandoverCommand->criticalExtensions->criticalExtensionsFuture

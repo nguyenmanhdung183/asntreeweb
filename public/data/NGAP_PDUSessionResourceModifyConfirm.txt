@@ -1,0 +1,42 @@
+PDUSessionResourceModifyConfirm : (PDUSessionResourceModifyConfirm) ---- (SEQUENCE) ---- [UNK] ----PATH: PDUSessionResourceModifyConfirm
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->AMF-UE-NGAP-ID
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->RAN-UE-NGAP-ID
+        PDUSessionResourceModifyListModCfm : (PDUSessionResourceModifyListModCfm) ---- (SEQUENCE-OF) ---- [O] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->PDUSessionResourceModifyListModCfm
+            [item] : (PDUSessionResourceModifyItemModCfm) ---- (SEQUENCE) ---- [UNK] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->PDUSessionResourceModifyListModCfm->[item]
+                pDUSessionID : (PDUSessionID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->PDUSessionResourceModifyListModCfm->[item]->pDUSessionID
+                pDUSessionResourceModifyConfirmTransfer : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->PDUSessionResourceModifyListModCfm->[item]->pDUSessionResourceModifyConfirmTransfer
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->PDUSessionResourceModifyListModCfm->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->PDUSessionResourceModifyListModCfm->[item]->iE-Extensions->...
+        PDUSessionResourceFailedToModifyListModCfm : (PDUSessionResourceFailedToModifyListModCfm) ---- (SEQUENCE-OF) ---- [O] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->PDUSessionResourceFailedToModifyListModCfm
+            [item] : (PDUSessionResourceFailedToModifyItemModCfm) ---- (SEQUENCE) ---- [UNK] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->PDUSessionResourceFailedToModifyListModCfm->[item]
+                pDUSessionID : (PDUSessionID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->PDUSessionResourceFailedToModifyListModCfm->[item]->pDUSessionID
+                pDUSessionResourceModifyIndicationUnsuccessfulTransfer : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->PDUSessionResourceFailedToModifyListModCfm->[item]->pDUSessionResourceModifyIndicationUnsuccessfulTransfer
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->PDUSessionResourceFailedToModifyListModCfm->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->PDUSessionResourceFailedToModifyListModCfm->[item]->iE-Extensions->...
+        CriticalityDiagnostics : (CriticalityDiagnostics) ---- (SEQUENCE) ---- [O] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics
+            procedureCode : (ProcedureCode) ---- (PRIMITIVE) ---- [O] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->procedureCode
+            triggeringMessage : (TriggeringMessage) ---- (ENUMERATED) ---- [O] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->triggeringMessage
+                initiating-message : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->triggeringMessage->initiating-message
+                successful-outcome : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->triggeringMessage->successful-outcome
+                unsuccessfull-outcome : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->triggeringMessage->unsuccessfull-outcome
+            procedureCriticality : (Criticality) ---- (ENUMERATED) ---- [O] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->procedureCriticality
+                reject : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->procedureCriticality->reject
+                ignore : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->procedureCriticality->ignore
+                notify : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->procedureCriticality->notify
+            iEsCriticalityDiagnostics : (CriticalityDiagnostics-IE-List) ---- (SEQUENCE-OF) ---- [O] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics
+                [item] : (CriticalityDiagnostics-IE-Item) ---- (SEQUENCE) ---- [UNK] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]
+                    iECriticality : (Criticality) ---- (ENUMERATED) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iECriticality
+                        reject : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iECriticality->reject
+                        ignore : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iECriticality->ignore
+                        notify : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iECriticality->notify
+                    iE-ID : (ProtocolIE-ID) ---- (PRIMITIVE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iE-ID
+                    typeOfError : (TypeOfError) ---- (ENUMERATED) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->typeOfError
+                        not-understood : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->typeOfError->not-understood
+                        missing : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->typeOfError->missing
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->typeOfError->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iE-Extensions->...
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->CriticalityDiagnostics->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: PDUSessionResourceModifyConfirm->protocolIEs->...

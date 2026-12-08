@@ -1,0 +1,7 @@
+UERadioCapabilityCheckRequest : (UERadioCapabilityCheckRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: UERadioCapabilityCheckRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: UERadioCapabilityCheckRequest->protocolIEs
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioCapabilityCheckRequest->protocolIEs->AMF-UE-NGAP-ID
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioCapabilityCheckRequest->protocolIEs->RAN-UE-NGAP-ID
+        UERadioCapability : (UERadioCapability) ---- (PRIMITIVE) ---- [O] ----PATH: UERadioCapabilityCheckRequest->protocolIEs->UERadioCapability
+        UERadioCapabilityID : (UERadioCapabilityID) ---- (PRIMITIVE) ---- [O] ----PATH: UERadioCapabilityCheckRequest->protocolIEs->UERadioCapabilityID
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UERadioCapabilityCheckRequest->protocolIEs->...

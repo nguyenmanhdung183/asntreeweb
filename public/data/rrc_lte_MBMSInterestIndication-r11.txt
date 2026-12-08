@@ -1,0 +1,24 @@
+MBMSInterestIndication-r11 : (MBMSInterestIndication-r11) ---- (SEQUENCE) ---- [UNK] ----PATH: MBMSInterestIndication-r11
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: MBMSInterestIndication-r11->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1
+            interestIndication-r11 : (MBMSInterestIndication-r11-IEs) ---- (SEQUENCE) ---- [M] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11
+                mbms-FreqList-r11 : (CarrierFreqListMBMS-r11) ---- (SEQUENCE-OF) ---- [O] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11->mbms-FreqList-r11
+                    [item] : (ARFCN-ValueEUTRA-r9) ---- (PRIMITIVE) ---- [UNK] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11->mbms-FreqList-r11->[item]
+                mbms-Priority-r11 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11->mbms-Priority-r11
+                    true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11->mbms-Priority-r11->true
+                lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11->lateNonCriticalExtension
+                nonCriticalExtension : (MBMSInterestIndication-v1310-IEs) ---- (SEQUENCE) ---- [O] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11->nonCriticalExtension
+                    mbms-Services-r13 : (MBMS-ServiceList-r13) ---- (SEQUENCE-OF) ---- [O] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11->nonCriticalExtension->mbms-Services-r13
+                        [item] : (MBMS-ServiceInfo-r13) ---- (SEQUENCE) ---- [UNK] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11->nonCriticalExtension->mbms-Services-r13->[item]
+                            tmgi-r13 : (TMGI-r9) ---- (SEQUENCE) ---- [M] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11->nonCriticalExtension->mbms-Services-r13->[item]->tmgi-r13
+                                plmn-Id-r9 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11->nonCriticalExtension->mbms-Services-r13->[item]->tmgi-r13->plmn-Id-r9
+                                    plmn-Index-r9 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11->nonCriticalExtension->mbms-Services-r13->[item]->tmgi-r13->plmn-Id-r9->plmn-Index-r9
+                                    explicitValue-r9 : (PLMN-Identity) ---- (SEQUENCE) ---- [M] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11->nonCriticalExtension->mbms-Services-r13->[item]->tmgi-r13->plmn-Id-r9->explicitValue-r9
+                                        mcc : (MCC) ---- (SEQUENCE-OF) ---- [O] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11->nonCriticalExtension->mbms-Services-r13->[item]->tmgi-r13->plmn-Id-r9->explicitValue-r9->mcc
+                                            [item] : (MCC-MNC-Digit) ---- (PRIMITIVE) ---- [UNK] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11->nonCriticalExtension->mbms-Services-r13->[item]->tmgi-r13->plmn-Id-r9->explicitValue-r9->mcc->[item]
+                                serviceId-r9 : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11->nonCriticalExtension->mbms-Services-r13->[item]->tmgi-r13->serviceId-r9
+                    nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->interestIndication-r11->nonCriticalExtension->nonCriticalExtension
+            spare3 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->spare3
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: MBMSInterestIndication-r11->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: MBMSInterestIndication-r11->criticalExtensions->criticalExtensionsFuture

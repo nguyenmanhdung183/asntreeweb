@@ -1,0 +1,10 @@
+OverloadStop : (OverloadStop) ---- (SEQUENCE) ---- [UNK] ----PATH: OverloadStop
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: OverloadStop->protocolIEs
+        GUMMEIList : (GUMMEIList) ---- (SEQUENCE-OF) ---- [O] ----PATH: OverloadStop->protocolIEs->GUMMEIList
+            [item] : (GUMMEI) ---- (SEQUENCE) ---- [UNK] ----PATH: OverloadStop->protocolIEs->GUMMEIList->[item]
+                pLMN-Identity : (PLMNidentity) ---- (PRIMITIVE) ---- [M] ----PATH: OverloadStop->protocolIEs->GUMMEIList->[item]->pLMN-Identity
+                mME-Group-ID : (MME-Group-ID) ---- (PRIMITIVE) ---- [M] ----PATH: OverloadStop->protocolIEs->GUMMEIList->[item]->mME-Group-ID
+                mME-Code : (MME-Code) ---- (PRIMITIVE) ---- [M] ----PATH: OverloadStop->protocolIEs->GUMMEIList->[item]->mME-Code
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: OverloadStop->protocolIEs->GUMMEIList->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: OverloadStop->protocolIEs->GUMMEIList->[item]->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: OverloadStop->protocolIEs->...

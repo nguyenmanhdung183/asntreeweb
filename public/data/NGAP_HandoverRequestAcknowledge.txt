@@ -1,0 +1,43 @@
+HandoverRequestAcknowledge : (HandoverRequestAcknowledge) ---- (SEQUENCE) ---- [UNK] ----PATH: HandoverRequestAcknowledge
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->AMF-UE-NGAP-ID
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->RAN-UE-NGAP-ID
+        PDUSessionResourceAdmittedList : (PDUSessionResourceAdmittedList) ---- (SEQUENCE-OF) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->PDUSessionResourceAdmittedList
+            [item] : (PDUSessionResourceAdmittedItem) ---- (SEQUENCE) ---- [UNK] ----PATH: HandoverRequestAcknowledge->protocolIEs->PDUSessionResourceAdmittedList->[item]
+                pDUSessionID : (PDUSessionID) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->PDUSessionResourceAdmittedList->[item]->pDUSessionID
+                handoverRequestAcknowledgeTransfer : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->PDUSessionResourceAdmittedList->[item]->handoverRequestAcknowledgeTransfer
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: HandoverRequestAcknowledge->protocolIEs->PDUSessionResourceAdmittedList->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: HandoverRequestAcknowledge->protocolIEs->PDUSessionResourceAdmittedList->[item]->iE-Extensions->...
+        PDUSessionResourceFailedToSetupListHOAck : (PDUSessionResourceFailedToSetupListHOAck) ---- (SEQUENCE-OF) ---- [O] ----PATH: HandoverRequestAcknowledge->protocolIEs->PDUSessionResourceFailedToSetupListHOAck
+            [item] : (PDUSessionResourceFailedToSetupItemHOAck) ---- (SEQUENCE) ---- [UNK] ----PATH: HandoverRequestAcknowledge->protocolIEs->PDUSessionResourceFailedToSetupListHOAck->[item]
+                pDUSessionID : (PDUSessionID) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->PDUSessionResourceFailedToSetupListHOAck->[item]->pDUSessionID
+                handoverResourceAllocationUnsuccessfulTransfer : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->PDUSessionResourceFailedToSetupListHOAck->[item]->handoverResourceAllocationUnsuccessfulTransfer
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: HandoverRequestAcknowledge->protocolIEs->PDUSessionResourceFailedToSetupListHOAck->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: HandoverRequestAcknowledge->protocolIEs->PDUSessionResourceFailedToSetupListHOAck->[item]->iE-Extensions->...
+        TargetToSource-TransparentContainer : (TargetToSource-TransparentContainer) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->TargetToSource-TransparentContainer
+        CriticalityDiagnostics : (CriticalityDiagnostics) ---- (SEQUENCE) ---- [O] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics
+            procedureCode : (ProcedureCode) ---- (PRIMITIVE) ---- [O] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->procedureCode
+            triggeringMessage : (TriggeringMessage) ---- (ENUMERATED) ---- [O] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->triggeringMessage
+                initiating-message : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->triggeringMessage->initiating-message
+                successful-outcome : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->triggeringMessage->successful-outcome
+                unsuccessfull-outcome : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->triggeringMessage->unsuccessfull-outcome
+            procedureCriticality : (Criticality) ---- (ENUMERATED) ---- [O] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->procedureCriticality
+                reject : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->procedureCriticality->reject
+                ignore : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->procedureCriticality->ignore
+                notify : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->procedureCriticality->notify
+            iEsCriticalityDiagnostics : (CriticalityDiagnostics-IE-List) ---- (SEQUENCE-OF) ---- [O] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics
+                [item] : (CriticalityDiagnostics-IE-Item) ---- (SEQUENCE) ---- [UNK] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]
+                    iECriticality : (Criticality) ---- (ENUMERATED) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iECriticality
+                        reject : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iECriticality->reject
+                        ignore : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iECriticality->ignore
+                        notify : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iECriticality->notify
+                    iE-ID : (ProtocolIE-ID) ---- (PRIMITIVE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iE-ID
+                    typeOfError : (TypeOfError) ---- (ENUMERATED) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->typeOfError
+                        not-understood : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->typeOfError->not-understood
+                        missing : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->typeOfError->missing
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->typeOfError->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iE-Extensions->...
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: HandoverRequestAcknowledge->protocolIEs->CriticalityDiagnostics->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: HandoverRequestAcknowledge->protocolIEs->...

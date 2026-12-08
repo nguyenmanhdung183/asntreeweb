@@ -1,0 +1,42 @@
+InitialContextSetupResponse : (InitialContextSetupResponse) ---- (SEQUENCE) ---- [UNK] ----PATH: InitialContextSetupResponse
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs
+        AMF-UE-NGAP-ID : (AMF-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->AMF-UE-NGAP-ID
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->RAN-UE-NGAP-ID
+        PDUSessionResourceSetupListCxtRes : (PDUSessionResourceSetupListCxtRes) ---- (SEQUENCE-OF) ---- [O] ----PATH: InitialContextSetupResponse->protocolIEs->PDUSessionResourceSetupListCxtRes
+            [item] : (PDUSessionResourceSetupItemCxtRes) ---- (SEQUENCE) ---- [UNK] ----PATH: InitialContextSetupResponse->protocolIEs->PDUSessionResourceSetupListCxtRes->[item]
+                pDUSessionID : (PDUSessionID) ---- (PRIMITIVE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->PDUSessionResourceSetupListCxtRes->[item]->pDUSessionID
+                pDUSessionResourceSetupResponseTransfer : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->PDUSessionResourceSetupListCxtRes->[item]->pDUSessionResourceSetupResponseTransfer
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: InitialContextSetupResponse->protocolIEs->PDUSessionResourceSetupListCxtRes->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: InitialContextSetupResponse->protocolIEs->PDUSessionResourceSetupListCxtRes->[item]->iE-Extensions->...
+        PDUSessionResourceFailedToSetupListCxtRes : (PDUSessionResourceFailedToSetupListCxtRes) ---- (SEQUENCE-OF) ---- [O] ----PATH: InitialContextSetupResponse->protocolIEs->PDUSessionResourceFailedToSetupListCxtRes
+            [item] : (PDUSessionResourceFailedToSetupItemCxtRes) ---- (SEQUENCE) ---- [UNK] ----PATH: InitialContextSetupResponse->protocolIEs->PDUSessionResourceFailedToSetupListCxtRes->[item]
+                pDUSessionID : (PDUSessionID) ---- (PRIMITIVE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->PDUSessionResourceFailedToSetupListCxtRes->[item]->pDUSessionID
+                pDUSessionResourceSetupUnsuccessfulTransfer : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->PDUSessionResourceFailedToSetupListCxtRes->[item]->pDUSessionResourceSetupUnsuccessfulTransfer
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: InitialContextSetupResponse->protocolIEs->PDUSessionResourceFailedToSetupListCxtRes->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: InitialContextSetupResponse->protocolIEs->PDUSessionResourceFailedToSetupListCxtRes->[item]->iE-Extensions->...
+        CriticalityDiagnostics : (CriticalityDiagnostics) ---- (SEQUENCE) ---- [O] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics
+            procedureCode : (ProcedureCode) ---- (PRIMITIVE) ---- [O] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->procedureCode
+            triggeringMessage : (TriggeringMessage) ---- (ENUMERATED) ---- [O] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->triggeringMessage
+                initiating-message : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->triggeringMessage->initiating-message
+                successful-outcome : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->triggeringMessage->successful-outcome
+                unsuccessfull-outcome : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->triggeringMessage->unsuccessfull-outcome
+            procedureCriticality : (Criticality) ---- (ENUMERATED) ---- [O] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->procedureCriticality
+                reject : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->procedureCriticality->reject
+                ignore : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->procedureCriticality->ignore
+                notify : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->procedureCriticality->notify
+            iEsCriticalityDiagnostics : (CriticalityDiagnostics-IE-List) ---- (SEQUENCE-OF) ---- [O] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics
+                [item] : (CriticalityDiagnostics-IE-Item) ---- (SEQUENCE) ---- [UNK] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]
+                    iECriticality : (Criticality) ---- (ENUMERATED) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iECriticality
+                        reject : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iECriticality->reject
+                        ignore : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iECriticality->ignore
+                        notify : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iECriticality->notify
+                    iE-ID : (ProtocolIE-ID) ---- (PRIMITIVE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iE-ID
+                    typeOfError : (TypeOfError) ---- (ENUMERATED) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->typeOfError
+                        not-understood : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->typeOfError->not-understood
+                        missing : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->typeOfError->missing
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->typeOfError->...
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->iEsCriticalityDiagnostics->[item]->iE-Extensions->...
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: InitialContextSetupResponse->protocolIEs->CriticalityDiagnostics->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: InitialContextSetupResponse->protocolIEs->...

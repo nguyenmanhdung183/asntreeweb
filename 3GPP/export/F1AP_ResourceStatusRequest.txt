@@ -1,0 +1,45 @@
+ResourceStatusRequest : (ResourceStatusRequest) ---- (SEQUENCE) ---- [UNK] ----PATH: ResourceStatusRequest
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->TransactionID
+        GNBCUMeasurementID : (GNBCUMeasurementID) ---- (PRIMITIVE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->GNBCUMeasurementID
+        RegistrationRequest : (RegistrationRequest) ---- (ENUMERATED) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->RegistrationRequest
+            start : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->RegistrationRequest->start
+            stop : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->RegistrationRequest->stop
+            add : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->RegistrationRequest->add
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ResourceStatusRequest->protocolIEs->RegistrationRequest->...
+        CellToReportList : (CellToReportList) ---- (SEQUENCE-OF) ---- [O] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList
+            [item] : (CellToReportItem) ---- (SEQUENCE) ---- [UNK] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]
+                cellID : (NRCGI) ---- (SEQUENCE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->cellID
+                    pLMN-Identity : (PLMN-Identity) ---- (PRIMITIVE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->cellID->pLMN-Identity
+                    nRCellIdentity : (NRCellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->cellID->nRCellIdentity
+                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->cellID->iE-Extensions
+                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->cellID->iE-Extensions->...
+                sSBToReportList : (SSBToReportList) ---- (SEQUENCE-OF) ---- [O] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sSBToReportList
+                    [item] : (SSBToReportItem) ---- (SEQUENCE) ---- [UNK] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sSBToReportList->[item]
+                        sSBIndex : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sSBToReportList->[item]->sSBIndex
+                        iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sSBToReportList->[item]->iE-Extensions
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sSBToReportList->[item]->iE-Extensions->...
+                sliceToReportList : (SliceToReportList) ---- (SEQUENCE-OF) ---- [O] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sliceToReportList
+                    [item] : (SliceToReportItem) ---- (SEQUENCE) ---- [UNK] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sliceToReportList->[item]
+                        pLMNIdentity : (PLMN-Identity) ---- (PRIMITIVE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sliceToReportList->[item]->pLMNIdentity
+                        sNSSAIlist : (SNSSAI-list) ---- (SEQUENCE-OF) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sliceToReportList->[item]->sNSSAIlist
+                            [item] : (SNSSAI-Item) ---- (SEQUENCE) ---- [UNK] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sliceToReportList->[item]->sNSSAIlist->[item]
+                                sNSSAI : (SNSSAI) ---- (SEQUENCE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sliceToReportList->[item]->sNSSAIlist->[item]->sNSSAI
+                                    sST : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sliceToReportList->[item]->sNSSAIlist->[item]->sNSSAI->sST
+                                    sD : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sliceToReportList->[item]->sNSSAIlist->[item]->sNSSAI->sD
+                                    iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sliceToReportList->[item]->sNSSAIlist->[item]->sNSSAI->iE-Extensions
+                                        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sliceToReportList->[item]->sNSSAIlist->[item]->sNSSAI->iE-Extensions->...
+                                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sliceToReportList->[item]->sNSSAIlist->[item]->iE-Extensions
+                                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sliceToReportList->[item]->sNSSAIlist->[item]->iE-Extensions->...
+                        iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sliceToReportList->[item]->iE-Extensions
+                            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->sliceToReportList->[item]->iE-Extensions->...
+                iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->iE-Extensions
+                    ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ResourceStatusRequest->protocolIEs->CellToReportList->[item]->iE-Extensions->...
+        ReportingPeriodicity : (ReportingPeriodicity) ---- (ENUMERATED) ---- [O] ----PATH: ResourceStatusRequest->protocolIEs->ReportingPeriodicity
+            ms500 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->ReportingPeriodicity->ms500
+            ms1000 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->ReportingPeriodicity->ms1000
+            ms2000 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->ReportingPeriodicity->ms2000
+            ms5000 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->ReportingPeriodicity->ms5000
+            ms10000 : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: ResourceStatusRequest->protocolIEs->ReportingPeriodicity->ms10000
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ResourceStatusRequest->protocolIEs->ReportingPeriodicity->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: ResourceStatusRequest->protocolIEs->...

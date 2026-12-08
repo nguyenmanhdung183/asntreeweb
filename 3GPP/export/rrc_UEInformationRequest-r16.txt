@@ -1,0 +1,7 @@
+UEInformationRequest-r16 : (UEInformationRequest-r16) ---- (SEQUENCE) ---- [UNK] ----PATH: UEInformationRequest-r16
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: UEInformationRequest-r16->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UEInformationRequest-r16->criticalExtensions
+        ueInformationRequest-r16 : (UEInformationRequest-r16-IEs) ---- (SEQUENCE) ---- [M] ----PATH: UEInformationRequest-r16->criticalExtensions->ueInformationRequest-r16
+            idleModeMeasurementReq-r16 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: UEInformationRequest-r16->criticalExtensions->ueInformationRequest-r16->idleModeMeasurementReq-r16
+                true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UEInformationRequest-r16->criticalExtensions->ueInformationRequest-r16->idleModeMeasurementReq-r16->true
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: UEInformationRequest-r16->criticalExtensions->criticalExtensionsFuture

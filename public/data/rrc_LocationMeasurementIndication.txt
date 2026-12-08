@@ -1,0 +1,7 @@
+LocationMeasurementIndication : (LocationMeasurementIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: LocationMeasurementIndication
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: LocationMeasurementIndication->criticalExtensions
+        locationMeasurementIndication : (LocationMeasurementIndication-IEs) ---- (SEQUENCE) ---- [M] ----PATH: LocationMeasurementIndication->criticalExtensions->locationMeasurementIndication
+            measurementIndication : (SetupRelease) ---- (PRIMITIVE) ---- [M] ----PATH: LocationMeasurementIndication->criticalExtensions->locationMeasurementIndication->measurementIndication
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: LocationMeasurementIndication->criticalExtensions->locationMeasurementIndication->lateNonCriticalExtension
+            nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: LocationMeasurementIndication->criticalExtensions->locationMeasurementIndication->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: LocationMeasurementIndication->criticalExtensions->criticalExtensionsFuture

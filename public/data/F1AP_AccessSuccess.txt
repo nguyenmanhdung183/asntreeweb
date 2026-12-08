@@ -1,0 +1,10 @@
+AccessSuccess : (AccessSuccess) ---- (SEQUENCE) ---- [UNK] ----PATH: AccessSuccess
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: AccessSuccess->protocolIEs
+        GNB-CU-UE-F1AP-ID : (GNB-CU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: AccessSuccess->protocolIEs->GNB-CU-UE-F1AP-ID
+        GNB-DU-UE-F1AP-ID : (GNB-DU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: AccessSuccess->protocolIEs->GNB-DU-UE-F1AP-ID
+        NRCGI : (NRCGI) ---- (SEQUENCE) ---- [M] ----PATH: AccessSuccess->protocolIEs->NRCGI
+            pLMN-Identity : (PLMN-Identity) ---- (PRIMITIVE) ---- [M] ----PATH: AccessSuccess->protocolIEs->NRCGI->pLMN-Identity
+            nRCellIdentity : (NRCellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: AccessSuccess->protocolIEs->NRCGI->nRCellIdentity
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: AccessSuccess->protocolIEs->NRCGI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: AccessSuccess->protocolIEs->NRCGI->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: AccessSuccess->protocolIEs->...

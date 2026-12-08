@@ -1,0 +1,11 @@
+RRCConnectionReestablishmentComplete-NB : (RRCConnectionReestablishmentComplete-NB) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCConnectionReestablishmentComplete-NB
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionReestablishmentComplete-NB->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCConnectionReestablishmentComplete-NB->criticalExtensions
+        rrcConnectionReestablishmentComplete-r13 : (RRCConnectionReestablishmentComplete-NB-r13-IEs) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionReestablishmentComplete-NB->criticalExtensions->rrcConnectionReestablishmentComplete-r13
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: RRCConnectionReestablishmentComplete-NB->criticalExtensions->rrcConnectionReestablishmentComplete-r13->lateNonCriticalExtension
+            nonCriticalExtension : (RRCConnectionReestablishmentComplete-NB-v1470-IEs) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionReestablishmentComplete-NB->criticalExtensions->rrcConnectionReestablishmentComplete-r13->nonCriticalExtension
+                measResultServCell-r14 : (MeasResultServCell-NB-r14) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionReestablishmentComplete-NB->criticalExtensions->rrcConnectionReestablishmentComplete-r13->nonCriticalExtension->measResultServCell-r14
+                    nrsrpResult-r14 : (NRSRP-Range-NB-r14) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionReestablishmentComplete-NB->criticalExtensions->rrcConnectionReestablishmentComplete-r13->nonCriticalExtension->measResultServCell-r14->nrsrpResult-r14
+                    nrsrqResult-r14 : (NRSRQ-Range-NB-r14) ---- (PRIMITIVE) ---- [M] ----PATH: RRCConnectionReestablishmentComplete-NB->criticalExtensions->rrcConnectionReestablishmentComplete-r13->nonCriticalExtension->measResultServCell-r14->nrsrqResult-r14
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: RRCConnectionReestablishmentComplete-NB->criticalExtensions->rrcConnectionReestablishmentComplete-r13->nonCriticalExtension->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCConnectionReestablishmentComplete-NB->criticalExtensions->criticalExtensionsFuture

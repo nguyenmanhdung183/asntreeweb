@@ -1,0 +1,16 @@
+UEContextModificationIndication : (UEContextModificationIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: UEContextModificationIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: UEContextModificationIndication->protocolIEs
+        MME-UE-S1AP-ID : (MME-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UEContextModificationIndication->protocolIEs->MME-UE-S1AP-ID
+        ENB-UE-S1AP-ID : (ENB-UE-S1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: UEContextModificationIndication->protocolIEs->ENB-UE-S1AP-ID
+        CSGMembershipInfo : (CSGMembershipInfo) ---- (SEQUENCE) ---- [O] ----PATH: UEContextModificationIndication->protocolIEs->CSGMembershipInfo
+            cSGMembershipStatus : (CSGMembershipStatus) ---- (ENUMERATED) ---- [M] ----PATH: UEContextModificationIndication->protocolIEs->CSGMembershipInfo->cSGMembershipStatus
+                member : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UEContextModificationIndication->protocolIEs->CSGMembershipInfo->cSGMembershipStatus->member
+                not-member : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UEContextModificationIndication->protocolIEs->CSGMembershipInfo->cSGMembershipStatus->not-member
+            cSG-Id : (CSG-Id) ---- (PRIMITIVE) ---- [M] ----PATH: UEContextModificationIndication->protocolIEs->CSGMembershipInfo->cSG-Id
+            cellAccessMode : (CellAccessMode) ---- (ENUMERATED) ---- [O] ----PATH: UEContextModificationIndication->protocolIEs->CSGMembershipInfo->cellAccessMode
+                hybrid : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: UEContextModificationIndication->protocolIEs->CSGMembershipInfo->cellAccessMode->hybrid
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UEContextModificationIndication->protocolIEs->CSGMembershipInfo->cellAccessMode->...
+            pLMNidentity : (PLMNidentity) ---- (PRIMITIVE) ---- [O] ----PATH: UEContextModificationIndication->protocolIEs->CSGMembershipInfo->pLMNidentity
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: UEContextModificationIndication->protocolIEs->CSGMembershipInfo->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UEContextModificationIndication->protocolIEs->CSGMembershipInfo->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: UEContextModificationIndication->protocolIEs->...

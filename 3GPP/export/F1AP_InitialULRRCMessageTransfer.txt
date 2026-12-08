@@ -1,0 +1,18 @@
+InitialULRRCMessageTransfer : (InitialULRRCMessageTransfer) ---- (SEQUENCE) ---- [UNK] ----PATH: InitialULRRCMessageTransfer
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: InitialULRRCMessageTransfer->protocolIEs
+        GNB-DU-UE-F1AP-ID : (GNB-DU-UE-F1AP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: InitialULRRCMessageTransfer->protocolIEs->GNB-DU-UE-F1AP-ID
+        NRCGI : (NRCGI) ---- (SEQUENCE) ---- [M] ----PATH: InitialULRRCMessageTransfer->protocolIEs->NRCGI
+            pLMN-Identity : (PLMN-Identity) ---- (PRIMITIVE) ---- [M] ----PATH: InitialULRRCMessageTransfer->protocolIEs->NRCGI->pLMN-Identity
+            nRCellIdentity : (NRCellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: InitialULRRCMessageTransfer->protocolIEs->NRCGI->nRCellIdentity
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: InitialULRRCMessageTransfer->protocolIEs->NRCGI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: InitialULRRCMessageTransfer->protocolIEs->NRCGI->iE-Extensions->...
+        C-RNTI : (C-RNTI) ---- (PRIMITIVE) ---- [M] ----PATH: InitialULRRCMessageTransfer->protocolIEs->C-RNTI
+        RRCContainer : (RRCContainer) ---- (PRIMITIVE) ---- [M] ----PATH: InitialULRRCMessageTransfer->protocolIEs->RRCContainer
+        DUtoCURRCContainer : (DUtoCURRCContainer) ---- (PRIMITIVE) ---- [O] ----PATH: InitialULRRCMessageTransfer->protocolIEs->DUtoCURRCContainer
+        SULAccessIndication : (SULAccessIndication) ---- (ENUMERATED) ---- [O] ----PATH: InitialULRRCMessageTransfer->protocolIEs->SULAccessIndication
+            true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: InitialULRRCMessageTransfer->protocolIEs->SULAccessIndication->true
+            ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: InitialULRRCMessageTransfer->protocolIEs->SULAccessIndication->...
+        TransactionID : (TransactionID) ---- (PRIMITIVE) ---- [M] ----PATH: InitialULRRCMessageTransfer->protocolIEs->TransactionID
+        RANUEID : (RANUEID) ---- (PRIMITIVE) ---- [O] ----PATH: InitialULRRCMessageTransfer->protocolIEs->RANUEID
+        RRCContainer-RRCSetupComplete : (RRCContainer-RRCSetupComplete) ---- (PRIMITIVE) ---- [O] ----PATH: InitialULRRCMessageTransfer->protocolIEs->RRCContainer-RRCSetupComplete
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: InitialULRRCMessageTransfer->protocolIEs->...

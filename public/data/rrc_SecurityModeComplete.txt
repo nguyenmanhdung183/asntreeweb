@@ -1,0 +1,7 @@
+SecurityModeComplete : (SecurityModeComplete) ---- (SEQUENCE) ---- [UNK] ----PATH: SecurityModeComplete
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: SecurityModeComplete->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: SecurityModeComplete->criticalExtensions
+        securityModeComplete : (SecurityModeComplete-IEs) ---- (SEQUENCE) ---- [M] ----PATH: SecurityModeComplete->criticalExtensions->securityModeComplete
+            lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: SecurityModeComplete->criticalExtensions->securityModeComplete->lateNonCriticalExtension
+            nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: SecurityModeComplete->criticalExtensions->securityModeComplete->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: SecurityModeComplete->criticalExtensions->criticalExtensionsFuture

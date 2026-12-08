@@ -1,0 +1,10 @@
+CSFBParametersResponseCDMA2000 : (CSFBParametersResponseCDMA2000) ---- (SEQUENCE) ---- [UNK] ----PATH: CSFBParametersResponseCDMA2000
+    rrc-TransactionIdentifier : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: CSFBParametersResponseCDMA2000->rrc-TransactionIdentifier
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: CSFBParametersResponseCDMA2000->criticalExtensions
+        csfbParametersResponseCDMA2000-r8 : (CSFBParametersResponseCDMA2000-r8-IEs) ---- (SEQUENCE) ---- [M] ----PATH: CSFBParametersResponseCDMA2000->criticalExtensions->csfbParametersResponseCDMA2000-r8
+            rand : (RAND-CDMA2000) ---- (PRIMITIVE) ---- [M] ----PATH: CSFBParametersResponseCDMA2000->criticalExtensions->csfbParametersResponseCDMA2000-r8->rand
+            mobilityParameters : (MobilityParametersCDMA2000) ---- (PRIMITIVE) ---- [M] ----PATH: CSFBParametersResponseCDMA2000->criticalExtensions->csfbParametersResponseCDMA2000-r8->mobilityParameters
+            nonCriticalExtension : (CSFBParametersResponseCDMA2000-v8a0-IEs) ---- (SEQUENCE) ---- [O] ----PATH: CSFBParametersResponseCDMA2000->criticalExtensions->csfbParametersResponseCDMA2000-r8->nonCriticalExtension
+                lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: CSFBParametersResponseCDMA2000->criticalExtensions->csfbParametersResponseCDMA2000-r8->nonCriticalExtension->lateNonCriticalExtension
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: CSFBParametersResponseCDMA2000->criticalExtensions->csfbParametersResponseCDMA2000-r8->nonCriticalExtension->nonCriticalExtension
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: CSFBParametersResponseCDMA2000->criticalExtensions->criticalExtensionsFuture

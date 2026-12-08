@@ -1,0 +1,11 @@
+RRCReconfigurationSidelink : (RRCReconfigurationSidelink) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCReconfigurationSidelink
+    rrc-TransactionIdentifier-r16 : (RRC-TransactionIdentifier) ---- (PRIMITIVE) ---- [M] ----PATH: RRCReconfigurationSidelink->rrc-TransactionIdentifier-r16
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: RRCReconfigurationSidelink->criticalExtensions
+        rrcReconfigurationSidelink-r16 : (RRCReconfigurationSidelink-IEs-r16) ---- (SEQUENCE) ---- [M] ----PATH: RRCReconfigurationSidelink->criticalExtensions->rrcReconfigurationSidelink-r16
+            slrb-ConfigToAddModList-r16 : (SEQUENCE) ---- (SEQUENCE-OF) ---- [O] ----PATH: RRCReconfigurationSidelink->criticalExtensions->rrcReconfigurationSidelink-r16->slrb-ConfigToAddModList-r16
+                [item] : (SLRB-Config-r16) ---- (SEQUENCE) ---- [UNK] ----PATH: RRCReconfigurationSidelink->criticalExtensions->rrcReconfigurationSidelink-r16->slrb-ConfigToAddModList-r16->[item]
+                    slrb-PC5-ConfigIndex-r16 : (SLRB-PC5-ConfigIndex-r16) ---- (PRIMITIVE) ---- [M] ----PATH: RRCReconfigurationSidelink->criticalExtensions->rrcReconfigurationSidelink-r16->slrb-ConfigToAddModList-r16->[item]->slrb-PC5-ConfigIndex-r16
+                    sl-SDAP-ConfigPC5-r16 : (SL-SDAP-ConfigPC5-r16) ---- (SEQUENCE) ---- [O] ----PATH: RRCReconfigurationSidelink->criticalExtensions->rrcReconfigurationSidelink-r16->slrb-ConfigToAddModList-r16->[item]->sl-SDAP-ConfigPC5-r16
+                        sl-MappedQoS-FlowsToAddList-r16 : (SEQUENCE) ---- (SEQUENCE-OF) ---- [O] ----PATH: RRCReconfigurationSidelink->criticalExtensions->rrcReconfigurationSidelink-r16->slrb-ConfigToAddModList-r16->[item]->sl-SDAP-ConfigPC5-r16->sl-MappedQoS-FlowsToAddList-r16
+                            [item] : (SL-PQFI-r16) ---- (PRIMITIVE) ---- [UNK] ----PATH: RRCReconfigurationSidelink->criticalExtensions->rrcReconfigurationSidelink-r16->slrb-ConfigToAddModList-r16->[item]->sl-SDAP-ConfigPC5-r16->sl-MappedQoS-FlowsToAddList-r16->[item]
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: RRCReconfigurationSidelink->criticalExtensions->criticalExtensionsFuture

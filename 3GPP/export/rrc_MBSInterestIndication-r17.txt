@@ -1,0 +1,17 @@
+MBSInterestIndication-r17 : (MBSInterestIndication-r17) ---- (SEQUENCE) ---- [UNK] ----PATH: MBSInterestIndication-r17
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: MBSInterestIndication-r17->criticalExtensions
+        mbsInterestIndication-r17 : (MBSInterestIndication-r17-IEs) ---- (SEQUENCE) ---- [M] ----PATH: MBSInterestIndication-r17->criticalExtensions->mbsInterestIndication-r17
+            mbs-FreqList-r17 : (CarrierFreqListMBS-r17) ---- (SEQUENCE-OF) ---- [O] ----PATH: MBSInterestIndication-r17->criticalExtensions->mbsInterestIndication-r17->mbs-FreqList-r17
+                [item] : (ARFCN-ValueNR) ---- (PRIMITIVE) ---- [UNK] ----PATH: MBSInterestIndication-r17->criticalExtensions->mbsInterestIndication-r17->mbs-FreqList-r17->[item]
+            mbs-Priority-r17 : (ENUMERATED) ---- (ENUMERATED) ---- [O] ----PATH: MBSInterestIndication-r17->criticalExtensions->mbsInterestIndication-r17->mbs-Priority-r17
+                true : (ENUMERATED-VALUE) ---- (ENUMERATED-VALUE) ---- [M] ----PATH: MBSInterestIndication-r17->criticalExtensions->mbsInterestIndication-r17->mbs-Priority-r17->true
+            mbs-ServiceList-r17 : (MBS-ServiceList-r17) ---- (SEQUENCE-OF) ---- [O] ----PATH: MBSInterestIndication-r17->criticalExtensions->mbsInterestIndication-r17->mbs-ServiceList-r17
+                [item] : (MBS-ServiceInfo-r17) ---- (SEQUENCE) ---- [UNK] ----PATH: MBSInterestIndication-r17->criticalExtensions->mbsInterestIndication-r17->mbs-ServiceList-r17->[item]
+                    tmgi-r17 : (TMGI-r17) ---- (SEQUENCE) ---- [M] ----PATH: MBSInterestIndication-r17->criticalExtensions->mbsInterestIndication-r17->mbs-ServiceList-r17->[item]->tmgi-r17
+                        plmn-Id-r17 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: MBSInterestIndication-r17->criticalExtensions->mbsInterestIndication-r17->mbs-ServiceList-r17->[item]->tmgi-r17->plmn-Id-r17
+                            plmn-Index-r17 : (INTEGER) ---- (PRIMITIVE) ---- [M] ----PATH: MBSInterestIndication-r17->criticalExtensions->mbsInterestIndication-r17->mbs-ServiceList-r17->[item]->tmgi-r17->plmn-Id-r17->plmn-Index-r17
+                            explicitValue-r17 : (PLMN-Identity) ---- (SEQUENCE) ---- [M] ----PATH: MBSInterestIndication-r17->criticalExtensions->mbsInterestIndication-r17->mbs-ServiceList-r17->[item]->tmgi-r17->plmn-Id-r17->explicitValue-r17
+                                mcc : (MCC) ---- (SEQUENCE-OF) ---- [O] ----PATH: MBSInterestIndication-r17->criticalExtensions->mbsInterestIndication-r17->mbs-ServiceList-r17->[item]->tmgi-r17->plmn-Id-r17->explicitValue-r17->mcc
+                                    [item] : (MCC-MNC-Digit) ---- (PRIMITIVE) ---- [UNK] ----PATH: MBSInterestIndication-r17->criticalExtensions->mbsInterestIndication-r17->mbs-ServiceList-r17->[item]->tmgi-r17->plmn-Id-r17->explicitValue-r17->mcc->[item]
+                        serviceId-r17 : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: MBSInterestIndication-r17->criticalExtensions->mbsInterestIndication-r17->mbs-ServiceList-r17->[item]->tmgi-r17->serviceId-r17
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: MBSInterestIndication-r17->criticalExtensions->criticalExtensionsFuture

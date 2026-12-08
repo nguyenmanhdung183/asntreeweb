@@ -1,0 +1,25 @@
+RANCPRelocationIndication : (RANCPRelocationIndication) ---- (SEQUENCE) ---- [UNK] ----PATH: RANCPRelocationIndication
+    protocolIEs : (ProtocolIE-Container) ---- (IE-LIST) ---- [M] ----PATH: RANCPRelocationIndication->protocolIEs
+        RAN-UE-NGAP-ID : (RAN-UE-NGAP-ID) ---- (PRIMITIVE) ---- [M] ----PATH: RANCPRelocationIndication->protocolIEs->RAN-UE-NGAP-ID
+        FiveG-S-TMSI : (FiveG-S-TMSI) ---- (SEQUENCE) ---- [M] ----PATH: RANCPRelocationIndication->protocolIEs->FiveG-S-TMSI
+            aMFSetID : (AMFSetID) ---- (PRIMITIVE) ---- [M] ----PATH: RANCPRelocationIndication->protocolIEs->FiveG-S-TMSI->aMFSetID
+            aMFPointer : (AMFPointer) ---- (PRIMITIVE) ---- [M] ----PATH: RANCPRelocationIndication->protocolIEs->FiveG-S-TMSI->aMFPointer
+            fiveG-TMSI : (FiveG-TMSI) ---- (PRIMITIVE) ---- [M] ----PATH: RANCPRelocationIndication->protocolIEs->FiveG-S-TMSI->fiveG-TMSI
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: RANCPRelocationIndication->protocolIEs->FiveG-S-TMSI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RANCPRelocationIndication->protocolIEs->FiveG-S-TMSI->iE-Extensions->...
+        EUTRA-CGI : (EUTRA-CGI) ---- (SEQUENCE) ---- [M] ----PATH: RANCPRelocationIndication->protocolIEs->EUTRA-CGI
+            pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: RANCPRelocationIndication->protocolIEs->EUTRA-CGI->pLMNIdentity
+            eUTRACellIdentity : (EUTRACellIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: RANCPRelocationIndication->protocolIEs->EUTRA-CGI->eUTRACellIdentity
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: RANCPRelocationIndication->protocolIEs->EUTRA-CGI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RANCPRelocationIndication->protocolIEs->EUTRA-CGI->iE-Extensions->...
+        TAI : (TAI) ---- (SEQUENCE) ---- [M] ----PATH: RANCPRelocationIndication->protocolIEs->TAI
+            pLMNIdentity : (PLMNIdentity) ---- (PRIMITIVE) ---- [M] ----PATH: RANCPRelocationIndication->protocolIEs->TAI->pLMNIdentity
+            tAC : (TAC) ---- (PRIMITIVE) ---- [M] ----PATH: RANCPRelocationIndication->protocolIEs->TAI->tAC
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: RANCPRelocationIndication->protocolIEs->TAI->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RANCPRelocationIndication->protocolIEs->TAI->iE-Extensions->...
+        UL-CP-SecurityInformation : (UL-CP-SecurityInformation) ---- (SEQUENCE) ---- [M] ----PATH: RANCPRelocationIndication->protocolIEs->UL-CP-SecurityInformation
+            ul-NAS-MAC : (UL-NAS-MAC) ---- (PRIMITIVE) ---- [M] ----PATH: RANCPRelocationIndication->protocolIEs->UL-CP-SecurityInformation->ul-NAS-MAC
+            ul-NAS-Count : (UL-NAS-Count) ---- (PRIMITIVE) ---- [M] ----PATH: RANCPRelocationIndication->protocolIEs->UL-CP-SecurityInformation->ul-NAS-Count
+            iE-Extensions : (ProtocolExtensionContainer) ---- (IE-LIST) ---- [O] ----PATH: RANCPRelocationIndication->protocolIEs->UL-CP-SecurityInformation->iE-Extensions
+                ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RANCPRelocationIndication->protocolIEs->UL-CP-SecurityInformation->iE-Extensions->...
+        ... : (Extension) ---- (EXTENSION-MARKER) ---- [UNK] ----PATH: RANCPRelocationIndication->protocolIEs->...

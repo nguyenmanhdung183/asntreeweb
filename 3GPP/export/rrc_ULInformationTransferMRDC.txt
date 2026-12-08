@@ -1,0 +1,12 @@
+ULInformationTransferMRDC : (ULInformationTransferMRDC) ---- (SEQUENCE) ---- [UNK] ----PATH: ULInformationTransferMRDC
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: ULInformationTransferMRDC->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: ULInformationTransferMRDC->criticalExtensions->c1
+            ulInformationTransferMRDC : (ULInformationTransferMRDC-IEs) ---- (SEQUENCE) ---- [M] ----PATH: ULInformationTransferMRDC->criticalExtensions->c1->ulInformationTransferMRDC
+                ul-DCCH-MessageNR : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: ULInformationTransferMRDC->criticalExtensions->c1->ulInformationTransferMRDC->ul-DCCH-MessageNR
+                ul-DCCH-MessageEUTRA : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: ULInformationTransferMRDC->criticalExtensions->c1->ulInformationTransferMRDC->ul-DCCH-MessageEUTRA
+                lateNonCriticalExtension : (OCTET STRING) ---- (PRIMITIVE) ---- [O] ----PATH: ULInformationTransferMRDC->criticalExtensions->c1->ulInformationTransferMRDC->lateNonCriticalExtension
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: ULInformationTransferMRDC->criticalExtensions->c1->ulInformationTransferMRDC->nonCriticalExtension
+            spare3 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: ULInformationTransferMRDC->criticalExtensions->c1->spare3
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: ULInformationTransferMRDC->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: ULInformationTransferMRDC->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: ULInformationTransferMRDC->criticalExtensions->criticalExtensionsFuture

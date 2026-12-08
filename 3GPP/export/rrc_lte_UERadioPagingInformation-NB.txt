@@ -1,0 +1,10 @@
+UERadioPagingInformation-NB : (UERadioPagingInformation-NB) ---- (SEQUENCE) ---- [UNK] ----PATH: UERadioPagingInformation-NB
+    criticalExtensions : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UERadioPagingInformation-NB->criticalExtensions
+        c1 : (CHOICE) ---- (CHOICE) ---- [M] ----PATH: UERadioPagingInformation-NB->criticalExtensions->c1
+            ueRadioPagingInformation-r13 : (UERadioPagingInformation-NB-IEs) ---- (SEQUENCE) ---- [M] ----PATH: UERadioPagingInformation-NB->criticalExtensions->c1->ueRadioPagingInformation-r13
+                ue-RadioPagingInfo-r13 : (OCTET STRING) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioPagingInformation-NB->criticalExtensions->c1->ueRadioPagingInformation-r13->ue-RadioPagingInfo-r13
+                nonCriticalExtension : (SEQUENCE) ---- (SEQUENCE) ---- [O] ----PATH: UERadioPagingInformation-NB->criticalExtensions->c1->ueRadioPagingInformation-r13->nonCriticalExtension
+            spare3 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioPagingInformation-NB->criticalExtensions->c1->spare3
+            spare2 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioPagingInformation-NB->criticalExtensions->c1->spare2
+            spare1 : (NULL) ---- (PRIMITIVE) ---- [M] ----PATH: UERadioPagingInformation-NB->criticalExtensions->c1->spare1
+        criticalExtensionsFuture : (SEQUENCE) ---- (SEQUENCE) ---- [M] ----PATH: UERadioPagingInformation-NB->criticalExtensions->criticalExtensionsFuture
